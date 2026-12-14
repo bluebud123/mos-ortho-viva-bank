@@ -1,0 +1,2285 @@
+Surgical Viva
+
+
+Replantation
+Replant reattach a complete amputation
+Revasc repair an incomplete amputation ( some soft tissue intact)
+
+
+Type of wound
+Incisional
+Crushed
+Avulsed
+Ring avulsion Urbaniak class I II III
+
+
+
+
+Magnification
+Tourniquet
+Specialized instruments
+Microsuture
+Adjustable seat
+Arm rest
+                                                        2
+
+
+
+Good lighting
+Adequate anesthesia
+Trained surgeon
+
+
+
+
+Treatment of the amputated part
+Wrap in ringers lactate gauze or
+Immersed in ringers lactate solution
+Then placed on ice, not directly frozen
+Principle
+Prevent frost bite
+Prevent strangulation
+Instructions
+Maceration due to immersion is not a problem
+
+
+Warm ischaemia time
+6hrs for muscle
+12 hrs for digit
+Cold ischaemia time is double
+
+
+Good candidates for replant (indications for replant)
+Thumb
+Multiple digits
+Partial hand
+Child
+Wrist elbow arm
+Individual digit distal to fds insertion
+
+
+Not favorable for replant
+Crushed or mangled
+Multilevel
+                                                3
+
+
+
+Other injury or disease
+Severe ath
+Prolonged warm ischaemia time
+Mentally unstable
+Individual digit proximal to fds esp if or lf
+
+
+Replantation Operative sequence
+Tag vessel and nerve
+Debride
+Bone
+One side artery
+Ext tendon
+Flexor
+Other side Artery
+Nerve
+Vein
+Skin
+4
+                                                                                         5
+
+
+
+
+Post op care
+Elevation, artery diminished lower, venous congestion elevate
+Anticoagulant
+Aspirin, dipyridamole, dextran
+Heparin 1000U/hr for 5-7 days, APTT 1.5x normal - for crush injury, proximal to wrist
+Color, pulp turgor, capillary refill, warmth (Temp below 30 poor perfusion is certain)
+No smoking, no caffeine
+                                                                                               6
+
+
+
+Antibiotics for 1 week
+
+
+Above knee amputation
+   1. Position: Supine
+   2. Landmark: Joint line
+   3. Incision: fish mouth incision, 15cm proximal to joint line, flap is ½ the AP diameter of thigh
+      at level of bone section
+   4. Superficial: skin, subcutaneous, deep fascia as full thickness flap
+   5. Deep: Divide anterior compartment muscle at same level as skin incision
+           a. Start from vastus lateralis → rectus femoris →vastus medialis → sartorius (roof of
+               hunter canal) → incise subsartorial canal to slowly identify femoral artery and vein,
+               saphenous nerve too
+           b. Identify and ligate femoral artery and vein individually (artery 2 ties, vein 1 ties)
+                  i.   Clamp both sides, cut, then tie (with silk 1 double strand)
+           c. Identify Deep femoral artery/Profunda femoris lying on the adductor magnus near
+               the femur
+           d. Section the bone at measured level transversely, must file the bone
+           e. Proceed to medial: cut semimembranosus, semitendinosus, identify sciatic just
+               below magnus, biceps femoris
+           f. How to cut nerve, clamp and pull under tension, tie the nerve at the proximal most
+               point of the nerve and sharply divide distal to the tie at 1cm and let nerve retract
+               1cm distally, let nerve retracted in and cut suture
+           g. Remove distal part of the leg
+   6. Wash first. Myoplasty in ischemic limb, myodesis (to improve adductor moment of the
+      proximal stump) for young patient, traumatic, non ischemic limb.
+           a. Adductor myodesis: drill 3.2mm hole at the lateral aspect femur, pull the adductor
+               & hamstring muscle to lateral side of femur and thigh in adduction and extension.
+   7. Secure hemostasis, Drain if necessary (to drain hematoma)
+   8. Closure of fascia
+   9. Subcutaneous and Skin closure
+
+
+
+
+Below Knee Amputation
+   1. Position: Supine, apply tourniquet for standby
+   2. Landmark: joint line or tibial tuberosity
+   3. Skin incision: 15cm from joint line (2.5cm for every 30cm of patient height) or 10cm from
+      tibial tuberosity (at least 12.5cm from the joint line to put on prosthesis)
+          a. Long posterior myocutaneous/Burgess flap: length of posterior flap is at least 1cm
+               more than AP diameter of the leg at bone section, anterior ⅔ posterior ⅓
+   4. Superficial: skin, subcutaneous, deep fascia
+                                                                                                 7
+
+
+
+   5. Divide anterior compartment, anterior tibialis, anterior tibial artery & vein (ligate
+       together), deep peroneal nerve
+   6. Proceed to divide lateral compartment muscles
+   7. Tibial bone cut at planned level, with anterior chamfer, fibula cut 1cm shorter than tibia
+   8. Cut the posterior tibialis, ligate peroneal vessel and posterior tibia vessels, tibial nerve
+   9. Divide posterior compartment, gastrosoleus at the level of posterior flap (but deep
+       posterior muscles removed from the flap)
+   10. Wash + hemostasis
+   11. Bone wax in paeds patient to prevent appositional bone growth (+Ertl procedure)
+   12. Myodesis in non ischemic limb
+   13. Closure in layers
+
+
+
+
+According to Rehab, their main concern about the bka stump is the length, lever arm for
+prosthesis. Less than 8cm is an inefficient lever arm. 15 cm is optimal, good fitting with most
+socket, and good lever arm for function. Therefore, i question the rationale for using ratio or % for
+different size people, eg short stature or child, rehab books say use 40-50%. Last i check with
+rehab people, they say they don't use % or ratio since too short stump, no socket size or fitting,
+because of socket in malaysia market only works well with more than 8cm.
+Furthermore, books can claim all they want about availability of new prosthesis, we still procure
+ours from local agents, with Fundings from SOCSO, zakat, PTB, JPA.
+So the safe answer would be to check with rehab if they can fit shorter stump, maybe need custom
+or overseas etc (procuring a rare design). This is in case of small pts like skeletal dysplasia etc.
+                                                                                             8
+
+
+
+In paeds, different consideration
+   -   Due to growth plate the stump will grow in length
+   -   Appositional bone formation will result in bone overgrowth.
+Therefore, calculate remaining growth and stump length chosen so that at maturity, pt has
+functional stump length. (If transtibial is chosen)
+
+
+Border Ray Amputation (1st/5th MTB)
+   1. Patient in supine
+   2. Racquet incision over 1st or 5th MTB with longitudinal incision centered over shaft of
+      metatarsal
+   3. Full thickness incision to bone
+   4. Disarticulate MTPJ from plantar aspect
+   5. Cauterize digital arteries
+   6. Bone cut over the shaft from proximal plantar medial to distal dorsolateral (if 5th MTB:
+      proximal plantar lateral to distal dorsomedial - just to get smooth shape of the stump)
+   7. If disarticulate the tarsometatarsal joint, preserve medial cuneiform and consider
+      reattachment of tibialis anterior (if 5th MTB ray amputation, keep base)
+   8. Close wound single layer with non absorbable suture if wound permits
+                                                                                             9
+
+
+
+
+Ray Amputation (Central)
+  1. Patient in supine
+  2. Longitudinal incision over dorsum of metatarsal (if one toe is to be removed, if two toes
+     then incised in between MTB shaft)
+  3. Full thickness incision to bone
+  4. Dislocate MTPJ
+  5. Cut away extensor tendons
+  6. Dissect away intrinsic muscles on either side
+  7. Bone cut is transverse with obliquity from proximal plantar to dorsal distally (avoid
+     pressure at the undersurface (can also disarticulate at cuneiform or cuboid)
+  8. Lift up the bone proximal to distal and clear undersurface
+  9. Closure depending if the wound allows, usually left open.
+                                                                                            10
+
+
+
+
+Discectomy
+  1. Microdiscectomy is doing discectomy with aid of loupe or microscope
+  2. Definition: surgery procedure to remove abnormal intervertebral disc
+  3. Indication:
+         a. Progressive neurologic deficit/cauda equina syndrome
+         b. Symptomatic relief in PID
+  4. Contraindications
+         a. Spinal stenosis
+         b. Facet joint degeneration
+         c. Calcified disc herniation
+         d. Pain from other sources
+  5. Complications:
+         a. Bleeding
+         b. Infection
+         c. Nerve root injury
+         d. Dural tear
+         e. Recurrence
+         f. Complications of positioning: blindness, pressure sores, BPI tractional nerve injury,
+             meralgia paresthetica
+  6. Position:
+         a. Prone
+         b. Jackson table
+         c. Wilson frame: to open interlaminar space, reduce lumbar lordosis
+         d. Protect bony prominences with adequate padding
+         e. Flex knee flex hip: to open interlaminar space(relax hamstring)
+         f. Free abdomen: prevent venous congestion and epidural vein dilatation/congestion
+             thus reduce intraoperative bleeding
+         g. Operated level perpendicular to floor by tilting table
+         h. Check level of imaging with I/I, mark level of operation
+         i. Square drape
+  7. Skin incision: spinous process upper vertebra to spinous process lower vertebra
+  8. Superficial: subcutaneous, fascia in line with skin incision
+         a. Gelpi retractor
+  9. Deep dissection (use cobb’s retractor and diathermy):
+         a. Lumbar paraspinous muscles down to spinous process
+                 i.  Erector spinae:
+                         1. iliocostalis (lateral)
+                         2. Longissimus (intermediate)
+                ii.   Multifidus (medial)
+         b. Detach paraspinal muscle subperiosteally
+         c. Expose lamina until facet joint but not violating facet joint
+         d. Koros retractor inserted to retract paraspinal muscle
+                                                                                              11
+
+
+
+           e. Check interlaminar space with macdonald/towel clip then i/i
+           f. Subperiosteal dissection of laminar above and below, elevelate interlaminar soft
+               tissue
+           g. Laminotomy: curved karlin curette to free inferior edge of lamina, create space
+               between laminar and ligamentum flavum
+           h. Use burr to thin down the lamina’s inferior edge then use kerrison to rongeur
+               laterally until 5mm of pars interarticularis
+           i. Remove flavum
+           j. Identify nerve root and dural sac
+           k. If shoulder disc, retract nerve root medially, remove disc, annulotomy if hole not
+               big enough
+                   i.  If axilla disc, partial fragmentectomy first
+                  ii.  Then retract nerve root medially
+                 iii.  Then complete the fragmentectomy
+           l. Remove disc inside intervertebral disc space using pituitary forcep
+           m. Flush the disc space using syringe and sucker tip
+           n. Check the nerve if free: check mobility of nerve root side to side, using pennfield
+               and trace nerve root to foramina to make sure its free
+           o. Check for dural leak (ask anest to do valsalva maneuver)
+           p. Secure hemostasis
+           q. Closure in layers
+    10. Dural tear
+           a. Repair leak
+           b. Check if leaking after repair
+           c. Put in reverse trendelenberg position (head up)
+           d. Put drain
+           e. Strict bed rest 24 hours
+           f. Gradual prop up - if headache, drop the head
+                   i.  If no headache, then can start ambulate
+           g. Re-explore if persistent drain, or persistent headache
+           h. Methods of repair
+                   i.  Direct repair using prolene 8/0
+                  ii.  Fat patch/ Fascia patch
+                 iii.  Synthetic graft
+                 iv.   Augment with fibrin glue
+
+
+
+Anterior Cervical Approach (Smith Robinson approach)
+Surgical technique
+·   Position
+    ●   o Supine
+    ●   o With or without traction
+                                                                                                  12
+
+
+
+    ●   o Anchor the ETT to the right
+    ●   o Insert NG tube (to assist the recognition of esophagus intraoperative)
+    ●   o Neck slight extension with roll tower btw the interscapular region
+    ●   o Head rotate to the contralateral (rt)
+    ●   o Shoulder tape and pulled inferiorly (for II)
+·   Determine the level of surgery
+    ●   o Determine the bony landmarks (hyoid c3, thyroid c4-5, cricoid c6)
+    ●   o Shoot II to determine the level
+·   Incision
+    ●   o Make transverse skin crease incision at appropriate level
+    ●   (Vertical incision for extensile approach for multiple levels)
+    ●   o Extend from the midline to the posterior border of the SCN
+    ●   o Left side is preferred as recurrent laryngeal nerve is more fixed compare to the Rt
+        (winds around ligamentum arteriosum)
+·   Superficial Dissection
+    ●   o Incise superficial fascia over platysma
+    ●   o Spit or divide platysma
+    ●   o Identify anterior border of SCM
+    ●   o Incise deep cervical fascia just anterior to SCM
+    ●   o Retract SCM laterally and strap muscles medially (sternohyoid and sternothyroid)
+    ●   o Identify the carotid pulse
+    ●   o Incise the pretrachial fascia immediate anterior to the carotid sheath
+    ●   o Retract the carotid sheath and SCM laterally and esophagus, trachea and strap m
+        medially
+    ●   o Localize superior and inferior thyroid arteries and tie off if necessary
+·   Deep dissection
+    ●   o Identify the longus coli and anterior border of cervical vertebra
+    ●   o Split prevertebral fascia and anterior longitudinal ligament in btw the 2 longus coli
+        muscles
+    ●   o Be aware of sympathetic chain that lies on longus colli lateral to vertebral body
+    ●   o Subperiostally elevate the longus colli to expose anterior surface of vertebral body
+    ●   o Retract longus colli muscles and ALL laterally
+    ●   o Identify level with needle in disc space and lateral x ray
+Complications
+·   Retropharyngeal haematoma
+    ●   o Will compromise the airway and breathing
+    ●   o Tense swelling under the incision
+    ●   o Require immediate decompression and evacuation of haematoma
+·   Neural injury
+                                                                                                13
+
+
+
+    ●   o RLN, Sympathtic trunk, Cervical cord and nerve root
+·   Vascular injury
+    ●   o Carotid vessels, Vertebral artery
+·   Esophagus
+    ●   o Dysphagia
+    ●   o Esophagus perforation
+
+
+
+
+Anterior Cervical Discectomy and Fusion (ACDF) -
+Orthobullets
+Discectomy
+1. Place caspar pins and distract across disc space.
+2. Sharply incise the anterior annulus and remove the ALL
+3. Remove disc material until PLL visualized
+    ●   use curettes and rongeurs to perform the diskectomy to the uncovertebral joints laterally
+    ●   these joints are recognized by the upcurving of the endplate at the uncus
+4. Clear endplates
+    ●   use a burr to remove any anterior osteophytes from the endplates
+5.Lateralize discectomy
+Interbody Graft Placement
+1. Open up the disk space
+    ●   use skeletal traction, lamina spreaders or vertebral screws to distract the disc space 2mm
+        greater than preexisting disc height or a total of 5mm
+    ●   overdistraction of the disc space more than 4 mm from preexisting disk height can result in
+        graft collapse and pseudoarthrosis
+2. Create vascular channels
+    ●   burr the endplates to create a flat surface on both sides of the intervertebral space
+    ●   create 3 to 4 mm holes in the middle of the endplates
+3. Place graft
+    ●   place autograft and insert 2 mm beyond the vertebral bodies
+    ●   graft should be stable to compression after the removal of skeletal traction
+Anterior Cervical Plate Fixation
+                                                                                                14
+
+
+
+1. Select appropriately sized plate
+    ●   plate should span from the middle or proximal portion of the superior vertebra to the
+        middle or inferior portion of the distal vertebra
+2. Create a contoured surface
+    ●   use a burr to remove osteophytes from the anterior aspect of the vertebra
+3. Fix plate to the spine
+    ●   use screws to fix plate to the spine
+    ●   angle the screws away from the graft to increase rigidity in flexion and extension
+4. Confirm placement of screws and plate with fluoroscopy
+
+
+Split Skin Grafting
+    1. Indications; acute skin loss, chronic skin loss, adjunct to muscle flap
+    2. Contraindications: active infection, active bleeding, known cancer, exposed bone w/o
+       periosteum, exposed cartilage w/o perichondrium, exposed tendon w/o paratenon, over
+       joints, over aesthetic areas like eyes, mouth, face, previously irradiated skin
+    3. Complications
+           a. Early
+                   i.  Bleeding/Hematoma
+                  ii.  Seroma - Failure of graft to take
+                 iii.  Infection
+                 iv.   Contracture - primary; inadequate donor site
+           b. Late
+                   i.  Contracture - secondary
+                  ii.  Numbness
+                 iii.  Graft breakdown
+                 iv.   Aesthetics: mesh, hypo/hyperpigmentation
+    4. Equipment:
+           a. Humby knife
+           b. Electric Dermatomes
+           c. Mesher
+           d. Mesh carrier 2 to 1, 3 to 1
+           e. Paraffin oil
+           f. Adrenaline soaked gauze
+           g. Skin staplers/Absorbable sutures (chromic catgut)
+           h. Jelonet/Bactigrass with bolster
+           i. Donor site flavin emulsion
+    5. Position: supine without tourniquet
+    6. Landmark: Common donor site include lateral thigh, trunk, hypothenar (for finger tip)
+    7. Debridement of recipient bed: until healthy bleeding tissue at the base, freshen edges
+    8. Measure recipient wound bed - add 10-40% to cover for primary contracture
+                                                                                              15
+
+
+
+    9. Connect dermatome to air source - check for high pitched hum
+    10. Apply dermatome blade (1 inch or 4 inch blade according to size of the wound)
+    11. Turn the dial on the side of the blade to set the thickness: 0.15-0.3 mm for thin STSG
+    12. Mark the length of donor site with sterile marker
+    13. Apply mineral oil to donor skin
+    14. Assistant to make donor site taut by pulling in opposite directions parallel to direction of
+        dermatome path
+    15. Switch on dermatome and place 45 degrees to skin, after touching skin → flatten
+        dermatome parallel to skin
+    16. Apply firm downward pressure on dermatome as it glides forward
+    17. Upon reaching length that was marked, angle dermatome upward 45 degrees
+    18. Turn off dermatome, use blade to cut the skin graft from donor site
+    19. Remove skin from dermatome using non tooth forceps
+    20. Put SSG in NS, apply adrenaline soaked gauze at donor site
+    21. Mesh the SSG using 2 to 1 or 3 to 1 mesher
+    22. Gently place SSG to donor site dermis side downwards (dermis has lighter shade, skin graft
+        always curl down toward the dermis)
+    23. Secure graft with stapler or suture
+    24. Apply bactigrass/jelonet with bolster and tie-over non-absorbable suture
+    25. Dress donor site with flavin emulsion
+    26. Post op care
+            a. Wound inspection of recipient site only after day 7 (graft becomes adherent after 5
+                to 7 days) - graft should appear pink indicating successful inosculation and
+                revascularization
+            b. After that EOD bactigrass with fluffy gauze dressing or VAC
+            c. Resume shower at 2 to 3 weeks
+            d. Lotion application to promote continued healing
+
+
+Knee Scope
+Position:
+
+
+•       Supine position
+•       Well-padded tourniquet at the mid-thigh
+•      Lateral support (to ease medial compartment access by valgus force), foot rest (allow 90
+degrees flexion during assessment of the knee)
+Landmarks:
+•       Anterolateral:
+    ●   o      Flex and extend the knee while palpating for the knee joint lines
+    ●   o      Move the finger medially to feel for the resistance of the patellar tendon
+    ●   o      Flex knee to 90
+                                                                                                    16
+
+
+
+     ●   o     Feel the soft spot then make a 8mm transverse/ vertical incision 1 to 1.5cm
+         proximal to the joint line
+•        Anteromedial:
+     ●   o       Identify the medial soft spot
+     ●   o       8mm incision similar to the lateral incision (will be higher than the lateral as the
+         plateau is higher)
+     ●   * No internervous plane
+Surgical dissection:
+•      Stab incision continue till the patellar retinaculum, give will be felt when it has past
+through the retinaculum
+•        Insert the trochar avoiding hitting the femur with the knee in flex position
+•        Carefully extend the knee while advancing the arthroscope into the suprapatellar pouch
+•        Remove the trochar and insert a 30 scope
+•       To switch on the irrigation fluid before the camera to avoid thermal damage to the
+cartilage
+Order of scope:
+1.       Suprapatellar pouch – synovium and loose bodies
+2.      Keeping the knee extended, withdraw the scope into the PFJ – patella and trochea groove
+cartilage
+3.     Keeping the knee extended, move the scope into the lateral gutter – popliteus insertion,
+loose bodies at the popliteal hiatus
+4.     Still in extended position, swipe the scope to the lateral compartment of the knee –
+anterior part of the lateral meniscus
+5.       Move the scope medially to look at the medial gutter
+6.     Move the scope to the centre of the knee and gently flex the knee to 90 allowing the scope
+to enter the medial compartment of the knee – cartilage of the femoral and tibial condyle, medial
+meniscus. Apply valgus and ER to observe posterior horn of the meniscus
+7.       Withdraw the scope into the intercondylar notch to observe the ACL and PCL
+8.      Make the figure of 8 while maintaining the scope at the intercondylar notch – examine the
+entire lateral compartment – femoral and tibial condyles and the lateral meniscus
+Danger:
+•        Cartilage
+•        Meniscus
+Secondary portals:
+•        Posteromedial portal
+                                                                                17
+
+
+
+o      function
+       helps visualize posterior horn and PCL
+o      location & technique
+       1 cm above joint line behind the MCL
+•      Posterolateral portal
+o      function
+       helps visualize posterior horn and PCL
+o      location & technique
+       1 cm above joint line between LCL and biceps tendon
+•      Transpatellar portal
+o      function
+       used for central viewing or grabbing
+o      location & technique
+       1 cm distal to patella and splits the patellar tendon
+       do not use if performing a bone-patella-bone graft harvest
+•      Proximal superomedial portal
+o      function
+       used for anterior compartment visualization
+o      location & technique
+       4 cm proximal to patella
+•      Far medial and far lateral portals
+o      function
+       used for accessory instrument placement
+       often helpful for loose body removal
+o      location & technique
+       place where can be best utilized for need
+
+
+ACL reconstruction
+Graft harvest:
+•      Make an oblique incision at 2FB medial and distal to tibial tuberosity
+•      Inverted L shape incision over the sartorial fascia
+                                                                                                    18
+
+
+
+•       Identify ST + gracilis tendon, cut at their insertion then hold with kocher seperately. Clear
+the links of the ligaments, Gracilis cephalad, semi T caudad
+•       Pass the end of the tendons through the stripper using the grasper
+•       Strip the tendon separately by controlled stripping aiming towards their origin
+Tendon preparation:
+•       Clear the muscles off the tendon
+•     Fold the tendon into half to get at least 18cm of length – can fold 3x if tendon is long (ideal
+diameter >8mm, smaller tendon – risk of tendon rupture)
+•       Suture the tendon ends using looping technique with ethibon 2
+•       Static preconditioning = 15 pounds for 15min
+•       Soak the graft into vanco diluted solution
+•        Mark on the graft: 1st marking = tunnel length, then 2nd marking = tunnel length + 6mm
+(half of the diameter of the endo-button)
+
+
+Femoral tunnel preparation:
+Transportal technique:
+•       Advantage as compare to transtibial technique: better visualisation of the native ACL
+insertion site, able to get more anatomical ligament recon position
+•      Identify the resident’s ridge on the medial aspect of lateral femoral condyle (ACL insertion
+behind this ridge) ​[lateral intercondylar ridge = insertion of ACL, lateral bifurcate ridge separate
+AM from PL bundle insertion]
+●      Measure the offset from the posterior border of the femoral condyle, to leave at least 2mm
+    rim of bone to prevent posterior cortex blow-out (calculation: if the graft diameter is 8mm,
+    radius 8mm/2 = 4mm, 4mm + 2mm = 6mm (offset))
+•       Flex the knee maximally to prevent wire emerging from the posterior cortex of femur
+•        Place the guide wire aiming at 10 o’clock (right knee) or 2 o’clock (left knee), as a vertically
+placed graft – at 12 o’clock does not provide rotational stability but good in AP translation
+stability only (address the AM bundle but not the PL function)
+•       Measure the total length
+o       Dr. Teo said 1030 position
+•       Next, endobutton reamer - Measurement (i.e 40mm – total tunnel length , minus 15mm
+–loop, + 6 button to flip)
+                                                                                                  19
+
+
+
+
+Tibial tunnel preparation:
+•      Position: midway between the tibial crest and the posterior edge of the medial tibial
+•      Adjust 55 degrees on the tibial jig (Prof Azhar favourite question)
+•     ACL Foot print – just medial to the posterior edge of the anterior horn of lateral meniscus
+(between the tibial eminence)
+•      Reamer size according to graft size measured earlier
+•      Pass tendon through thru the tunnel
+•      Make sure the endobutton has flipped on the femoral cortex
+•      Cycling 20x (full rom) - creep and stress relaxation. (why 20x? 10 vs 20 got difference.
+More than 20 no difference)
+•       Dynamic tension at 30 degrees – refer to tension flexion curve of ACL (ACL is least tension
+on at 30 degrees of flexion. Fixing it at 30 degrees prevent laxity of graft during ROM)
+•      While doing dynamic tensioning: provide axial load and posterior translation of tibia
+•      Put in the interference screw: 1mm bigger than the graft diameter
+•      Bio-interference screw made of PLGA – polylactic cogycolic acid
+
+
+
+
+Shoulder scope
+Most commonly used scope is angulated at 30 degrees (to increase the view of the surgeon)
+                                                                                                 20
+
+
+
+Position:
+•      Supine beachchair position – to reduce venous congestion, easy conversion to open
+deltopectoral approach if needed
+•       Shoulder to be freed of the edge of the bed allowing access to both sides of the joint
+•       Can be lateral position with traction of the affected limb
+Landmarks:
+•       Acromion
+•       Coracoid process – drop fingers distally 1 inch from the anterior edge of the lateral 1/3rd
+of the clavicle. Press posteriorly and laterally in an oblique line
+Incision:
+•       Posterior portal:
+o     2cm inferior and 1cm medial to the posterolateral tip of the acromion process aiming
+towards coracoid process
+o       Internervous plane: teres minor (axillary nerve) and infraspinatus (SSN)
+•       Anterior portal:
+o       Half way between the coracoid process and the tip of acromion
+o        Internervous plane: pectoralis muscle (medial & lateral pectoral nerve) and the deltoid
+(axillary nerve)
+o       Locate the position using a spinal needle and observe using the posterior portal/ passing
+the trochar through the posterior portal and locate the position at the anterior skin
+•       Lateral portal:
+o       2 cm inferior to the lateral acromion process
+o       Through the deltoid muscle
+o       Often used for subacromion decompression
+
+
+
+
+Order of scope:
+1.      Insert a 30 arthroscope through the posterior portal
+2.      Identify the biceps tendon and its origin as it runs from superior to inferior
+3.      Rotate the scope superiorly to visualize the SSP
+4.      Rotate the scope and the humeral head to visualize the ISP and the TM
+5.     Next, the anterior triangle of the shoulder (biceps tendon superior edge of the SS and the
+glenoid). Marks the safe spot for entry through the anterior portal
+                                                                                                 21
+
+
+
+6.     Pass the scope to the upper anterior margin of the glenoid and rotate the scope inferiorly
+to examine the GH complex (may need to distract the GH joint or use a 70 scope)
+7.      Pass the scope anteriorly into the anterior triangle and rotate the scope as to look
+inferiorly into a space underlying the SS (a frequent site for loose bodies)
+8.     Redirect the scope inferiorly and rotate the scope posteriorly to allow access to the
+posterior recess of the shoulder
+Structures at risk:
+•       Posterior:
+o       Axillary nerve when the portal is very inferiorly placed – leaves the posterior wall of the
+axilla by penetrating the quadrangular space. It winds around the humerus running on the deep
+surface of the deltoid muscle about 7cm inferior to the tip of the acromion
+o       SSN if portal is made too medially – the nerve runs around the base of the spine of the
+scapula as it runs around the base of the spine of the scapula as it runs from the supraspinatus
+fossa to the infraspinatus fossa
+•       Anterior:
+o       Axillary nerve if the incision is made superiorly
+o       Musculocutaneous nerve – enters the elbow flexor 2 to 8 cm distal to the coracoid process
+•       Cephalic vein
+•      Acromial branches of the thoraco-acromial artery – lie along the medial side of the
+coraco-acromial ligament
+Secondary portals:
+•       Anteroinferior (5 o'clock) portal
+o       function
+        placement of anchors in anterior labral repair
+o       location & technique
+        located slightly inferior to coracoid
+        this portal is usually placed under direct supervision from the posterior portal with aid of
+spinal needle
+•       Posteroinferior (7 o'clock) portal
+o       function
+        placement of anchors for posterior labral repair
+o       location & technique
+        this portal is usually placed under direct supervision from the posterior portal with aid of
+spinal needle
+                                                                                                 22
+
+
+
+•      Nevasier (supraspinatus) portal
+o      function
+       anterior glenoid visualization and SLAP repairs
+o      location & technique
+       located just medial to lateral acromion
+       goes through supraspinatus muscle (suprascapular nerve)
+•      Port of Wilmington (anterolateral) portal
+o      function
+       Used to evaluate/repair posterior SLAP and RTC lesions
+o      location & technique
+       just anterior to posterolateral corner of acromium
+        this portal is usually placed under direct supervision from the posterior portal with aid of
+spinal needle
+
+
+
+
+AAOS journal - must know a few for each position
+
+
+Ankle scope
+Anteromedial portal:
+                                                                                                 23
+
+
+
+•      Main viewing portal
+•       Just medial to tibialis anterior tendon (placed away from the medial malleolus to ensures
+that visualization will not be obscured by the medial malleolus)
+•       Injection of the ankle joint with saline using a 22 gauge spinal needle – facilitate placement
+of the arthroscope
+•      Danger: greater saphenous vein and nerve
+
+
+Anterolateral portal:
+•       Medial to the lateral malleolus at the soft spot lateral to the peroneus tertius tendon, at
+the level of the ankle joint (approximately proximal to the tip of fibula)
+•     22 gauge needle used to identify the position parallel to the tibiotalar joint and used as a
+temporary outflow
+•      Common error: too distally placed portal. Ideally 5-10mm proximal to the anteromedial
+portal
+•      Structures at risk: dorsal branch of the SPN
+Posterolateral portal:
+•       2cm proximal to the tip of the lateral malleolus, medial to the peroneal tendons and lateral
+to the TA
+•      Common error: too distally placed portal – obscure visual
+•      Structures at risk: sural nerve, lesser sapheneous vein
+Posteromedial portal
+   ● function
+         ○ posterior viewing portal for access to os trigonum
+   ● location and technique
+         ○ just medial to achilles tendon
+
+
+
+
+Ankle block
+                                           24
+
+
+
+
+Superficial peroneal nerve
+8-10 cm prox to tip of lateral malleolus
+Anterior to subcut border of fibula
+                                                                                              25
+
+
+
+
+Sural nerve
+5cm prox to tip of lateral malleolus
+Sural n is between peroneus longus and lateral border of achilles t
+
+
+Deep peroneal nerve
+4-5cm prox to ankle joint between tib ant and EDL, lateral to a deeply situated EHL, deep to the
+superior extensor retinaculum
+
+
+Saphoenous nerve
+3-5 cm prox to tip of medial malleolus, medial and deep to greater saphoenous vein
+
+
+Tibial nerve
+5cm prox to tip of medial malleolus
+Nerve is lateral to tbial artery which is located midway between posterior border of tib post and
+EDL
+                                                                                               26
+
+
+
+
+Digital block blocks 4 nerves, 2 dorsal digital, 2 volar digital
+Inject from dorsal, inject subcut to create wheal the advance volar and inject subcutaneously
+another wheal, remove needle repeat on the other side, avoid circumferential injection as this can
+compromise digital artery blood flow.
+
+
+Total Hip Replacement
+Definition: A surgical procedure where diseased cartilage and bone of the hip joint is replaced with
+artificial material.
+
+
+
+
+Indications:
+
+        ●      Primary/Secondary Hip Osteoarthritis with significant pain & functional limitations
+                                                                                          27
+
+
+
+       ●    Tumour
+
+       ●    Neck of Femur fractures in active patients
+
+
+Contraindications:
+
+       ●    Medically unfit
+
+       ●    Active infection: locally & systemically
+
+       ●    Poor Soft Tissue
+
+       ●    Rapidly Progressive Neurological Disorder/Muscular weakness
+
+       ●    Loss of Hip Abductor
+
+
+Complications
+
+       ●    Acute
+
+                ○ Bleeding
+                    ■ Vessel: branches of obturator artery, 1st perforating branch of
+                    profunda femoris artery, iliac vessels, superior gluteal artery
+                    ■ Bone: Reamed acetabulum and femur
+             ○ Nerve
+                    ■ Femoral Nerve, Sciatic Nerve, Superior gluteal nerve
+             ○ Fractures
+                    ■ Femoral: neck during broaching, distal femur during dislocation
+                    ■ Acetabulum: during reaming
+             ○ Venous Thromboembolism
+             ○ Cement Syndrome
+       ●    Delayed
+             ○ Postoperative dislocation
+             ○ Infection: Superficial & Deep
+             ○ Limb length discrepancy
+             ○ Heterotopic Ossification
+             ○ Component wear
+             ○ Osteolysis
+
+
+Implant Choice
+
+       ●    Hybrid THR
+
+                ○ Cementless cup: longer lasting fixation due to bone ingrowth, shorter
+                operating time, better functionality
+                                                                                               28
+
+
+
+              ○ Cemented stem: more forgiving, low fracture risk, easy to revise/remove
+              during revision, able to control version of the stem during insertion, less anterior
+              thigh pain
+       ●     Ceramic on Highly Cross linked Polyethylene
+              ○ Lowest revision rate in Australian registry
+              ○ Lower wear rate
+
+
+Templating
+
+Process of anticipating size & position of implant prior to surgery
+
+   1. Assess suitability of radiograph
+
+             ○ Centered on symphysis pubis including bilateral hips and proximal femur
+             ○ Obturator foramen symmetrical bilaterally
+             ○ Hips in IR 15degrees to identify proper neck shaft angle and offset
+             ○ Magnification similar to that of the template (usually 20%)
+   2. Assess bone deficiency or osteophyte
+
+             ○ To prepare for augment
+   3. Limb length discrepancy
+
+             ○ Draw line from ischial tuberosity or teardrop
+             ○ Draw line from lesser trochanter
+             ○ Measure distance and compare both side
+   4. Acetabular cup size (ilioischial is medial + teardrop is inferior border), determine center of
+      rotation of acetabulum
+   5. Determine center of rotation of the femur Head and Offset femur
+   6. Femoral stem size, align to the offset, depth of stem = distance from shoulder of implant to
+      the GT
+
+
+Position
+
+       ●     Lateral decubitus position
+
+       ●     Pelvis perpendicular to the floor
+       ●     Both ASIS in the same plane
+       ●     Stabilize pelvis with pelvic support
+       ●     Adequate padding over bony prominences (+axillary roll)
+       ●     Shoulder in line with pelvis
+       ●     Hips and knee flexed to about 45degrees
+                                                                                             29
+
+
+
+
+Skin Prep
+
+       ●    U-drape to cover perineum
+
+       ●    Paint from umbilicus to the ankle
+       ●    Drape, wrap the foot
+       ●    Sterile marker pen to mark landmarks
+       ●    Iodine impregnated adhesive film
+
+
+Approach (Posterior/Southern)
+
+       ●    Landmark
+
+              ○ Greater trochanter
+              ○ Shaft of femur
+       ●    Incision
+              ○ Posterior to edge of GT
+              ○ 15 cm straight line with hip in 45degrees flexion
+              ○ Starting 8cm proximal to GT
+       ●    Superficial dissection in line with skin incision
+              ○ Subcutaneous tissue
+              ○ Fascia lata
+              ○ Iliotibial band
+       ●    Deep dissection
+              ○ Extend the hip and flex the knee to relax the sciatic nerve
+              ○ Divide Gluteus maximus along its fibers (Structure at risk: Superior & Inferior
+              Gluteal Nerve & Vessel 5cm proximal to GT)
+              ○ Excise bursa under the Gluteus maximus, IR femur, dissect fat (structure at
+              risk: sciatic nerve in the posterior flap at risk of injury by retractors)
+              ○ Look for piriformis tendon, pass artery distal to it and place a stay suture
+              ○ Cut Superior gemellus, Obturator Internus, inferior gemellus at its insertion
+              ○ Cut Quadratus femoris 50% (structure at risk: branch of lateral circumflex
+              femoral artery, part of cruciate anastomosis)
+              ○ Capsulotomy (inverse T)
+
+
+Bone Preparation
+
+       ● After dislocate the hip with internal rotation, with the hip flex 45, IR with leg
+       vertically facing upwards prepare for neck cut
+
+       ●    Cut neck along a line 1cm proximal to lesser trochanter connected to piriformis fossa
+       ●    Prepare acetabulum
+              ○ Place retractors
+                     ■ Superior: steinman pin or hohmann retractor
+                                                                                   30
+
+
+
+             ■ Anterior: lever along anterior wall of acetabulum (structure at risk:
+             femoral artery and nerve)
+             ■ Inferior: Transverse acetabular ligament***(lowest border of
+             acetabulum, don’t start reaming without seeing it)
+      ○    Remove soft tissue: labrum, ligamentum teres
+      ○    Remove osteophytes
+      ○    Identify horseshoe shape of the acetabulum floor
+●   Ream
+      ○ Starting size: 1-2mm smaller than measured femoral head
+      ○ Direction: insert reamer perpendicular to table, drop to 45 degrees and push
+      away from you about 15 degrees for anterversion
+      ○ Lewinnek safe zone: 40+/-10 degrees of abduction, 15+/-10 degrees of
+      anteversion
+      ○ Sequential increase reamer size by 2mm
+      ○ Ream until
+             ■ In cemented cup: honeycomb appearance
+             ■ In cementless cup: punctate bleeding
+      ○ Cup size
+             ■ In cemented cup: line to line, or over ream by 2mm depending on the
+             system (some companies made cup smaller by incorporating cement mantle
+             using cement spacers[knobs])
+             ■ In cementless cup: press fit (under ream by 1-2mm smaller than cup
+             size)
+             ■ Wash the acetabulum, prepare with hydrogen peroxide gauze
+             ■ Cementless cup = outer shell + liner (can be poly or ceramic)
+             ■ Cemented cup = polyethylene cup plus cement and pressurize using
+             pressurizer handle
+
+
+
+      ○    Prepare femur
+             ■ In hip flexion 45 degrees, knee flexed 90 degrees, IR of the femur until
+             leg vertical, and hip adducted
+             ■ Box Chisel used to make box cut at piriformis fossa at the junction
+             between middle ⅓ and posterior ⅓ (to prevent hitting the anterior cortex of
+             the femoral shaft due to anterior bowing)
+             ■ IM perforator used to find the canal (directed to the popliteal fossa)
+             (Prof Azhar: blunt tapered reamer)
+             ■ Sequential IM reamer
+             Anteversion refer to shaft of tibia 15'
+             ■ Sequential broaching until templated size is reached or resistance felt
+             (resist rotation)
+             ■ Keep last broach inside for trial; add standard neck and head
+             ■ Reduce the hip
+             ■ Test for stability: Schuck test (vertical & horizontal), extreme ROM
+                                                                                                31
+
+
+
+                       ■ Test for LLD
+                       ■ Test for soft tissue tension: drop kick test (hip abducted, extended and
+                       knee flexed, if soft tissue is tight then when the hip is dropped into
+                       adduction the knee will extend/kick)
+                       ■ Test for combined anteversion (male 25-35, female 25-45)
+                               ● Equator test by Ranawat: with hip in extension and IR 45
+                               degrees, the head is co-planar with the socket
+                       ■ Wash
+                       ■ Insert implants
+                       ■ Closure in layers; repair everything that was incised
+
+
+Post Op Care
+
+       ●     Hydration/Fluids
+
+       ●     Antibiotics 3 doses
+       ●     Adequate non-sedative analgesia to allow early mobilisation
+       ●     Keep wound dry
+       ●     DVT prophylaxis (mechanical and medical)
+       ●     Early rehabilitation
+
+
+
+
+Fasciotomy for Acute Compartment Syndrome of the Thigh
+(Campbell) –Tarlow et al.
+·  Prepare and drape the thigh in a sterile fashion, exposing the limb from the iliac crest to the
+knee joint.
+·   Make a lateral incision beginning just distal to the intertrochanteric line and extending to the
+lateral epicondyle (Fig. 46-5A)
+·   Use subcutaneous dissection to expose the iliotibial band, and make a straight incision in line
+with the skin incision through the iliotibial band (Fig. 46-5B).
+
+
+
+   •     Carefully reflect the vastus lateralis off the lateral intermuscular septum,
+         coagulating all perforating vessels as they are encountered.
+   •     Make a 1.5-cm incision in the lateral intermuscular septum, and using Metzenbaum
+         scissors, extend it proximally and distally the length of the incision (Fig. 46-5C).
+
+
+   •     After the anterior and posterior compartments have been released, measure the
+         pressure of the medial compartment. If pressure is elevated, make a separate
+         medial incision to release the adductor compartment.
+                                                                                              32
+
+
+
+    •      Pack the wound open, and apply a large, bulky dressing.
+
+
+
+
+Double-Incision Fasciotomy for lower leg (Campbell)-
+Mubarak, Hargens
+
+
+•       Make a 20- to 25-cm incision in the anterior compartment, centered halfway between
+        the fibular shaft and the crest of the tibia (Fig. 46-7A). Use subcutaneous dissection
+        for wide exposure of the fascial compartments.
+
+
+
+•       Make a transverse incision to expose the lateral intermuscular septum, and identify
+        the superficial peroneal nerve just posterior to the septum.
+•       Using Metzenbaum scissors, release the anterior compartment proximally and
+        distally in line with the anterior tibial.
+•       Perform a fasciotomy of the lateral compartment proximally and distally in line with
+        the fibular shaft.
+•       Make a second longitudinal incision 2 cm posterior to the posterior margin of the
+        tibia (Fig. 46-7B). Use wide subcutaneous dissection to allow identification of the
+        fascial planes.
+                                                                                       33
+
+
+
+•   Retract the saphenous vein and nerve anteriorly.
+
+
+•   Make a transverse incision to identify the septum between the deep and superficial
+    posterior compartments. Release the fascia over the gastrocnemius-soleus complex for
+    the length of the compartment.
+•   Make another fascial incision over the flexor digitorum longus muscle, and release the
+    entire deep posterior compartment. As dissection is carried proximally, if the soleus
+    bridge extends more than halfway down the tibia, release this extended origin.
+•   After release of the posterior compartment, identify the deep posterior muscle
+    compartment. If increased tension is evident in this compartment, release it over the
+    extent of the muscle belly (Fig. 46-7C).
+•   Pack the wound open, and apply a posterior plaster splint with the foot plantigrade.
+
+
+•   Management of fasciotomy wounds has included primary closure, healing by
+    secondary intention, or split-thickness skin grafting to cover defects, which is
+    necessary in approximately 50% of patients. An alternative is a delayed primary
+    closure, which can be accomplished using the vessel loop shoelace technique.
+                                                                                  34
+
+
+
+
+Fasciotomy of Foot (Orthobullets)
+9 compartments
+   ●   medial
+             ○     abductor hallucis
+             ○     flexor hallucis brevis
+   ●   lateral
+             ○     abductor digiti minimi
+             ○     flexor digiti minimi brevis
+   ●   interosseous (x4)
+   ●   central (x3)
+             ○     superficial
+                         ■     flexor digitorum brevis
+             ○     central
+                         ■     quadratus plantae
+             ○     deep
+                         ■     adductor hallucis
+                         ■     posterior tibial neurovascular bundle
+
+
+Dual dorsal incisions (gold standard)
+
+   ●   approach
+          ○ dorsal medial incision
+                ■ medial to 2nd metatarsal
+                ■ releases 1st and 2nd interosseous, medial, and deep central
+                   compartment
+          ○ dorsal lateral incision
+                ■ lateral to 4th metatarsal
+                ■ releases 3rd and 4th interosseous, lateral, superficial and middle
+                   central compartments
+                                                                                                35
+
+
+
+
+May add medial incision for release of medial compartment (Orthobullets, Emedicine)
+(1) Make a medial foot incision extending from just below the medial malleolus to the proximal
+aspect of the first metatarsal.
+
+(2) Release the fascia overlying the abductor hallucis and flexor digitorum brevis.
+
+(3) Incise and release the medial intermuscular septum longitudinally.
+
+
+
+
+Upper limb Fasciotomy
+Upper arm fasciotomy
+-Lateral incision from deltoid insertion to lateral epicondyle
+- Identify lateral intermuscular septum
+-Release fascia overlying anterior and posterior compartment
+-Protect radial nerve which pierces lateral IM septum to enter anterior compartment in distal
+third of the arm
+                                                                                     36
+
+
+
+
+Forearm Fasciotomy
+Dual incision
+
+Volar incision
+•Decompresses volar compartment(Superficial & Deep), carpal tunnel
+•Incision starts just radial to FCU at wrist and extends proximally to medial epicondyle
+•Antebrachial fascia released – lacertus fibrosus to wrist flexion crease
+•Deep : identify the interval between FCU and FDS
+•may extend distally to release carpal tunnel
+
+
+
+
+Dorsal incision
+•dorsal longitudinal incision from lateral epicondyle to DRUJ
+- Dissect interval between EDC and ERCB
+- Decompress both Dorsal compartment and Mobile wad
+
+
+
+
+Hand Fasciotomy (10 compartments)
+-4 dorsal interossei, 3 palmar interossei, adductor, thenar, hypothenar
+
+•Two longitudinal incisions over 2nd and 4th metacarpals
+•Decompresses dorsal/palmar interossei and adductor compartment
+
+•Longitudinal incision radial side of 1st metacarpal
+•decompresses thenar compartment
+
+•Longitudinal incision over ulnar side of 5th metacarpal
+                                                                                                  37
+
+
+
+•decompresses hypothenar compartment
+
+•Carpal Tunnel Release
+
+
+
+
+Finger Fasciotomy
+•Radial side thumb and little finger
+•Midaxial incision on ulnar side of index,middle and ring
+•Tight fibers of Cleland and Grayson ligaments –digital arteries
+
+
+
+
+                            HALO RING INSERTION
+Indication:
+
+-    Ideal for upper cervical spine
+
+-   Not ideal for lower cervical spine injuries (allows ​intercalated paradoxical motion in the
+subaxial cervical spine​)
+                                                                                               38
+
+
+
+Contraindication(absolute):
+
+-    cranial fracture
+
+-    infection
+
+-    severe soft tissue injury
+
+
+
+
+Preparation:
+
+-    Halo rings of various sizes
+
+-    Titanium pins, locking nuts
+
+-    Ring positioning pins/centralizing pins
+
+-    Torque limiting screwdriver
+
+-    Lignocaine 1%, adrenaline, shaver, antiseptic solution, blade (11, 15)
+
+
+
+Pin positions:
+
+-    Anterolateral pins:
+
+           Slightly above medial 2/3 and lateral 1/3 of eyebrows, avoiding supraorbital and
+           supratrochlear nerves, temporalis muscles
+
+-    Posterior pins:
+
+           Diagonal and slightly lower than anterolateral pins
+
+           1 cm above tips of ears in occipital area (mastoid)
+
+Technique:
+
+1.   Pre-procedure CT done to ascertain skull table thickness and planning of pins locations
+
+2.   Patient placed supine with head supported on headboard
+
+3.   Skin preparation done with shaving and washing of pin insertion sites
+
+4.   Suitable sized halo ring is selected (1-2 cm clearance circumferentially)
+
+5.   Position of halo ring should be below skull equator and above the ear pinna and eyebrow
+
+6.   Ring positioning pins/centralizing pins placed on halo prior to application on patient
+
+7.   Local anesthesia injected to the skin and subperiosteally through pin location on ring
+                                                                                             39
+
+
+
+8.     Small skin incision made over pin insertion sites
+
+9.     Ensure eyes are closed during pins insertion
+
+10. Pins inserted diagonally, with anterior and posterior pins tightened together
+
+11. Pins secured with lock nuts, connect to the vest
+
+12. Post-procedure CT skull done to evaluate depth of pins
+
+13. Reposition of pins that are too deep immediately
+
+14. Retightening of pins that are too superficial after 24 hours
+
+
+
+
+                   Pediatrics                                      Adult
+
+
+                Age less than 10                               Age above 10
+
+
+                      8 pins                                       4 pins
+
+
+                    4 pounds                                     8 pounds
+
+
+     Done under sedation/general anesthesia        Done under local anesthesia sedation
+
+
+
+*Special considerations
+
+          1.   One cortex, 1 mm thickness, consider finger tightening (tip engaged cortex)
+
+          2.   One cortex or two cortices, 2mm thickness: 1 pound (guided insertion)
+
+          3.   Two cortices, more than 2mm thickness: 2 pounds
+
+          4.   Older children or adolescent with 2 cortices, 4mm thickness : 2-4 pounds
+
+          5.   After insertion, repeat CT skull and retighten after 24 hours.
+                                                                                40
+
+
+
+
+                                         SKULL TONG
+INDICATIONS:
+
+-​ S
+   ​ ubaxial cervical fractures
+
+
+
+-​ U
+   ​ ni/bilateral facet joint dislocation
+
+
+
+-​ D
+   ​ isplaced odontoid fractures
+
+
+
+-​ C
+   ​ 1/C2 rotatory subluxation
+
+
+
+-​ S
+   ​ elected hangman’s fracture (type II)
+
+
+
+
+CONTRAINDICATIONS:
+
+-​ P
+   ​ atient with low GCS
+
+
+
+-​ S
+   ​ kull fractures
+
+
+
+
+POSITION:
+
+-​ S
+   ​ upine with arm and leg weight- prevent patient migration
+
+
+
+- can use Reverse Trendelenberg position
+
+TECHNIQUE
+
+1.​ ​Skin preparation with shaving and washing of GARDNER -WELLS pin insertion site
+
+2.​ ​Identify the pins insertion site:
+                                                                                  41
+
+
+
+              -1cm above pinna
+
+              -in line with external auditory meatus
+
+              -below the equator of skull
+
+      *avoid too anterior placement: temporalis muscle and superficial temporal artery
+and vein at risk
+
+3.​ ​Local analgesia injected at the insertion side
+
+4.​ ​Pins tightened until spring loaded indicators protrudes 1mm above surface
+
+5.​ ​Weight target: 10pounds + 5 pounds per level of injury
+
+6.​ ​Put 10 pounds initially
+
+7.​ ​Weight increase by 5 pounds every 30mins with repeat x ray
+
+8.​ ​Stop increase weight when
+
+              -signs/symptoms of neurology present
+
+9. After reduction achieved, reduce to half the weight needed for reduction
+
+
+
+
+Interlocking Nail Femur (AO)
+   1. Indication:
+          a. Femoral shaft fracture (closed, open grade 1,2,3a clean)
+          b. Proximal ⅓ femoral fracture
+          c. Tumor
+          d. Deformity correction and defect
+          e. Others
+   2. Usage of nail (AO)
+          a. Biomechanically superior - load sharing
+          b. Minimally invasive
+          c. Early mobilisation
+          d. Minimal blood loss
+          e. Fracture can be reduced (rotationally, length and angular control)
+          f. Risk of neck fracture/fat embolism
+   3. Usage of reamed nail (Thakur)
+          a. Enlarge medullary canal to allow adequate working length
+          b. Bigger diameter nail better bending strength
+                                                                                           42
+
+
+
+       c. Improves nail bone contact
+       d. Reamed medullary cavity - smooth insertion
+4. Contraindication
+       a. Active infection
+       b. Poor soft tissue condition
+       c. Very proximal fracture (within 5cm from Lesser Trochanter)
+       d. Very distal fractures with comminution (within 5cm from knee joint)
+       e. Contaminated open fractures
+5. Position (by surgeon/myself)
+       a. Template the opposite femur for estimated length of nail and diameter
+       b. Supine on traction table with padding of the bony prominences
+       c. Opposite leg on a leg stirrup
+       d. Ipsilateral arm strapped across the chest
+       e. Trunk laterally flexed toward contralateral side
+       f. Check I/I can come in from opposite side - adequate Ap hip/Lateral 70 degrees/ AP
+           knee/true lateral knee
+6. Landmark
+       a. Greater trochanter - entry point just next to tip of GT and centered on the axial
+           plane
+       b. Shaft of femur - trace proximally to estimate the entry site of the nail about 15cm
+           proximally
+       c. Patella - facing upward to allow for rotational assessment intraop
+       d. 1st web space - to identify lower limb axis
+       e. Iliac crest - upper limit of draping; to allow adequate space for incision/proximal
+           entry
+7. Skin incision
+       a. 5cm incision along the projected line from the shaft of femur about 15cm proximal
+           to GT (20cm if patient is obese); alternatively can use a straight wire in AP view to
+           extrapolate the medullary canal direction proximally to estimate the skin incision
+8. Deep dissection
+       a. Use mayo scissor to bluntly dissect through the gluteus muscle
+       b. Palpate for GT
+9. Entry site
+       a. Using awl
+       b. Check I/I - Ap/Lateral
+       c. Insert ball tip guide wire
+       d. Reduction: use mallet, crutches, manual, bone hook, joy stick with steinman pin,
+           external fixator
+       e. Distally tap the ball tip guide wire into the subchondral bone about 5mm proximal
+           to the intercondylar notch - centered in both ap and lateral views
+       f. Use radiographic ruler to measure the internal diameter of the femur and length
+           (from distal end of femur to piriformis fossa)
+10. Reaming
+       a. Start reamer 9mm and increase by 0.5mm sequentially
+                                                                                               43
+
+
+
+          b. Stop when the chatter between reamer and cancellous bone can be heard
+          c. Ream until 1mm larger than anticipated nail size
+          d. If difficult to pass reamer through the isthmus before reaching the templated size, i
+              will consider using smaller nail
+  11. Assemble the nail to insertion holder
+          a. Insert manually rotating about 90 degrees until final placement
+          b. Once past the fracture site, can use gentle blows of the mallet to progress the nail
+  12. Distal Locking + Backslap technique
+          a. I/I true lateral → distal locking hole is round
+          b. Use tip of blade and tip of drill bit to guide placement of drill bit through the distal
+              locking hole
+          c. Backslap hammer compress the fracture site/reduce the distraction at fracture site
+  13. Assess rotation and reduction
+          a. Rotation:
+                  i.  Check profile of Lesser Trochanter in comparison to opposite side (prior to
+                      positioning) with patella facing upwards - once distal locking screw
+                      inserted, can use nail holder to adjust the rotation of the proximal fragment
+                 ii.  Cortical step off: check the matching thickness of the cortices opposite the
+                      proximal and distal fragment. Only in simple fracture.
+                iii.  Diameter difference size: check the diameter of the femur is the same size.
+                      Only in areas of the femur where the bone is oval shaped.
+  14. Proximal locking through jig
+  15. Insert end cap to prevent bony ingrowth into the implant
+  16. Post op check distal pulses, rotation of the limbs, and length
+  17. Post op management:
+          a. Analgesia
+          b. Antibiotic 3 doses
+          c. Early passive ROM of the knee with isometric quadriceps exercise followed by
+              active ROM of the knee and hip prior to discharge
+          d. If length stable fracture pattern, allow full weight bearing/partial weight bearing
+          e. Follow up for 12 weeks, if healing inadequate → remove static screw for
+              dynamization
+
+
+Sliding Hip Screw/Dynamic Hip Screw (AO)
+  1. Indications:
+         a. Basal neck fracture
+         b. Stable Intertrochanteric fracture (LT attached to distal fragment)
+  2. Contraindications
+         a. Unstable intertrochanteric fracture
+         b. High subtrochanteric fracture
+  3. Benefit
+         a. Cheap
+         b. Easily available
+                                                                                             44
+
+
+
+       c. Allows controlled compression of the fracture
+4. Disadvantages:
+       a. Extensive periosteal stripping
+       b. Biomechanically less stable than cephalomedullary nail (longer lever arm)
+       c. More blood loss
+       d. May delay healing/rehabilitation - larger wound more painful
+5. Choice of Implant
+       a. 135 degrees 2 hole barrel plate
+6. Template:
+       a. The opposite hip for neck shaft angle (whether it is compatible to the implants
+           available
+       b. As well as to know whether reduction is acceptable or not (5’ varus to 20’ valgus of
+           the opposite hip’s neck shaft angle)
+7. Position:
+       a. Supine on traction table with padding of the bony prominences
+       b. Image intensifier from opposite side
+       c. Contralateral leg on leg stirrup
+       d. Ipsilateral upper limb strapped across the chest
+       e. Ensure I/I can see AP hip, Lateral 70 degree hip, True lateral of the proximal femur
+           (in patients with high radius of curvature of the femur where nail RoC mismatch
+           with the femur RoC leading to anterior cortex impingement)
+       f. Reduction maneuver:
+               i.   If stable fracture pattern: traction to disimpact fragment → followed by
+                    internal rotation
+              ii.   If unstable fracture pattern: traction to disimpact fragment followed by
+                    higher degree of IR and more ABduction required to ensure correction of
+                    the varus deformity and posteromedial cortex contact
+       g. If fail → open reduction (use bone spike or hohmann retractor to press on proximal
+           fragment to counter iliopsoas flexion)
+       h. To check if reduction is adequate: compare to opposite hip, center of head is same
+           level with tip of GT
+8. Landmark
+       a. Greater Trochanter
+       b. Use I/I to put guidewire anterior to hip
+       c. Find the estimated skin incision when wire is parallel to center of the neck
+               i.   Using the 135’ barrel plate, the incision is usually 2 fingerbreadth below the
+                    vastus lateralis ridge (lower prominence of the greater trochanter)
+              ii.   The starting point for the cervico-cranial screw (lag screw) is at the level of
+                    the midpoint lesser trochanter)
+9. Skin Incision
+       a. Start a few centimeter distal to GT
+       b. More distal in obese individuals
+       c. Length of incision about 10cm
+10. Dissection
+                                                                                           45
+
+
+
+       a.   Subcutaneous layer
+       b.   Fascia lata sharply incised posterior to Tensor Fascia Lata muscle belly
+       c.   Bluntly mobilise vastus lateralis muscle anteriorly
+       d.   Look for First Perforating Branch of Circumflex artery 5cm distal to vastus lateralis
+            ridge (a.k.a distal part of GT)
+        e. Strip periosteum just enough to sit the plate
+11. Guidewire
+        a. Use free wire place at anterior femur cortex slide into hip joint and tap into femoral
+            head (anteversion guide)
+        b. Center that wire along the axis of the femoral neck (this wire tells us the neck shaft
+            angle + femoral neck anteversion)
+        c. Place the wire guide with corresponding CCD angle on lateral aspect of GT
+            according to neck shaft angle and anteversion that was estimated
+        d. Drill guide wire in aiming for inferior half of neck on AP view and center of the neck
+            on lateral view (aim for a position where TAD is less than 25mm)
+        e. Stop guidewire at subchondral bone
+        f. Measure the length - 10mm
+12. Reaming
+        a. Set triple reamer at the measurement of (f) - triple reamer prepare the bone for lag
+            screw and plate sleeve
+        b. Choose lag screw with measurement of (f) and 2 hole 135 degrees barrel plate
+13. Insert lag screw (if strong bone, use the tap to make threads otherwise fracture will
+    displace)
+        a. Slide plate into the lag screw and use impactor to seat the plate
+        b. Insert screws
+        c. Check position of screws 10mm from subchondral bone in ap and lateral views
+14. Closure in layers
+15. Post op management
+        a. Analgesics
+        b. Antibiotics 3 doses
+        c. Allow full weight bearing
+16. Complications
+        a. Early
+                i.  Bleeding
+               ii.  Hematoma
+        b. Delayed
+                i.  Infection
+               ii.  Non union
+              iii.  Malunion
+              iv.   Loss of fixation/reduction
+               v.   Mortality in 6 months up to 30%
+                                                                                            46
+
+
+
+
+Screw Fix Femoral Neck Fracture
+  1. Indications
+         a. Undisplaced intracapsular femoral neck fracture (Garden 1 &2)
+         b. Displaced femoral neck fracture in young patients (Emergency)
+  2. Contraindications (5P’s)
+         a. Porotic Bone
+         b. Parkinson’s disease - high implant failure rate
+         c. Pauwel High (>50’)
+         d. Physiological age high
+         e. Posterior comminution
+  3. Complications:
+         a. Malunion (coxa vara, coxa valga, shortened neck)
+         b. Non union
+         c. Avascular necrosis
+         d. Implant failure
+         e. Chondrolysis
+         f. Secondary osteoarthritis
+  4. Preparation
+         a. 7.3mm cannulated screw
+         b. Image intensifier
+         c. Traction table
+  5. Positioning:
+         a. Supine on traction table with padding of bony prominences
+         b. Insert CBD and protect genitals during application of pole
+         c. Contralateral leg place in hip flexion on a leg supporter away from the C-arm
+         d. Check the I/I to ensure that the AP hip, lateral hip 70’ can be seen clearly before
+             draping
+  6. Reduction maneuver (only done once to avoid fragmentation of femoral neck and AVN
+     femur head)
+         a. In extension: Whitman’s maneuver
+                i.   Using longitudinal traction of the limb, slight abduction and internal
+                     rotation
+         b. In flexion: Leadbetter maneuver
+                i.   Hip flexion 90’ with knee flexion 90’ and slight adduction
+               ii.   Longitudinal traction along the length of the femur
+              iii.   Internal rotate hip 45’
+              iv.    While maintaining traction, put limb in abduction and external rotation
+         c. Check reduction:
+                i.   Garden index: angle between primary compressive trabeculae and
+                     diaphysis on AP view is 160’ and lateral view is 180’
+               ii.   Lovell’s lines: well reduced neck of femur produces an “S” and inverted “S”
+                     from the convexity of the head and continue as concavity of neck
+                                                                                            47
+
+
+
+               iii.  Reduction of medial cortex must be anatomical
+         d. If unable to achieve closed reduction then open reduction
+                 i.  Direct anterior approach (Hueter approach)
+                         1. Internervous and intermuscular (only close capsule)
+                         2. Landmark: ASIS, GT
+                         3. Incision longitudinal 2cm distal and posterior to ASIS aiming to head
+                             of fibula (about 8cm centered on GT) between Sartorius and tensor
+                             fascia latae
+                                  a. Structure at risk: lateral cutaneous nerve of the thigh 2.5cm
+                                      distal to ASIS near Sartorius fascia
+                         4. Then develop plane between Rectus femoris and Gluteus medius
+                                  a. Structure at risk: ascending branch lateral femoral
+                                      circumflex artery - ligate
+                         5. Inverted L-shaped capsulotomy (to preserve blood supply to head)
+                         6. Reduction using bone hook and cobb’s elevator and preliminary
+                             immobilization using 3 k-wires (can use ⅓ tubular plate to maintain
+                             reduction if unstable)
+                         7. Screw inserted laterally through separate incision
+  7. Landmark (for screw fixation)
+         a. Greater trochanter
+         b. Vastus ridge (lower part of GT)
+  8. Skin incision
+         a. Centered over femoral shaft laterally from a point 4cm distal to vastus ridge
+  9. Wire insertion 2.8mm guidewire, 5.0mm drill for 7.3mm screw
+         a. 2 superior wires
+                 i.  1st wire: AP view center of the neck, close to anterior cortex
+                ii.  2nd wire: AP view center of the neck, close to posterior cortex
+         b. 1 inferior wires
+                 i.  As close as possible to calcar and cannot be lower than lesser trochanter to
+                     avoid risk of subtrochanteric fracture
+  10. Screw insertion
+         a. First screw inserted and tightened in inferior screw
+         b. Last screw inserted is posterior screw
+  11. Wound closure
+  12. Post operative management
+         a. 3 doses antibiotics
+         b. Analgesics
+         c. Non weight bearing ambulation
+         d. DVT prophylaxis
+         e. Check Xray
+
+
+Lag Screw
+  ●   A method of screw application
+                                                                                          48
+
+
+
+          ○ To provide interfragmentary compression → absolute stability
+          ○ In a fracture that has been reduced
+          ○ Most effective in oblique fractures that is twice the diameter of the bone
+   ●   Types
+          ○ Lag by technique
+                ■ Using full threaded cortical screws
+                ■ For diaphyseal fractures where cortices are thick
+                ■ Fracture must be reduced and held in place by clamps
+                ■ Drill hole must be perpendicular to fracture line
+                ■ Glide hole = near fragment cortex drill hole; overdrilled to outer diameter
+                     of screw (3.5mm drill for 3.5mm screw)
+                ■ Pilot hole = far fragment cortex drill hole; same size as core diameter of
+                     screw (2.5mm for 3.5mm screw)
+                          ● Use mushroom drill sleeve - to prevent toggling of the drill bit
+                             within glide hole
+                ■ Tap far cortex so that as screw is applied, thread of the screw engage far
+                     cortex but not near cortex
+                ■ Counter sink the near cortex to increase contact area between area under
+                     the screw head and near cortex - prevents microfractures which can lead to
+                     early loosening of the screw,
+                ■ Further tightening lead to screw head engage near cortex and compression
+                     at fracture site
+          ○ Lag by design
+                ■ Using partial threaded cancellous screw
+                ■ For cancellous bone
+                ■ Fracture reduction + held in place with clamps/wire
+                ■ Drill hole must be perpendicular to fracture line
+                ■ Near and far fragments drilled to same size as core diameter of screw
+                ■ As screw thread engage far fragment, there are no thread in the neck;
+                     thread must pass through fracture line
+                ■ Head contact with near cortex and compress
+                ■ Can add washer to increase surface area beneath screw head to prevent
+                     head pushed through cortex
+                ■ All partial threaded screws are lag screws
+
+
+
+
+Interlocking nail tibia (Rockwood)
+
+
+Indications:
+                                                                                                  49
+
+
+
+1)​ D
+    ​ iaphyseal fractures
+
+
+2)​ S
+    ​ imple metaphyseal fracture extending to the articular surface (pre-op CT)
+
+
+Tumor
+
+Deformity correction and defect
+
+Others
+
+Contraindications:
+
+1)​ S
+    ​ tiff knee (? Adequate flexion to allow insertion of wires and nail)
+
+
+2)​ H
+    ​ istory of knee arthroplasty
+
+
+3)​ ​Malunited tibia (obliteration of medullary canal​ + deformity curvature unable to pass through
+straight nail​)
+
+4) Very distal or proximal tibia fracture that cannot be adequately stabilised with IM nail
+
+5) Active infection
+
+Position:
+
+·​   ​Supine on translucent OT table without tourniquet, roll towel under the ipsilateral hip
+
+
+·​   ​Ensure II able to obtain image from knee to ankle
+
+
+·​   ​C-arm enter from the opposite limb
+
+
+Skin marking and surgical dissection:
+
+1)​ P
+    ​ atellar tendon splitting
+
+
+                a.​ C
+                    ​ enter of patella to center of tibial tuberosity
+
+
+                b.​ I​ ncision starting from the inferior pole of patella
+
+                c.​ ​Cons: difficulty in subluxating the patella leading to posterior angulation of the
+                guide wire
+
+2)​ P
+    ​ arapatellar (medial parapatellar)
+
+
+                a.​ I​ ncision 1cm medial to the center of the knee
+
+                b.​ I​ dentify medial border of the patella tendon
+                                                                                                       50
+
+
+
+                 c.​ A
+                     ​ pproach should not enter the joint, remain at the fat pad
+
+
+                 d.​ ​Cons: difficulty in getting an lateral enough entry point (tendon pushing
+                 medially) à leading to valgus deformity of the tibia
+
+                 e.​ ​Pros: can be extended to full medial parapatellar approach allowing subluxation
+                 of the patella
+
+3)​ S
+    ​ uprapatellar
+
+
+                 a.​ M
+                     ​ idline of the superior pole of patella, quadriceps tendon splits longitudinally
+
+
+Technique:
+
+·​   ​Starting point:
+
+
+                 o​ ​True AP radiograph: just medial to the lateral tibial spine ​(AO: aim down tibial
+                 crest)
+
+                 o​ ​Lateral: just off the articular surface, parallel to the anterior cortex of the tibia
+
+
+
+
+·​   ​Put the leg in figure of 4 position
+
+
+·​ ​Ream the tibia through the proximal tibia metaphysis guided by the guide wire and protect the
+tendon using tendon protector
+
+·​ ​Insert the ball-tipped guide wire until the physeal scar distally, placed center at both ap and
+lateral view
+
+·​ ​Measure the nail length ​(AO: from entry point to just above the ankle using radiographic ruler
+- proximally not protruding out of the bone)
+
+·​   ​Sequential reaming of the canal with increment of 0.5mm (start with 9.5mm)
+                                                                                                        51
+
+
+
+                o​ ​Maintain reduction throughout reaming, avoid eccentric reaming
+
+●    Insert the appropriate size nail
+
+·​ ​Remove the guide wire then insert the proximal locking screws from medial to lateral (at least
+3 for most proximal patterns)
+
+·​   ​Insert the distal screws using free hand technique through the “perfect circles”
+
+
+·​ ​“back slapping” technique: lock the distal screws, back slap the nail to compress the fracture
+site, then lock the proximal screws
+
+Pitfalls:
+
+·​   ​Proximal fracture malaligment: valgus and procurvatum
+
+
+                o​ ​Ideal starting point/ a more lateral entry point to reduce valgus deforming force
+
+                o​ ​Use clamps
+
+                o​ ​Provisional plating with unicortical screws
+
+                o​ ​Poller screws (drill bit/ k-wire/ screws)
+
+                          §​ ​placed on the concave side the fracture or where you want to prevent the
+                          nail from being located
+
+                          §​ ​increase stability of fixation (esp. distal tibia fracture) – to achieve 3 point
+                          fixation
+
+            ●   AO distractor/External fixation with shanz pin outside the area of nailing (posterior
+                tibia plateau proximally)
+            ●   Joy sticks - shanz pin
+
+·​   ​Distal fracture malalignment
+
+
+                o​ ​Make sure guidewire at “center-center” position
+
+·​   ​Starting wire too posterior
+
+
+·​   ​Post-op knee pain
+
+
+
+
+Reduction techniques for anterior shoulder dislocation
+Kocher Method
+                                                                                                      52
+
+
+
+-The patient bends the affected arm at 90° at the elbow and adducts it against the body to allow
+the wrist and the point of the elbow to be grasped by the physician.
+
+-The shoulder is slowly rotated externally between 70° and 85° until resistance is felt.
+
+-The externally rotated upper arm is lifted in the sagittal plane as forward as possible, and the
+shoulder is internally rotated to bring the patient’s hand towards the opposite shoulder.
+
+
+
+
+Milch maneuver
+
+-The patient lies in a supine vertical position, with his shoulders slightly higher than his pelvic
+position.
+
+-The practitioner holds the patient's arm at the wrist, abducting it to an overheadposition and
+external rotating it to 90degrees.
+
+-Subsequently, the practitioner pushes the humeral head into a superior and lateral direction.
+                                                                                               53
+
+
+
+
+Matsen’s Traction-Countertraction Maneuver
+
+-patient lies in supine position with a sheet around his​ thorax and also around the waist of the
+assistant standing at the contralateral side of the affected shoulder.
+
+-Another sheet is wrapped around the waist and forearm of the practitioner standing on
+the side of the dislocated shoulder, while holding the elbow of the patient in 90 degrees flexion
+and the shoulder in 90 degree abduction.
+
+- The practitioner applies traction to the affected arm by leaning back while assistant
+provides counter traction.
+                                                                                          54
+
+
+
+Spaso technique
+
+-The patient lies in supine position with his shoulder flexed 90 degrees and the elbow in
+extended position.
+
+-The practitioner should first initiate longitudinal traction until the patient is comfortable
+enough to tolerate scapula touching the examination table.
+
+-Then, provide external rotation to the shoulder to facilitate reduction.
+
+
+
+
+Alternative methods:
+
+-Stimson
+
+-Hippocratic
+
+-Scapular manipulation
+
+
+
+
+Reduction technique for posterior dislocation
+De Palma’s method
+                                                                                     55
+
+
+
+-The affected arm is adducted and internally rotated. Then Caudal traction is performed
+while medial side of upper arm is pushed laterally.
+
+-The method can be modified by applying longitudinal traction instead of caudal traction
+(lever principle).
+
+
+
+
+Reduction by forward pressure of the humeral head
+
+-Performed under general anaesthesia
+
+-Affected arm is flexed, adducted and internally rotated.
+
+-The humeral head is gently pressed anteriorly while an assistant provides cross-body
+traction to the arm.
+
+-Reduction is then achieved by external rotation of the arm.
+
+
+
+
+Reduction of Inferior Dislocation
+A​xial (Inline Traction) Method- one step technique
+                                                                                                  56
+
+
+
+
+-The physician, standing on the affected side at the patient’s head applies axial traction in line with
+the abducted arm.
+
+-To facilitate the procedure, an assistant can apply parallel countertraction by using a sheet
+wrapped diagonally over the affected shoulder.
+
+During the application of axial traction, increasing the degree of abduction (if possible) and
+applying cephalad pressure to the displaced humeral head can aid in reduction.
+
+
+
+
+Two-step Reduction
+
+Inferior dislocation converted to anterior dislocation (Step 1), which is subsequently
+reduced with anterior dislocation techniques (Step 2)
+
+-One hand is on the shaft of the dislocated humerus and the other hand on the medial
+condyle.
+
+-An anteriorly directed force on the shaft rotates the humeral head from an inferior to an
+anterior position. The humerus is then adducted and any of the common anterior
+reduction techniques can be used.
+Advantages of the two-step maneuver are that it requires a single operator, fewer
+attempts, minimal force, and only local analgesia or minimal procedural sedation.
+
+
+
+
+-
+                                                                                             57
+
+
+
+
+Dorsal Approach to Scaphoid
+  1. Indications:
+         a. Proximal pole scaphoid acute fracture
+         b. Scaphoid non union (to get bone graft)
+  2. Position::
+         a. Supine with arm board and tourniquet
+         b. Forearm in pronation
+  3. Landmarks:
+         a. Radial styloid
+         b. Ulnar styloid
+         c. Lister tubercle
+  4. Skin incision:
+         a. Incise over lister’s tubercle
+         b. Sharply incised subcutaneous fat until extensor retinaculum is visualized
+         c. Structure at risk: superficial radial nerve may be cut at the level of the 2nd extensor
+             compartment after coming out from underneath the brachioradialis
+  5. Deep dissection:
+         a. Incise 3rd compartment and retract EPL radially
+         b. Retract 4th compartment ulnarly
+         c. Make inverted T capsulotomy starting from dorsal radial rim extending to
+             intercarpal ligament
+         d. Structure at risk: dorsal blood supply to scaphoid (dorsal carpal branch of radial
+             artery) may be disrupted if capsule elevated from the dorsal ridge of scaphoid
+         e. Flex the wrist to expose proximal pole of scaphoid, identify scapholunate ligament
+         f. Structure at risk: avoid releasing radioscaphoid capitate ligament attached to the
+             distal pole of scaphoid as it will make the distal fragment displaced
+  6. Reduction:
+         a. Use dental picks to manipulate fragments
+         b. Or use K-wires to joystick fragments
+  7. Guidewire insertion
+         a. Central third of the scaphoid axis in AP/Lateral/Oblique views
+         b. Use derotation wire
+  8. Closure:
+         a. Capsule closed with interrupted sutures
+
+
+
+
+Carpal Tunnel Release
+  1. Review indication - failed conservative, acute carpal tunnel syndrome post ORIF d/e radius
+     fracture
+  2. Get consent and explain complications
+         a. Bleeding/injury to superficial palmar arch
+                                                                                             58
+
+
+
+          b. Palmar cutaneous branch/recurrent motor branch injury
+          c. Incomplete release
+          d. Wound dehiscence
+          e. Surgical site infection
+          f. Scar tenderness
+          g. Pillar pain 1%
+          h. Persistent symptoms (20% in severe CTS)
+  3. Position:
+          a. Supine with the operated arm abducted on an arm board
+          b. Tourniquet for standby
+          c. Good lighting
+          d. Magnification
+  4. Perform under WALANT (100cc 1% lignocaine + 1cc adrenaline 1:1000 + 10cc NaHCO3
+      8.4% = 111cc WALANT solution) - use 20cc
+  5. Clean and drape hand up till forearm
+  6. Surface marking:
+          a. Kaplan’s line: apex of 1st webspace with thumb abducted connect to hook of
+              hamate
+          b. Distal wrist crease
+          c. Line along the radial border of ring finger
+          d. If a patient got deformity or doesn’t have a ring finger then correlate with thenar
+              crease 5mm ulnarly.
+  7. Skin incision along marked line about 3cm
+  8. Superficial dissection done in line with skin incision
+  9. Palmar aponeurosis identified as fibers of longitudinal direction split along its fibers
+  10. Transverse carpal ligament is identified by its horizontally oriented fibers and attachment
+      to thenar and hypothenar eminence
+  11. Incision to the TCL is made ulnar to the Palmaris longus tendon to avoid injury to the
+      median nerve. A vent is made on TCL and extended proximally and distally using a mac
+      donald dissector to protect the median nerve
+  12. Extend the incision distally until adipose tissue is seen and proximally until antebrachial
+      fascia
+  13. No evidence to support neurolysis, synovectomy and antebrachial fascia release
+  14. Wash, secure hemostasis and close skin with nylon mattress suture.
+
+
+
+
+Cervical Lateral Mass Screw Insertion
+  1. Indication:
+         a. For fusion
+         b. For deformity correction
+  2. Position:
+         a. Prone with Mayfield skull tong
+                                                                                              59
+
+
+
+          b. Radiolucent table
+          c. Padding of the bony prominences and cover the eyes
+  3. Identify level prior to draping
+  4. Ensure I/I image of AP and lateral can be obtained reproducibly
+  5. Skin incision midline posterior
+  6. Dissection until lateral mass and joint line is seen
+  7. Divide Lateral Mass into 4 equal quadrants
+  8. Starting point is lower medial quadrant 1mm lower and 1mm inner that midpoint
+  9. Use drill with sleeve set at the designated length, aim cephalic 40-45’ (for strength of the
+      screw) and aim laterally 30-35’ (for safety to avoid nerve root) [polyaxial screw screw
+      allow for increased angulation compared to historical 10’]
+  10. Insert rod
+  11. Raw the lateral mass. Put in bone graft
+  12. Closure in layers
+
+
+
+
+Lateral Approach to Calcaneum
+  1. Indication:
+         a. ORIF calcaneal fractures
+  2. Complication:
+         a. Sural nerve injury at the proximal limb (if extended too proximally) behind the
+             lateral malleolus
+         b. Wound breakdown if operated too early (before wrinkling sign is seen), or if
+             subcutaneous flaps were developed
+  3. Position:
+         a. Lateral position with operated limb upwards and slightly posterior
+         b. Opposite limb placed slightly more anterior
+         c. Padding of bony prominences
+         d. TOurniquet and exsanguination by elevating the limb 60’ for 30 seconds
+  4. Landmark:
+         a. Posterior border of lateral malleolus and lateral border of achilles tendon
+         b. Styloid process 5th MTB base
+  5. Skin incision
+         a. 2 limb L shaped incision
+         b. First incision from the styloid process of 5th MTB proximally following junction of
+             wrinkled plantar skin and smooth dorsal skin
+         c. 2nd incision extend proximally from the first incision at the midpoint between
+             posterior border lateral malleolus and lateral border TA
+  6. Superficial dissection
+         a. Subcutaneous bone. So full thickness incisions towards the bone. Caution not to
+             elevate flaps
+  7. Deep dissection
+                                                                                                 60
+
+
+
+           a. Subperiosteal. Elevate proximally and tendons of peroneus longus and peroneus
+              brevis will follow
+           b. Release Calcaneofibular ligament to access the subtalar joint
+           c. Anteriorly dissect until calcaneocuboid joint
+
+
+
+
+       Zadik Procedure
+
+
+
+
+Nail avulsed, Entire germinal matrix is excised, proximal skin flap is mobilized distally to cover the
+gap of the excised germinal matrix, Sterile matrix is untouched. H incision can extend distally to
+reduce hypertrophic lateral nail fold.
+                                                                                                  61
+
+
+
+
+Winograd Procedure
+
+
+
+
+Wedge incision full thickness until bone, involves nail plate, sterile matrix, germinal matrix, lateral
+nail fold. Closed by approximating lateral nail fold to nail plate
+
+
+
+
+Deltopectoral Approach
+    1. General anaesthetic ± interscalene block.
+    2. Beach chair position.
+    3. Incision is from 1–2 cm inferior to the tip of the coracoid process extending towards the
+       anterior axillary fold. The deltopectoral groove is identified by a ‘yellow stripe’ of fat and
+       the cephalic vein is sought lying in the groove. The vein is usually reflected laterally. The
+       interval between the deltoid and pectoralis major is developed and the conjoined tendon
+       arising from the coracoid process is identified. The conjoined tendon is now dissected free
+       from the underlying subscapularis. The conjoined tendon is retracted medially with the
+       help of the self-retaining retractors ( ± partial division 1 cm distal to the coracoid). The
+       subscapularis muscle and its tendon are identified by externally rotating the arm. Stay
+       sutures are used to control the medial musculotendinous tissues of the subscapularis. With
+       the arm in ER, division of the subscapularis tendon is carried out about 1–2 cm from its
+       insertion just lateral to the musculotendinous junction. Depending on indication, the
+       subscapularis muscle is then either stripped off the anterior capsule or the capsule is
+       divided with the tendon.
+    4. Nerves at risk
+                                                                                   62
+
+
+
+a. The axillary nerve lies just inferior to the shoulder joint capsule. A blunt
+   ring-handled retractor is slipped down on the anterior capsule and passed inferior
+   to the shoulder, retracting the inferior structures including the axillary nerve away
+   from the capsule, thereby protecting this important nerve which lies only 5–10 mm
+   below the inferior capsular fold
+b. The musculocutaneous nerve
+

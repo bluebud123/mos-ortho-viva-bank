@@ -1,0 +1,3120 @@
+1
+References & Credits to:
+•   Approach to Ortho Trauma & LRS (Prof Nazri)
+•   Apleys textbook
+•   Miller’s review of Orthopaedic textbook 7th edition
+•   IIUM ATLR teachings (Prof Nazri, Prof Fadzli)
+•   IIUM colleague’s personal notes & CME
+
+
+
+Version 3.0 (2025)
+   • More refined & systematic notes with added topics compared to previous
+      versions
+
+
+
+
+                                              2
+                             CONTENT                            PAGE
+                            CHAPTER I : BASIC SCIENCES
+BONE HEALING                                                     5
+BONE GRAFT                                                       7
+BONE SUBSTITUTE                                                  11
+BONE MORPHOGENIC PROTEIN (BMP)                                   12
+SKIN GRAFT                                                       14
+SOFT TISSUE RECONSTRUCTION LADDER                                15
+STRESS STRAIN CURVE                                              16
+                     CHAPTER II : FRACTURE FIXATON PRINCIPLES
+EX-FIX PRINCIPLES                                                18
+SAFE CORRIDOR TIBIA PIN INSERTION                                22
+PLATING PRINCIPLES                                               25
+IM NAILING PRINCIPLES                                            30
+LAG SCREW                                                        35
+                             CHAPTER III : POLYTRAUMA
+POLYTRAUMA & METABOLIC/PHYSIOLOGIC RESPONSE                      38
+TRAUMA EVALUATION (ATLS & RESUSCITATION)                         43
+DCO VS ETC VS EAC                                                48
+LIMB SALVAGE VS AMPUTATION                                       50
+PRINCIPLES OF FRACTURE MANAGEMENT                                51
+OPEN FRACTURE & MANAGEMENT                                       52
+                    CHAPTER IV: TRAUMA SEQUELAE & MANAGEMENT
+FAT EMBOLISM SYNDROME                                            57
+COMPARTMENT SYNDROME                                             60
+NON-UNION + DELAYED UNION                                        65
+FRACTURE RELATED INFECTION (FRI)                                 69
+OSTEOMYELITIS                                                    72
+BONE DEFECT MANAGEMENT                                           75
+DISTRACTION OSTEOGENESIS                                         77
+PIN TRACT INFECTION                                              80
+MALUNION AND DEFORMITY ANALYSIS                                  82
+
+
+
+
+                                        3
+4
+  BONE HEALING
+  Two main pathways:
+     1. Primary (direct) healing.
+     2. Secondary (indirect) healing.
+
+I.    Primary Bone Healing (Direct)
+      • Achieved when fracture ends are anatomically reduced with absolute stability construct
+          (strain < 2%) & fracture gap < 1mm
+      • Heals by intramembranous healing, no callus formation
+      • 2 Mechanisms:
+               o Contact healing: direct osteonal Haversian
+                   remodeling across fracture line
+                       ▪ cutting cones led by osteoclasts cross #
+                           gap, followed by osteoblasts laying new
+                           osteons, blood vessel in centre of the
+                           cone
+               o Gap healing: if gap < 1 mm → initially filled with
+                   woven bone, then remodeled into lamellar bone
+                   and osteons.
+      • Clinical example: midshaft oblique radius # fixed with
+          compression plating.
+
+II.   Secondary Bone Healing (Indirect)
+      • Occurs with relative stability (micromotion tolerated, strain 2-10%).
+      • Healing by endochondral ossification, with callus formation
+      • Phases:
+             1. Inflammatory phase (days): hematoma, inflammatory cells, release of cytokines →
+                 granulation tissue.
+             2. Reparative phase (weeks):
+                     ▪ Soft callus (fibrocartilaginous) ~ week 1-3
+                             ▪ Cartilaginous matrix formed by chondroblasts + fibroblasts
+                     ▪ Hard callus (woven bone) ~ week 3-6
+                             ▪ Cartilaginous matrix is mineralized → woven bone
+             3. Remodeling phase (months–years): woven bone → lamellar bone, restoration of
+                 medullary canal and bone contour (following Wolff’s Law)
+      • Clinical example: fracture treated with cast, external fixator, intramedullary nail.
+
+
+
+
+                                                 5
+Application of bone healing process in clinical practice
+   • Fixation ideally done during inflammatory phase, before callous formation
+   • Allow ROM exercises, but not weight bearing during reparative phase → to keep joint supple
+   • Allow PWB during consolidation phase (hard callous)
+   • Allow FWB during remodelling phase (at the end of hard callous/consolidation phase)
+
+
+
+Factors affecting bone healing.
+Mechanical
+    A. Soft tissue – periosteal stripping, disruption of local blood supply (decrease angiogenesis),
+        interposition of soft tissue in fracture site (increase gap, inability to form scaffold)
+    B. Energy of injury
+    C. Stability – absolute, relative, instability (gross movement at fracture site -> no callous
+        formation -> leads to non-union)
+    D. Extent of bone loss
+
+Biological
+    1. Comorbids – DM (a/w collagen defects), vascular disease (decrese blood flow to fracture
+        site)
+    2. Nutrition – poor protein intake, vitamin D deficiency
+    3. Smoking – inhibits osteoclast, vasoconstriction to fracture site
+    4. Hormones – GH (increase gut absorption of Ca, increase callous volume), Calcitonin (inhibits
+        osteoclasts, decrease serum Ca levels), PTH (stimulates osteoclasts, increase serum Ca
+        levels), Steroids (decrease gut absorption of Ca, inhibits collagen synthesis and osteoblast
+        effectiveness)
+    5. Growth factors – BMP (osteoinductive protein), TGF beta, IGF-2, PDGF
+    6. NSAIDs (binding to COX 1 or COX 1 and COX2 which decreases prostaglandin (PG)
+        production. PGs assist in cell recruitment during fracture healing) - prolonged healing time
+        because of COX enzyme inhibition. Effects of NSAIDs on PG are reversible and levels return to
+        normal at 1-2 weeks when the drug is stopped.
+
+
+
+
+                                                  6
+BONE GRAFT
+
+Material used in orthopaedic surgery primarily for:
+• Promote fracture healing especially for delayed union and non-unions
+• Provide structural support for articular fracture (metaphyseal impaction)
+• Void filler in bone defects
+• Assist in arthrodesis and spinal fusion
+
+Biological Properties
+a) Osteogenesis → material directly provide cells that produces bone such as osteoblasts,
+    osteocytes
+b) Osteoinduction → growth factors (BMPs, TGF-β) stimulate mesenchymal cells to differentiate
+    into osteoblasts.
+c) Osteoconduction → material acts as scaffold for new bone growth. (e.g. DBM)
+
+Types of bone graft
+• Autograft: Patient’s own bone (e.g., iliac crest). Gold standard.
+       o Cancellous: osteogenic, revascularises fast, less mechanical strength.
+       o Cortical: structural strength, slower incorporation.
+• Allograft: Donor (cadaver bone, processed in bone bank)
+       o Fresh – highly immunogenicity, osteoconduction and osteoinduction (BMP preserved)
+       o Fresh frozen – less immunogenicity (BMP preserved)
+       o Freeze dried - least immunogenic (BMP depleted, purely osteoconductive)
+
+
+    Feature                       Autograft                                       Allograft
+    Source       Patient’s own bone (iliac crest, fibula, etc.)      Donor cadaver bone (bone bank)
+                 Osteogenesis (living cells), Osteoinduction,        Osteoinduction (after processing),
+    Biology
+                            Osteoconduction                                  Osteoconduction
+                                                                          No donor site morbidity
+                               Gold standard
+                                                                        Available in large quantities
+  Advantages               No disease transmission
+                                                                  Useful for structural grafts (e.g., massive
+                         Strong osteogenic potential
+                                                                                   defects)
+                               Limited supply                           Risk of disease transmission
+Disadvantages       Donor site morbidity (pain, infection,                 Slower incorporation
+                           fracture, hematoma)                           Immune reaction possible
+                  Non-unions, small defects, spinal fusion,           Large segmental defects, tumour
+     Uses
+                               arthrodesis                          reconstruction, revision arthroplasty
+
+
+
+
+                                                    7
+Phases of Bone Graft healing/incorporation - IROOR
+1. Inflammatory Phase (Days 1–7)
+• Hematoma formation.
+• Inflammatory cells (neutrophils, macrophages).
+• Cytokines & growth factors recruit mesenchymal cells.
+
+2. Revascularisation / Osteoblast differentiation (1–2 weeks)
+• Capillaries invade graft.
+• Mesenchymal cells → osteoblast
+• Some osteoblasts in autograft may survive → osteogenesis.
+
+3. Osteoinduction (Weeks 2–4)
+• Growth factors (BMPs, TGF-β) stimulate progenitor cells → osteoblasts.
+• New woven bone starts forming.
+
+4. Osteoconduction (Weeks to Months)
+• Graft acts as scaffold for creeping substitution.
+• New bone gradually replaces graft.
+   o Cancellous: rapid.
+   o Cortical: slow, via Haversian remodelling.
+
+5. Remodelling (Months–Years)
+• Woven → lamellar bone.
+• Restoration of normal bone architecture & medullary canal.
+
+
+
+
+                                                  8
+ANTERIOR ILIAC CREST HARVEST
+
+POSITION, PREP, LANDMARKS
+   • Position: Supine; bolster under ipsilateral hemipelvis for
+       exposure.
+   • Landmarks: ASIS, iliac crest rim (palpable subcutaneously)
+   • Drape: From umbilicus to iliac crest region
+
+INCISION & SUPERFICIAL DISSECTION
+    • Curved or oblique incision ~2–3 cm posterior to ASIS along the crest.
+           o to avoid injury to LFCN
+    • Dissect through subcutaneous tissue, incise thoracolumbar fascia (in line with crest) to
+       expose iliac crest
+
+SUBPERIOSTEAL EXPOSURE OF THE TABLES
+   • Elevate soft tissues subperiosteally from outer and inner table (abdominal wall muscles) just
+      enough for the planned harvest.
+   • Keep dissection on bone
+         o avoid breaching inner table to prevent peritoneal violation.
+
+BONE GRAFT HARVEST
+“Trapdoor” → for cancellous graft
+    1. Plan a 2–3 cm cortical window on the outer
+       table (just below the crest rim) leaving the
+       crest contour intact.
+    2. Create a 3-sided cortical flap with oscillating
+       saw or osteotome (hinge superiorly or
+       medially); complete with thin osteotome.
+    3. Lift the “lid,” curette cancellous bone
+       (gouge).
+    4. Hemostasis: bone wax in bleeding cancellous
+       bone
+    5. Close cortical lid and proceed to closure.
+
+For Tricortical block
+    1. Mark at least 2–3 cm posterior to ASIS (prevent ASIS fracture/meralgia).
+    2. Outline desired block on crest (length usually 3–6 cm).
+    3. Make vertical cuts through outer & inner tables with saw or osteotome; connect with an
+        inferior transverse cut.
+    4. Use osteotome to gently lever out the tricortical wedge (crest + inner + outer).
+    5. Fashion to size on the back table; fill donor site with bone wax/haemostatic and consider
+        local autograft chips.
+
+
+
+
+                                                  9
+CLOSURE
+   • Re-approximate periosteum
+   • Reattach abdominal fascia (inner table) and fascia lata (outer table)
+   • Subcuticular skin closure; local anesthetic infiltration in layers.
+
+
+
+Post-op Care
+    • Analgesia, ice, compression.
+    • Weight-bearing as tolerated; advise avoiding forceful hip flexion for a few days.
+    • Wound check 10–14 days.
+    • If large structural harvest: consider brief activity restriction to reduce iliac wing stress pain.
+
+Pitfalls
+    •      Meralgia paresthetica (LFCN stretch/cut) — incision too anterior; aggressive retractors.
+    •      Peritoneal breach/hernia — inner table violation; poor fascial closure.
+    •      Iliac wing/ASIS fracture — harvest too anterior/too large; loss of cortical bridges.
+    •      Hematoma/chronic pain — inadequate hemostasis; wide muscle stripping.
+    •      Cosmetic contour defect — rim/crest over-resected (avoid with trapdoor).
+
+
+
+
+                                                    10
+BONE SUBSTITUTE
+Definition
+    • Materials used to augment or stimulate bone healing as an alternative to autograft (when it
+        is not available, insufficient, or associated donor site morbidity)
+
+Ideal properties
+    • Osteoconductive (only!) → scaffold for new bone.
+    • Porosity → allow vascular & cellular ingrowth.
+    • Biocompatible.
+    • Strength (mechanical).
+    • Turnover (resorbable & replaced by native bone).
+
+Types
+a) Calcium phosphate ceramics (highest compressive strength, slowest biodegradable)
+b) Hydroxyapatite (HA) – strong, slow resorption, good osteoconductivity.
+c) Tricalcium phosphate (TCP) – faster resorption, less strength.
+d) Calcium sulphate:
+   • Resorbs quickly (4–8 weeks).
+   • Osteoconductive, but weak mechanically (low compressive strength)
+   • Used as antibiotic carrier.
+   • Associated with increased serous wound drainage
+e) Bioactive glass:
+   • Stimulates osteoblasts, osteoconductive + some inductive properties.
+   • Good bonding to bone, resorbable.
+
+Biologic/Composite Substitutes
+    • Bone Morphogenetic Proteins (BMPs) → strong osteoinduction (BMP-2, BMP-7).
+
+Clinical Applications
+    • Fill metaphyseal voids (trauma, benign tumor curettage).
+    • Spinal fusion.
+    • Revision arthroplasty with bone loss.
+    • Nonunion surgery.
+    • Infection cases (antibiotic-loaded carriers).
+
+Factors in Choosing Substitute
+    • Size & location of defect.
+    • Mechanical load requirement.
+    • Need for osteoinduction vs just conduction.
+    • Host biology (infection, systemic disease).
+    • Cost & availability.
+
+Limitations
+    • No substitute matches autograft completely.
+    • Limited osteogenic potential.
+    • Risk of incomplete incorporation/resorption.
+    • Some lack mechanical strength.
+
+
+
+
+                                               11
+BONE MORPHOGENETIC PROTEIN (BMP)
+DEFINITION
+   • BMPs are growth factors belonging to the TGF-β superfamily.
+   • It has osteoinductive properties in which stimulates mesenchymal stem cells (MSCs) to
+       differentiate into osteoblasts and chondroblasts for bone healing
+
+Key BMPs
+      BMP                                   Role                                      Clinical Status
+                          Most potent; osteoblast differentiation                FDA-approved (spinal
+     BMP-2
+                           Target cell: MSC + preosteoblasts                     fusion, tibia fractures)
+
+                           osteoblast differentiation; less potent
+ BMP-7 (OP-1)              Target cell: preosteoblast only                            HDE-approved
+
+
+ BMP-4, BMP-6,                                                                    Not yet approved for
+                          Shown osteogenic in preclinical models
+    BMP-9                                                                              clinical use
+Only rhBMP-2 and rhBMP-7 are recombinant human BMPs (rhBMPs) approved for use in humans
+
+Mechanism of action
+1. BMP binds to type I and II BMP receptors on MSCs
+2. Activates SMAD 1/5/8 pathway → translocates to nucleus
+3. Activates RUNX2 transcription → osteoblast differentiation
+4. Induces bone matrix production and mineralization
+
+Delivery Requirements
+• BMPs are water-soluble, requiring a carrier matrix to retain them
+    at the surgical site.
+• Carriers also serve as osteoconductive scaffolds:
+         o e.g., absorbable collagen sponge (ACS), hydroxyapatite,
+            β-TCP
+• Ideal combination: Osteoinductive BMP + Osteoconductive carrier = enhanced bone healing
+
+Clinical Applications
+             Indication                BMP Used                        Remarks
+     Acute open tibial fracture        rhBMP-2          Adjunct to IM nailing (FDA approved)
+Spinal fusion (especially ALIF/PLIF)   rhBMP-2              Alternative to iliac crest graft
+   Non-union, segmental defect         rhBMP-7              Bone defect reconstruction
+BMP in spinal surgery (Walker et al, 2014)
+   • Strongly supported for ALIF (Anterior Lumbar Interbody Fusion) with titanium cages (FDA-
+        approved use)
+   • Supported in revision fusion, pseudarthrosis, or patients with poor bone quality (e.g.,
+        smokers, diabetics)
+   • May be used in long-construct deformity surgery (≥3 levels) in high-risk adult patients
+Only for rhBMP-2
+
+
+
+
+                                                   12
+BMPs: Pros & Cons
+             Aspect                         ADVANTAGES                    DISADVANTAGES
+      Osteoinductive Effect        Strong, promotes bone healing   —
+      Donor Site Morbidity         None                            —
+         Healing Speed             Faster recovery                 —
+             Supply                Unlimited                       —
+              Cost                 —                               Expensive
+                                                                   Heterotrophic ossification,
+                                                                   Soft tissue inflammation and
+         Complications             —                               swelling, immune reactions
+         Surgical Time             Reduced                         —
+
+Complications
+   • Heterotopic ossification
+           o Only BMPs induce de novo bone formation in extraskeletal sites compared to other
+               growth factors
+   • Inflammation or edema (esp. cervical spine)
+   • Seroma, infection risk
+   • Malignancy risk (theoretical; not proven)
+   • Overgrowth / spinal canal encroachment
+Most complications occur when rhBMP-2 is used off-label at high doses
+
+Contraindications
+• pregnancy
+• allergy to bovine type I collagen or recombinant human rhBMP-2
+• infection
+• tumor
+• skeletal immaturity
+
+BMPs vs Iliac Crest Bone Graft (ICBG)
+             Aspect                             BMPs                            ICBG
+           Fusion Rate             High                            Lower than BMPs
+    Donor Site Morbidity           None                            Present (pain, infection, etc.)
+          Surgical Time            Shorter                         Longer
+                                   Similar overall, fewer          Similar overall, more
+      Complication Rate            reoperations                    reoperations
+                                   Higher upfront, potentially     Lower upfront, higher if
+               Cost                cost-saving                     reoperation needed
+      Clinical Outcomes            Similar                         Similar
+
+
+•   ICBG remains the gold standard for many surgeons due to its proven efficacy, especially in
+    challenging nonunion cases
+•   BMPs are preferred when avoiding donor site morbidity is important, when large graft volumes
+    are needed, or when previous grafts have failed.
+
+
+
+
+                                                 13
+SKIN GRAFT
+Def = transfer of skin without its own blood supply from donor site to recipient site, relying on
+recipient bed for revascularisation.
+
+       Feature                Split-Thickness Skin Graft (SSG)               Full-Thickness Skin Graft (FTSG)
+      Thickness         Epidermis + part of dermis (0.15–0.5 mm)                 Epidermis + entire dermis
+                         Heals by re-epithelialisation from dermal     Must be closed primarily (suture/FTSG from
+     Donor Site
+                                       appendages                                     elsewhere)
+       Uptake                                                               More demanding bed, needs good
+                            Easier to take, higher survival rate
+    (success rate)                                                                   vascularity
+      Cosmesis           Poorer – thinner, hypopigmented, shiny         Better – near normal colour/texture match
+                           More secondary contraction (during             More primary contraction (immediate
+     Contraction
+                                       healing)                            recoil), less secondary contraction
+ Strength/Durability                Fragile, less durable                         Stronger, more durable
+                        Large surface area (burns, ulcers, trauma),     Small defects, cosmetic areas (face, hand),
+     Indications
+                             when donor site options limited                   when better match needed
+                        Can be meshed (expands coverage, better
+      Meshing                                                                       Cannot be meshed
+                                      drainage)
+     Donor Site        Minimal, can re-harvest from same site after
+                                                                           More morbidity, limited donor sites
+     Morbidity                           healing
+
+Skin graft take occurs in four stages: adhesion by fibrin, imbibition by diffusion, revascularisation
+through inosculation and vessel ingrowth, and finally remodelling and maturation
+
+Phases of Skin Graft Uptake – AIRR
+   1. Adhesion (Immediately)
+            o Immediately after placement, the graft adheres to the bed by fibrin bonds.
+            o Important: immobilisation prevents shear forces that could disrupt adhesion.
+
+    2. Imbibition (24–48 hrs)
+          o Graft survives by absorbing nutrients and oxygen from wound bed via diffusion.
+          o “Plasmatic imbibition.”
+
+    3. Revascularisation (48 hrs–day 5)
+          o Capillaries from recipient bed connect with graft vessels (inosculation) and new
+              vessel ingrowth occurs.
+
+    4. Remodelling / Maturation (weeks–months)
+          o Collagen organisation and vascular remodelling.
+          o Pigmentation and texture improve over time.
+
+
+
+
+                                                   14
+SOFT TISSUE RECONSTRUCTIVE LADDER
+
+Definition
+    • The reconstructive ladder is a principle that guides stepwise approach to wound coverage,
+        from simple to complex options
+            o Goal: restore form and function with the least morbidity.
+
+Steps of the Ladder
+Some Plastic Guy Loves Reconstructive Flap (S-P-G-L-R-F)
+1. Secondary intention
+        o Allowing wound to heal by granulation, contraction, epithelialization.
+        o Indication: small, clean wounds.
+        o Limitation: poor cosmetic/functional outcome, prolonged healing.
+2. Primary closure
+        o Direct suturing of wound edges.
+        o Indication: wounds with minimal tissue loss, tension-free closure possible.
+        o Limitation: only for small/clean wounds.
+3. Skin grafts
+        o Split-thickness (SSG) or full-thickness (FTSG).
+        o Indication: wounds with good vascular bed (muscle, granulation, periosteum).
+        o Limitation: cannot cover bare bone/tendon without vascularity.
+4. Local flaps
+        o Tissue transferred from adjacent to the defect, still attached to its original blood supply.
+        o Types: advancement, rotation, transposition.
+        o Indication: small to medium soft tissue defects.
+        o Limitation: limited reach and size.
+5. Regional flaps
+        o Tissue transferred from the same limb or body region, but not immediately adjacent
+                ▪ Maintains blood supply via a vascular pedicle (may be rotated, advanced, or
+                    tunneled).
+        o Eg: Gastroc or soleus flap for proximal tibia
+        o Indication: larger/complex defects, when local flap insufficient.
+6. Free flaps (microsurgical transfer)
+        o Tissue that is completely detached from its donor site and transferred to a distant site,
+            with microvascular anastomosis to recipient vessels.
+        o Eg: ALT flap, Lat dorsi flap, radial forearm free flap
+        o Indication: large, complex wounds, exposed vital structures (bone, tendon, implant).
+        o Limitation: technically demanding, requires microsurgery expertise, risk of flap failure.
+
+
+
+Modern Concept: The Reconstructive Elevator
+  • Surgeons may “skip steps” and choose the most appropriate method directly.
+  • Eg: go straight to a free flap in an open tibia fracture with exposed bone/implant instead of
+      trying grafts first.
+
+
+
+
+                                                  15
+STRESS STRAIN CURVE
+The curve demonstrates how a material behaves under increasing load
+    o relationship between stress (force per unit area, N/m²) and strain (deformation per unit
+        length, dimensionless) when a material is loaded
+
+Phases of the Curve
+1. Elastic Region
+       • Stress ∝ Strain (Hooke’s law).
+       • Deformation is reversible — material returns
+            to original shape once load removed.
+       • Slope = Young’s modulus (stiffness).
+                o Steeper slope → stiffer material.
+2. Yield Point
+       • End of elastic region.
+       • Beyond this, deformation becomes plastic
+            (permanent).
+       • Clinically: point of microstructural damage in
+            bone/implant.
+
+3. Plastic Region
+       • Material deforms permanently.
+       • Useful in orthopaedics → allows shaping of metal plates intra-operatively.
+
+4. Ultimate Tensile Strength (UTS)
+       • Maximum stress the material can withstand before necking/failure.
+
+5. Failure / Fracture Point
+       • Where material breaks.
+       • Clinically: bone fracture, implant failure.
+
+
+“What is stress shielding?” → stiffer implant (high modulus) takes load, bone weakens.
+
+
+
+
+                                                 16
+FRACTURE FIXATION
+
+
+
+
+        17
+EXTERNAL FIXATORS PRINCIPLES
+Components:
+Conventional ex-fix: screw, clamp, rods
+Circular ex-fix: ring, wire, wire fixation bolt, screw
+
+Increase stability of conventional ex-fix
+    • Screws
+            o Near-far screws
+            o Increase number and diameter (most important) of screws.
+            o Type of screws (HA coated better incorporation with bone)
+    • Bars
+            o Increase number of bars
+            o Bar closer to bone
+    • Multiplanar construct (delta or 2 plane)
+            o Modular frame less stable because increase number of
+                 connection in different plane
+Increase stability of circular ring ex-fix
+    • Wires
+            o Larger diameter (thicker)
+            o Increase number.
+            o Use olive wire
+            o Divergent wire, cross perpendicular to each other
+            o Increase wire tension
+    • Rings
+            o Smaller diameter
+            o Increase number of rings
+            o Central rings close to fracture site
+
+
+Complications
+   • Psychological - Depression
+   • Skin - Pin site infection, Oedema
+   • Muscle wasting
+   • Nerves - Nerve injury, Reflect sympathetic dystrophy.
+   • Vessels - Vascular injury, Deep vein thrombosis
+   • Joint – Contracture, Subluxation /dislocation
+   • Bone - Non-union, Malunion, Premature or delay regenerate consolidation, Osteomyelitis
+
+
+
+
+                                                    18
+IEF implant choice
+Ring size
+     • Too big → unstable
+     • Too small → impinge skin.
+Ring type
+     • Carbon ring → lighter, radiolucent BUT less stable and brittle
+     • Stainless steel → stronger BUT heavier
+     • Aluminium → light and stiff
+Number of Rings
+     • # at proximal/distal → 3 rings
+     • # at shaft → 4 rings
+     • Additional rings for transport
+
+Steps in applying Ilizarov External Fixator
+    1) Insert reference wire, parallel to joint line or right angle to tibia shaft (AP
+        view)
+    2) Assemble ring to first wire.
+    3) Insert screw/drop pin and ensure ring is right angle to axis of shaft
+        (Lateral view)
+    4) Appy frame on the leg
+    5) Insertion of parallel wire on each segment, right angle to axis of tibia
+    6) Aligning tibia on AP view
+            a. Apply force to align distal tibia.
+    7) Aligning tibia on lateral view
+            a. Move wire to higher position.
+    8) Insertion of oblique wire
+
+
+
+
+                                                    19
+Steps applying IEF for deformity correction.
+    1) Assemble frame according to deformity.
+    2) Insert reference wire.
+    3) Apply assembled frame to the leg.
+    4) Ensure hinge along ACA.
+
+
+
+
+Steps in application of Hexapod
+    1) Pre-op planning on the size of ring and length of strut to be used based on
+        the software.
+    2) Insert a reference wire to get the AP orientation.
+    3) Insert a Shanz screw to get the lateral orientation.
+            a. Ensure ring is at right angle with tibial shaft.
+    4) Adjust the position of the frame.
+
+
+
+
+* Additional steps for bone transport, lengthening and deformity correction
+    1. Osteotomy
+    2. Fibulectomy
+    3. Transfix fibula to tibia.
+
+
+
+
+                                                 20
+Steps in application of LRS monorail on the femur
+    1) Insert screw perpendicular to the anatomical axis of femur at proximal
+        and distal fragment.
+    2) Make sure the drill is at the centre of the bone – tip at edge of bone on
+        i/i
+    3) Apply screw to monorail.
+    4) Align femur on AP view.
+            a. Loosen sandwich clamp, apply force depending on displacement.
+    5) Align femur on lateral view.
+            a. Use the monorail.
+    6) Insert remaining screws.
+
+
+
+
+                                                21
+                Half Pin sizes.                                Wire sizes
+         a. Tibia (4–6 mm in adults)                a. Tibia (1.8–2.0 mm in adults)
+     b. Calcaneum (4–6 mm in adults)           b. Calcaneum (1.8–2.0 mm in adults)
+     c. Metatarsals (3–4 mm in adults)         c. Metatarsals (1.8–2.0 mm in adults)
+        d. Femur (5–6 mm in adults)               d. Femur (1.8–2.0 mm in adults)
+      e. Humerus (4–5 mm in adults)              e. Humerus (1.8–2.0 mm in adults)
+  f. Radius and Ulna (3–4 mm in adults)        f. Radius and Ulna (1.5 mm in adults)
+
+
+Drill with attention to thermal necrosis
+     • Use irrigation with stops to clean the drill flutes in hard bone.
+
+SAFE CORRIDORS FOR TIBIA EXTERNAL FIXATION
+Tibia can be divided into three segments:
+1. Knee joint line to the neck of fibula
+2. The neck of fibula to the distal metaphyseal flare
+3. The distal metaphyseal flare to the ankle joint line
+
+SEGMENT 1: From knee joint to neck of fibula
+Precaution:
+    • Synovial curtain: 15mm below the joint line
+    • Neck of fibula: “common peroneal nerve”
+    • NVS bundle at posterior tibia.
+
+2 levels - Fibula head and neck
+Fibula head level
+Half pins:
+    • 2 FB below knee joint
+    • Subtend 120 degrees in subchondral area.
+Wires:
+    • 15mm distal to knee joint.
+    • Coronal wire
+    • Medial face wire (parallel to medial subcutaneous face)
+    • Transfibular wire or anterior to fibula head
+Neck of fibula
+Half pins:
+    • Similar, angle narrower due to origin of tibialis anterior
+Wires:
+    • Coronal and medial face wire
+    • Avoid transfibular due to CPN.
+
+
+
+
+                                                   22
+SEGMENT 2: Distal to tibial tuberosity to start of metaphyseal flare
+proximal to ankle joint.
+Precautions:
+• Posterior NVS lies between superficial and deep posterior
+    compartments. (Post to tibia)
+• Anterior NVS close to IO membrane (lat side of tibia) and distally:
+    anteriorly (between EHL & EDL)
+
+3 levels: distal to TT, midshaft, distal metaphyseal flare
+Distal to TT
+Half pins:
+    • Sagittal pin - medial to the tibial crest
+    • Medial pin - Perpendicular to the anterior medial surface of the
+         tibia
+Wires:
+    • Medial face: posteromedial to anterolateral
+    • Coronal: midpoint between anterior & posteromedial surface
+         of tibia
+Midshaft tibia
+    • Half pins and wires: similar to above
+Distal metaphyseal flare (Beginning)
+Half pins:
+    • Sagittal pin – medial to tendon of Tibialis anterior
+    • Medial pin - Perpendicular to the anterior medial surface of
+         the tibia
+Wires:
+    • medial face: more anteriorly (avoid Posterior NVS which is
+         located posteromedial to tibia)
+    • Coronal: midpoint between anterior & posteromedial surface
+         of tibia
+    • If reflex (toe extensors) is elicited, reposition the wire.
+
+
+
+
+                                             23
+SEGMENT 3: Across the widened metaphysis to the ankle joint.
+Precautions:
+Anterior NVS, between EHL and EDL
+Posterior NVS lies posteromedially between FHL and FDL
+
+Half pins:
+    • Sagittal pin – medial to tibialis anterior OR between tibialis
+        anterior and EHL
+    • Medial pin - Perpendicular to the anterior medial surface of
+        the tibia
+Wires:
+    • Transfibular wire = syndesmotic screw technique (30 degrees
+        from posterior to anterior, parallel to the tibial plafond, with
+        the ankle joint in neutral position or dorsiflex)
+    • Coronal – anterior to fibula
+    • Medial face: more anteriorly (avoid Posterior NVS which is located posteromedial to tibia)
+    • Lateral – between peroneal tendon and lateral edge of Achilles tendon
+
+CALCANEUM
+Precautions:
+Posterior NVS posteroinferior to medial malleolus
+
+Half pins:
+    • Lateral to medial
+    • Posterior to anterior
+    • Talus - lat to med, parallel with joint line
+Wires:
+    • Medial - posterior to neurovascular, across the calcaneum posterolaterally
+    • Lateral - 45 to 60 degree: from anterolateral to posteromedial (behind the peroneal tendon)
+
+
+
+
+                                                24
+AO PRINCIPLES OF FRACTURE FIXATION
+1. Anatomical Reduction.
+2. Stable internal fixation.
+3. Preservation of Blood supply
+4. Early active pain free mobilisation
+
+PRINCIPLES OF PLATING
+Plate is a fracture fixation device for internal fixation of fractures
+
+It is a load-bearing device
+      • Transmits forces from one end of a
+          bone to other
+Can provide either absolute (strain < 2%)
+and relative stability (strain 2-10%)
+
+
+
+
+Strength factors
+a) Material – too stiff leads to stress shielding (reduced bone loading → osteopenia/non-union)
+       a. Stainless steel (↑ stiff),
+       b. Titanium (↓ stiff, more biological)
+b) Thickness – strength/stiffness proportional to third power of thickness (t3)
+c) Number of screws – ↑ Screws = ↑ stiffness
+d) Working length – distance between the screws closest to the fracture on either side
+       a. Shorter WL → ↑ stiffness
+       b. Longer WL → ↓ stiffness
+e) Dual plating – Double-plate fixation or Orthogonal (90°) configuration ↑ stiffness in all planes
+       a. E.g. double-plate fixation of distal/supracondylar humerus, tibia plateau, tibia pilon
+
+
+
+
+                                                     25
+ PRINCIPLES OF APPLICATION
+ A plate can be used in a number of different modes, based on fracture location and pattern and the
+ type of fracture stability required
+
+I.     NEUTRALIZATION
+  Neutralizes/protects lag screws fixation from shear, bending and torsional forces across #
+  It neutralizes mechanical forces
+  Lag screw may be through or outside the plate
+
+
+
+
+II.     COMPRESSION – typically used in short oblique/transverse #
+   Produces compression across a fracture site → provides absolute stability (primary bone healing)
+        • Achieved by placing 1st screw in neutral position in a plate hole on one side of #
+        • Then, placing 2nd screw in eccentric position in a plate hole on other side of #
+        • This will pull fragments together producing interfragmentary compression
+   Can be used up to 2x if required
+        • 1st eccentric screw needs to be loosened first before tightening 2nd eccentric screw
+   Need to pre-contour plate (centre stands off 1-2mm), to achieve symmetrical compression across #
+   site.
+
+
+
+
+                                                   26
+III.    BRIDGING – Used in comminuted diaphyseal/metaphyseal #
+    Plate spans comminuted fragments with fixation at proximal and distal side
+    Aim: Preserves fracture biology by minimizing soft tissue disruption while maintaining length,
+    alignment and rotation
+    Achieves relative stability (2ndary bone healing = callous formation)
+    Typically done via MIPO technique
+
+
+
+
+IV.    BUTTRESS/ANTIGLIDE
+   Plate resists shear forces at axial or angular unstable sites
+       • Prevents collapse of metaphyseal/articular fragments
+   A buttress plate supports an intra-articular fracture and an antiglide plate
+   supports a diaphyseal fracture – both modes work on the same principle.
+       • E.g. tibia plateau, distal radius #
+
+
+
+
+V.       TENSION BAND
+     Plate placed on tension side of eccentrically loaded bone → converts
+     tensile force to compression
+     Pre-requisites:
+         • Placed on a tension side of eccentrically loaded bone – e.g.
+              femur
+         • Plate able to withstand tensile forces
+         • Bone able to withstand compression forces – intact opposing
+              cortex
+     Cannot be used in comminuted/segmental #
+
+
+
+
+                                                      27
+How many screws?
+a. 5-6 cortices (3 screws per fragments)
+   • Metacarpal/Metatarsal (mini 2.7/3.5)
+   • Radius/Ulna (small 3.5)
+   • Clavicle (small 3.5)
+b. 7-8 cortices (4 screws per fragments)
+   • Humerus (narrow 4.5)
+   • Tibia (narrow 4.5)
+   • Femur (broad 4.5)
+
+How close to fracture site?
+Screws should not be placed closer than 1cm from the fracture line.
+
+
+
+
+LOCKING PLATE
+A fixation device that creates a fixed-angle construct (screw locks into the plate)
+     • Increase screw pullout strength.
+     • Prevent sequential failure.
+     • Resists bending and torsional forces.
+     • Provides angular stability of screws.
+
+Have no bone-plate contact → preserves biology, no periosteal stripping
+Act as an internal external fixator
+
+Ideal for:
+    • Periarticular #
+    • Osteoporotic bone
+    • Bridging comminution and bone loss
+    • Indirect fracture reduction
+
+Failure mechanism
+• All screws fail in unison with cut through/pull out (loads
+    distributed evenly to all screws)
+• Locked construct requires greater force to fail
+(conventional plate fails by individual/sequential failure of screws
+with loosening (toggle) and pull out – each screws sustains loads
+individually)
+
+
+Types
+a. Fixed angle – Monoaxial
+   • Screw can be locked to plate only in one designed direction (90’)
+b. Variable angle – Polyaxial
+   • Screw can be locked within 10-15’ cone
+
+
+
+
+                                                   28
+PLATE SCREW DENSITY (PSD)
+Plate screw density = Number of screws used / Number of available plate holes
+Ideal PSD For diaphyseal (shaft) fractures = 0.4-0.5
+    • e.g. A 10-hole plate with 5 screws inserted → screw density = 5/10 = 0.5 (or 50%)
+    • Screw placement is more important than number: Spread screws to optimize load-sharing.
+
+PLATE LENGTH
+General AO Principles of Plate length
+       Fracture Type                            Recommended Plate Length
+     Simple fractures
+                                                  Plate = 3× fracture length
+     (e.g. transverse)
+ Comminuted fractures
+                                                Plate = 8–10× fracture length
+    (bridge plating)
+ Metaphyseal fractures               Long plate extending well into diaphysis for support
+    Osteoporotic bone            Longer plates with more screw holes for force distribution
+The longer the plate → the lower the stress per unit area, reducing implant fatigue.
+
+
+
+
+                                                 29
+IM NAIL PRINCIPLES
+
+Definition: A load-sharing fracture fixation device within medullary
+canal of long bones
+    • Acts as an internal splint to stabilize bone fragment
+    • Provides relative stability (healing by callous formation ~
+        strain 2-10%)
+            o Micromotion at fracture ends within physiological
+                 limits stimulates callus
+    • Shorter moment arm compared to plating, therefore lower
+        bending moment
+    • Minimally invasive
+
+
+GOAL - Establish length/rotation/alignment (similar to bridging plate goals)
+
+BIOMECHANICS
+The IM nail is a cylindrical tube; therefore, its Stiffness ∝ radius^4
+    • Stiffness refers to the nail’s ability to resist bending, torsion, and axial deformation
+
+Stability factors
+1. Nail Diameter (Most important!)
+• Even a small increase in nail diameter dramatically increases bending stiffness.
+• A solid nail is stiffer than a hollow nail of the same diameter – bending rigidity ∝ radius^4
+• A hollow nail has more benefits – bending rigidity ∝ radius^3
+    o Less material is required to make a hollow nail than a solid nail. It is therefore also lighter.
+    o The central canal of the hollow nail can be used to guide the nail into position over a guide
+         wire.
+    o Therefore, routinely used in management of long bone fractures
+
+2. Nail material – stainless steel more rigid (stiff) compared to titanium (more elastic)
+• Materials: most are titanium = flexible, Young Modulus close to bone, high fatigue and ultimate
+   strength
+
+    3. Nail length – longer nail more flexible (greater bending moment) compared to shorter nail
+    • But in clinical settings, the length is often chosen to match the bone — so diameter and
+       working length matters more.
+
+
+
+
+                                                   30
+4. Working length - distance between locking screws (or bone nail contact points) closest to
+   fracture site on both fragments
+   • Longer WL = less rigid (more motion at fracture site)
+   • Shorter WL = stiffer (less motion at fracture site)
+
+
+
+
+The working length of a nail press-fixed to the bone is determined by fracture pattern and location
+    • Transverse diaphyseal fractures lead to a working length of a few millimetres.
+    • Comminuted diaphyseal fractures produce a longer working length.
+    • In metaphyseal fractures, WL is between the bolt closest to the fracture and the first point of
+       contact between nail and bone at the diaphysis.
+
+The working length of a nail with no surface contact with bone → between the bolts closest to the
+fracture on either side, regardless of fracture pattern and location.
+
+Can IM nail be a load-bearing device?
+Yes, in some fracture patterns, the nail temporarily or permanently becomes the main load-bearing
+structure.
+    • Fracture patterns: comminuted, segmental, bone loss and absent of bone contact
+    • May function as load-bearing device until bridging callous restores continuity
+
+
+
+
+                                                 31
+5. Reamed vs Un-reamed nail
+Why need to ream?
+Medullary canal is more like an hourglass instead of cylindrical, therefore reaming is an attempt to
+make medullary canal more uniform size which provides larger nail-bone contact area
+
+                                 REAMED                                        UNREAMED
+ PROS    •   Larger diameter → ↑ stiffness                            •   Faster surgery, less
+         •   Increased nail-bone contact area (canal fit →                bleeding (used in DCO)
+             improved load sharing between implant and bone.)         •   Preserve endosteal blood
+         •   Union rate higher                                            supply
+
+ CONS •      Disrupts endosteal blood supply                          •   ↓ Stability; increased risk
+      •      Thermal necrosis from excessive reaming                      of nail toggling
+      •      Reaming increases intramedullary pressure → risk of      •   Increased risk of non-
+             FES                                                          union
+
+Why union rate is higher with reamed nails despite endosteal damage?
+• Reaming Stimulates a Hyperemic Response
+      o Reaming causes local trauma, which paradoxically increases periosteal blood flow.
+               ▪ periosteum becomes the dominant source of vascular supply post-reaming
+      o This compensatory neovascularization enhances fracture healing
+
+SPRINT trial (2008, Bhandari, et al) - landmark multicenter RCT! → evaluates reamed vs unreamed
+nails in tibial fractures
+• Reamed nailing in closed tibial fractures → lower rate of reoperation vs unreamed.
+• In open fractures, both had similar outcomes — no superiority of reaming.
+
+INTERLOCKING SCREW OPTIONS
+a) Static Locking → Both proximal and distal screws used
+   • Prevents both rotation and axial movement → used in unstable/comminuted fractures
+
+b) Dynamic Locking → screw placed at one end of slot (oblong/elongated slot) only
+   • Allows controlled axial compression at fracture site → promotes callus formation in stable
+      fractures
+   • prerequisite – at least 50% circumferential cortical contact
+
+c) Multiplanar Locking → Screws inserted in multiple directions/planes
+   • ↑ Stability, especially in metaphyseal regions (e.g., Expert Tibial Nail, PFN)
+
+
+
+
+                                                  32
+ELASTIC STABLE INTRAMEDULLARY NAIL (ESIN)
+
+Also known as Flexible IM nails
+    • Load-sharing device which combines elasticity and stability in one construct
+    • Used primarily in paediatric fractures
+    • Minimally invasive
+    • Flexible nail allows controlled micromotion → secondary bone healing (callous formation)
+
+Why used for paediatric but not in adults?
+  • Thicker periosteum in children (periosteum blood supply important in fracture
+      healing/consolidation in children)
+  • ESIN provides biological healing and callous formation in abundance as this method
+      minimizes periosteal stripping (minimally invasive) and in most cases by closed reduction
+
+BIOMECHANICS
+Provides Flexural, Rotational, Axial and
+Translational (FRAT) stability by:
+1) Three-point fixation (trifocal buttressing)
+    • Contacts (nail-bone) at entry point,
+        fracture site, opposite cortex distally
+        • This stabilizes the fracture and
+            resists deforming forces.
+
+
+
+
+2) Balanced elastic forces
+   • Two pre-bent nails, inserted from opposite sides (medial/lateral or radial/ulnar), exert equal
+       and opposing forces, neutralizing FRAT
+       o Need to pre-bend the nail 3x the diameter of the medullary canal
+
+
+
+
+                                                  33
+INDICATIONS
+Depends upon the age of the patient and the type and site of the fracture. All three factors must be
+considered together
+
+a) Fracture site → diaphyseal, metaphyseal of femur/tibia/humerus/radius
+
+b) Type of fracture
+   • transverse fractures
+   • short oblique fractures
+   • long oblique fractures with the possibility of cortical support
+   • spiral fractures
+
+c) Age – depends on biological development of child
+   • Lower limit – 3-4 years old
+   • Upper limit – 13-15 years old
+
+CONTRAINDICATIONS
+   • Intraarticular/complex fractures
+   • Overweight children – 50-60kg → can cause malalignment
+   • Age > 15 years old
+
+
+How to determine adequate ESIN nail size?
+ideally should be 40% of the internal diameter of the medullary canal at its narrowest (diaphysis).
+Ideal nail diameter = (Width of canal at isthmus × 0.4)
+    • For two nails → both should be of equal size
+    • Total diameter of both nails covers 2/3rd of medullary canal!
+    • This ensures symmetrical elastic forces and balanced fixation
+
+E.g.: isthmus of femur measures 10mm
+     • Nail diameter = 10 × 0.4 = 4.0 mm
+
+
+
+
+                                                 34
+  LAG SCREW
+
+  It is a fixation technique to achieve interfragmentary fracture compression across a fracture site.
+
+  It achieves this by providing purchase on distal fragment (far cortex), while being able to turn freely
+  in proximal fragment (near cortex).
+       • The screw has no hold on the near cortex, but has firm purchase on far cortex
+       • When the screw is tightened, the head pulls the far fragment toward the near fragment, thus
+           compressing the fracture.
+
+  Lag screw Principles (Thakur et al)
+  1. Screw must glide freely through near fragment, and engage only far fragment
+  2. Perpendicular to fracture line (results in maximum interfragmentary compression)
+
+  Can be performed
+i.   By technique
+     • Utilizing fully threaded (cortical) screw and
+         over-drilling of near cortex to the size of the
+         outer diameter of screw (glide hole – near
+         cortex) and far cortex is drilled to the same size
+         as the core diameter of the screw (pilot hole –
+         far cortex).
+     • typically used in diaphyseal fractures, where the
+         cortex is thick.
+
+
+
+
+ii.   By (screw) design
+      • Partially threaded (cancellous) screws can act as a lag screw as long as the threads crosses
+          the fracture site
+              o the screw threads engage in the far fragment,
+                  but the unthreaded proximal section of the
+                  screw does not engage in the near fragment
+              o no need to overdrill near cortex
+              o do not penetrate far cortex
+      • Often used in metaphyseal region, where cortex is
+          thin. washer may also be used under the screw head
+          to prevent the screw head from being pushed through the cortex.
+
+
+
+
+                                                    35
+Lag screw by technique steps (Example: 3.5mm cortical screw):
+    1. After fracture reduction, Drill near cortex with outer diameter screw size drill bit, 3.5mm (for
+        glide hole), until fracture line
+             • Perpendicular to fracture site
+    2. Drill far cortex with core diameter drill bit, 2.5mm (for pilot hole), within gliding hole using
+        drill sleeve
+    3. Counter sink near cortex (to spread load of screw head – equal distribution of force
+        underneath screw head)
+    4. Measure screw length
+    5. Tap far cortex
+    6. Screw insertion – tightening screw will produce interfragmentary compression
+
+
+More than one screw can be applied, depending on the fracture pattern, fracture length and bone
+quality.
+
+However, lag screw is usually not adequate to resist shear and torsional forces whilst the fracture
+heals.
+    • Therefore, necessary to protect lag screw fixation with neutralising plate
+
+Lag screws should be avoided in:
+    • Comminuted fractures (no stable opposite fragment for compression)
+    • Poor bone quality (threads may not hold, risking failure)
+
+What happens if you fail to overdrill the near cortex?
+If the near cortex is not overdrilled, the threads may engage both cortices. This prevents sliding of
+the screw and fails to produce compression at the fracture site — defeating the purpose of lag screw
+fixation.
+
+
+
+
+                                                  36
+37
+POLYTRAUMA
+Polytrauma is a syndrome of multiple injuries with ISS ≥16
+
+Injury Severity Score (ISS) – Baker et al, 1974
+Anatomical scoring system to quantify overall injury severity in polytrauma patients.
+   • Based on the Abbreviated Injury Scale (AIS), severity graded from 1-6:
+AIS Score    Description                              Type of injury/Example
+                                                            Superficial
+    1           Minor
+                                                E.g. Nasal fracture, superficial lac
+                                        Reversible injuries; medical attention required
+    2         Moderate
+                                                E.g. Radius/ulna shaft fracture
+                                          Reversible injuries; hospitalization required
+    3          Serious
+                                              E.g. Open tibial fracture, spleen lac
+                                      Life threatening; not fully recoverable without care
+    4          Severe
+                                             E.g. Open femoral fracture, hemothorax
+                             Non-reversible injury; not fully recoverable even with medical care
+    5          Critical
+                                              E.g. Major liver lac, brain stem inj
+                                                              Fatal
+    6       Unsurvivable
+                                               E.g. Decapitation, massive brain inj
+If any injury = AIS 6, then ISS automatically = 75
+
+Body divided into 6 regions:
+   1. Head/Neck
+   2. Face
+   3. Chest
+   4. Abdomen/Pelvic contents
+   5. Extremities (incl. pelvis, bony pelvis/limbs)
+   6. External (skin, burns, soft tissue)
+
+ISS = sum of squares for the highest AIS grades in the three most severely injured ISS body regions
+ISS = A2 + B2 + C2
+    • ISS > 15 associated with mortality of 10%, ISS > 7 leads to SIRS and eventually MODS
+
+Pros: Simple, reproducible, Good correlation with mortality.
+Cons: Only considers 1 injury per body region (ignores multiple injuries in same region), does not
+include physiologic parameters
+
+Variants: New ISS (NISS)
+sum of squares of the 3 most severe injuries regardless of region → better predictor of mortality
+than ISS
+    • NISS > 15 also often used as a cutoff for polytrauma.
+
+
+
+
+                                                     38
+Berlin Polytrauma Definition (2014, Pape et al.)
+Berlin definition adds physiological derangement to make it more clinically relevant as ISS is purely
+anatomical
+
+Criteria
+Polytrauma = ISS ≥16 AND at least 1 of 5 physiologic parameters:
+    1. Hypotension: Systolic BP < 90 mmHg
+    2. Unconsciousness: GCS < 8
+    3. Acidosis: Base excess ≤ –6.0
+    4. Coagulopathy: PTT ≥ 40 sec or INR ≥ 1.4
+    5. Age ≥ 70 years
+
+Pros: Better correlation with mortality and complications, improve specificity
+Cons: More complex → requires lab values (base excess, INR/PTT) not always available prehospital.
+
+POLYTRAUMA PHYSIOLOGY
+METABOLIC RESPONSE TO TRAUMA
+Trauma → systemic stress response mediated by neuroendocrine + immune + metabolic changes
+OLD CONCEPT → Phases of Response: Ebb vs Flow Phase
+
+Ebb Phase (first 24–48 hrs)
+   • ↓ Metabolism, ↓ O₂ consumption, ↓ cardiac output.
+   • Goal: preserve vital organ perfusion.
+   • Mediated by catecholamines, cortisol, RAAS activation.
+   • Clinical: hypothermia, acidosis, shock.
+
+Flow Phase (catabolic, 2–5 days onward)
+    • Hypermetabolism, ↑ O₂ consumption, ↑ cardiac output.
+    • ↑ Gluconeogenesis, lipolysis, proteolysis.
+    • ↑ Cytokines (IL-1, IL-6, TNF-α).
+    • Clinical: fever, tachycardia, hyperglycemia, muscle wasting.
+
+Recover Phase (Anabolic, weeks later)
+   • Protein synthesis, tissue repair, rehabilitation.
+
+
+
+
+                                                  39
+IMMUNE RESPONSE TO TRAUMA (New Concept)
+•    EARLY – Innate Immune response → SIRS
+•    DELAYED – Adaptive immune response → CARS
+
+SIRS – Systemic Inflammatory Response Syndrome (Early
+innate immune response)
+Dysregulated, generalized pro-inflammatory response to
+trauma/sepsis
+• Criteria (≥2):
+        o Temp >38°C or <36°C
+        o HR >90/min
+        o RR >20/min or PaCO₂ <32 mmHg
+        o WBC >12,000 or <4,000
+• Mediators: IL-1, IL-6, TNF-α, complement, ROS.
+
+CARS – Compensatory Anti-Inflammatory Response
+Syndrome (Delayed Adaptive immune response)
+
+Definition: Delayed anti-inflammatory,
+immunosuppressive phase following SIRS.
+    • Begins ~2 weeks post-injury, lasts ~4 weeks.
+    • Cytokines: IL-10, TGF-β, corticosteroids,
+        prostaglandins.
+    • Dead cells release alarmins & cytokines →
+        autoimmune tissue injury.
+    • Later, immunoproliferative phase: T & B
+        lymphocytes generate antibody-mediated
+        immunity.
+
+Clinical Effects
+    • Immunosuppression → nosocomial
+         infections, delayed healing, sepsis risk.
+
+
+
+SIRS-CARS imbalance
+    • Physiologic equilibrium normally returns to
+       baseline.
+    • Imbalance → MODS or immunoparalysis.
+
+There are two models explaining this response:
+ONE-HIT MODEL
+   • Trauma itself = “First hit” severe enough to overwhelm physiology.
+   • Massive tissue injury → overwhelming SIRS → MODS/death even without further insult.
+   • Seen in high ISS, severe shock, massive hemorrhage
+
+TWO-HIT MODEL
+  • First hit: trauma primes immune system (SIRS).
+  • Second hit: surgery/infection/reactivation of SIRS → exaggerated cytokine storm → ARDS,
+      MODS.
+  • Basis for Damage Control Orthopaedics (DCO) → temporary ex-fix in unstable patients to
+      avoid a second hit.
+
+                                                     40
+Definitive surgery: between Day 5–10 (after hyperinflammatory phase subsides, before
+immunosuppression)
+
+
+
+
+                                               41
+MODS – Multiple Organ Dysfunction Syndrome
+  • Definition: Progressive dysfunction of ≥2 organ systems after trauma.
+  • Pathogenesis: Imbalance between SIRS and CARS → ongoing inflammation, tissue
+      hypoperfusion, mitochondrial dysfunction.
+  • Common sequence:
+         1. Lungs → ARDS
+         2. Kidneys → AKI
+         3. Liver → cholestasis, coagulopathy
+         4. Cardiovascular → refractory shock
+  • Mortality: rises steeply with each additional organ failure.
+
+
+
+
+Orthopaedic Relevance
+   • Polytrauma → intense SIRS.
+   • Early fixation in unstable patient → “second hit.”
+   • DCO (external fixation) preferred during hyperinflammatory phase.
+   • Monitor labs: IL-6, lactate, CRP for timing definitive fixation.
+
+
+
+
+                                             42
+TRAUMA EVALUATION (ATLS & RESUSCITATION)
+Priorities: ABCDE → Resuscitation → Definitive care.
+
+Primary Survey (ABCDE)
+Goal: Identify and treat life-threatening conditions immediately.
+• Life threatening injuries (ATOM TC)
+        o Airway obstruction
+        o Tension pneumothorax
+        o Open pneumothorax
+        o Massive haemothorax
+        o Tracheobronchial injury
+        o Cardiac tamponade
+Adjuncts to primary survey: FAST scan, portable X-rays (CXR, pelvis, C-spine [Lat]).
+
+Resuscitation
+   • Happens simultaneously with primary survey.
+   • Correct airway, breathing, hemorrhage.
+   • Initiate DCR (permissive hypotension, early blood products, avoid crystalloids overload).
+
+Secondary Survey
+   • Performed once patient is resuscitated and stable.
+   • Head-to-toe evaluation with detailed history (AMPLE = Allergies, Medications, Past history,
+       Last meal, Events leading to injury).
+           o Includes definitive imaging (CT scans, limb X-rays).
+           o All musculoskeletal injuries documented.
+           o Prioritize limb-saving procedures (fasciotomy, vascular repair)
+
+Tertiary Survey
+    • Repeat comprehensive exam within 24 h to detect missed injuries (especially in polytrauma
+        / obtunded patients).
+    • Includes review of all imaging and lab results.
+
+
+
+
+                                                  43
+PRIMARY SURVEY (ABCDE)
+    •   Follow ABCDE order strictly → do not progress until the previous step is addressed.
+    •   Resuscitation occurs simultaneously with the survey.
+    •   Always protect the cervical spine until ruled out.
+
+A – Airway with C-Spine Protection
+    • Assess airway patency.
+    • Definitive airway (intubation, surgical airway) if:
+           o GCS ≤ 8
+           o Airway obstruction
+           o Severe facial trauma
+    • Protect cervical spine (hard collar, blocks, manual inline stabilization).
+
+B – Breathing
+    • Assess chest movement, symmetry, oxygen sats, tracheal deviation.
+    • Immediate life threats (must be recognized & treated during primary survey):
+            o Tension pneumothorax → needle decompression + chest tube
+            o Open pneumothorax → 3-sided dressing + chest tube
+            o Massive hemothorax → chest tube, resuscitation
+            o Flail chest with pulmonary contusion → oxygen, ventilation support
+
+C – Circulation with Hemorrhage Control
+    • Control external bleeding first (direct pressure, tourniquet).
+    • IV/IO access: 2 large-bore (14–16G) cannulas or central line.
+    • Blood samples: crossmatch, labs, lactate, base deficit.
+    • Fluid strategy:
+             o Permissive hypotension (SBP 80–90 mmHg) unless TBI.
+             o Prefer blood products over crystalloids.
+             o Massive Transfusion Protocol (MTP): 1:1:1 (PRBC:FFP:Platelets).
+    • Give Tranexamic Acid (1 g bolus + 1 g infusion over 8h) within 3 hrs (CRASH-2).
+
+D – Disability (Neurological Status)
+    • Rapid neuro assessment: GCS, pupils, lateralizing signs.
+    • Check for hypoglycemia, intoxication as mimics.
+
+E – Exposure & Environment Control
+    • Fully undress patient → look for hidden injuries.
+    • Prevent hypothermia (active warming, warmed fluids, bear hugger).
+
+
+
+
+                                                   44
+APPROACH TO HYPOVOLEMIC (HAEMORRHAGIC SHOCK)
+Ensure 2 large bore branulas
+CABDCDE
+Initial 1L warm crystalloid until permissive hypotension (SBP 80-90mmHg)
+Identify and control source of bleeding.
+Prevent hypothermia.
+
+Review responds to initial crystalloid
+
+
+
+
+                                               45
+   Indicator for adequate resus:
+       • urine output 0.5-1.0 ml/kg/hr (30 cc/hr)
+       • serum lactate levels < 2.5 mmol/L
+               o most sensitive indicator as to whether some circulatory beds remain
+                   inadequately perfused.
+       • base deficit: normal -2 to +2
+
+Patient categorization (Pape et al, 2002)
+
+
+
+
+                                              46
+RESUSCITATION (DAMAGE CONTROL RESUS – DCR)
+Performed simultaneously with primary survey
+
+DCR → A resuscitation strategy for exsanguinating trauma patients to prevent lethal triad of death
+   • Hypothermia
+   • Acidosis
+   • Coagulopathy
+
+DCR provides adequate tissue oxygenation while reducing likelihood of uncontrolled haemorrhage.
+It is achieved by:
+      1. Permissive hypotension
+      2. Haemostatic resuscitation (MTP)
+      3. Haemorrhage control (Damage Control Surgery)
+
+1. Permissive Hypotension
+Aim SBP 80-90mmHg (MAP ~65) until hemorrhage controlled.
+       • Exception: Traumatic Brain Injury (SBP ≥100–110).
+Goal → Prevent clot dislodgement, reduce bleeding
+       • Achieved by limiting crystalloids, prioritizing balanced blood transfusion
+
+2. Haemostatic resuscitation
+Initiate MTP
+Use of blood products ratio 1:1:1 (PC:FFP:Platelet)
+If blood not immediately available
+     o Boluses of crystalloids until blood available/resus goals met.
+     o Give TXA (tranexamic acid)
+     o Prevent hypothermia: warm iv fluids, use air warming device, limit exposure, carbon polymer
+         heating mattress.
+     o Correct acidosis: give sodium bicarb or THAM
+
+3. Haemorrhage control
+Perform DCS (damage control surgery)
+Permits short surgery < 1.5H
+Aim: to reduce bleeding + control of contamination and reestablish SURVIVABLE physiological state
+Eg: pelvic clamp/packing, WD, spanning ex-fix.
+
+
+
+
+                                                47
+  DCO vs ETC vs EAC
+
+                                      Staged approach to stabilize fractures temporarily in physiologically
+                 Damage Control
+    DCO                                unstable/borderline patients avoiding 2nd hit, until they are fit for
+                  Orthopaedics
+                                                         definitive fixation (Day 5-10)
+                                          Definitive fixation of all major fractures (within 24 h) in stable,
+    ETC          Early Total Care
+                                                                resuscitated patients.
+                                        Hybrid concept: perform definitive fixation early (within 36 h) if
+              Early Appropriate
+    EAC                                patient’s physiology allows — guided by biochemical parameters of
+                     Care
+                                                              adequate resuscitation
+
+  Evolution Conceptually
+      1. 1970s–1980s: ETC era
+             o Advocates concept of fixing long bones ASAP
+             o Based on better pulmonary outcomes with early fixation
+             o Problems emerged with polytrauma & chest injury → led to exacerbation of 2nd hit
+      2. 1990s: DCO introduced
+             o Prioritize survival: temporary stabilization (external fixator), defer definitive surgery
+             o Recognizes “second hit” theory — extensive surgery worsens systemic inflammation.
+      3. 2000s onward: EAC developed
+             o Aim: individualized decision — early fixation if resuscitation goals achieved (lactate,
+                 pH, base deficit normalized).
+
+  Indicators of adequate resuscitation
+      • Serum lactate < 2.5 mmol/L
+      • pH > 7.25
+      • BE -2 to 2
+      • Urine output 0.5-1 ml/kg/hr
+
+   Criteria                         DCO                           ETC                            EAC
+ Physiology             Unstable / borderline                    Stable               Borderline but improving
+Hemodynamics                    Shock                           Normal                        Stabilizing
+                                                           Isolated or stable
+Injury Pattern      Polytrauma, chest/abdo injury                                  Polytrauma with good response
+                                                                trauma
+                  Temporary within hours; definitive                                 Definitive within 24–36 h if
+   Timing                                            Definitive within 24 h
+                          later (day 5–10)                                                   resuscitated
+
+
+   Approach                         Advantages                                       Disadvantages
+      ETC            Short hospital stay, early mobilization                 Risk of “second hit” if unstable
+                                                                        Multiple surgeries, infection risk, delayed
+      DCO                  Reduces second hit risks
+                                                                                      mobilization
+      EAC                  Tailored, evidence-based                      Requires close biochemical monitoring
+
+
+
+
+                                                         48
+Stages of DCO
+    1. Initial phase – Lifesaving (airway, breathing, circulation).
+    2. Temporary skeletal stabilization – External fixators
+    3. ICU resuscitation phase – Correct acidosis, coagulopathy, hypothermia.
+    4. Definitive fixation – Convert to IM nail/ORIF once stable (usually after 5–10 days) “window
+        of opportunity”
+
+DCO is the best option for management of patients which are unstable and in the extremis
+Only potentially life-threatening injuries should be treated in this period including:
+   o unstable pelvic fracture
+   o compartment syndrome
+   o fractures with vascular injuries
+   o unreduced dislocations
+   o traumatic amputations
+   o unstable spine fractures
+   o cauda equina syndrome
+   o open fractures
+
+
+Common Viva Questions
+   1. What is the rationale behind DCO?
+      → Prevent “second hit” inflammatory response in physiologically unstable patients.
+   2. How do you decide between DCO vs ETC?
+      → Based on clinical and biochemical stability.
+   3. What are the criteria for early appropriate care?
+      → Lactate < 2.5, BD > −6, pH > 7.25, normothermic, hemodynamically stable.
+   4. When do you convert external fixator to definitive fixation?
+      → Once resuscitated, usually 5–10 days post-injury (“window of opportunity”).
+   5. Complications if you operate too early in unstable patient?
+      → ARDS, SIRS, MODS, death.
+
+
+
+
+                                                49
+LIMB SALVAGE VS AMPUTATION
+LEAP Study 2006
+   • At 2- and 7-year follow-ups, the LEAP study found no difference in functional outcome
+       between patients who underwent either limb salvage surgery or amputation.
+
+Salvage procedures are rarely indicated because they increase the systemic inflammatory load.
+
+Mangled extremity severe score (MESS) for decision making.
+LASS or CASS
+• Limb ischaemia or Circulation
+• Age
+• Severity
+• Shock
+Score doubled if ischaemia more than 6 hours.
+MESS score > 7 in lower limb = 100% amputation rate!
+
+
+
+
+                                                50
+PRINCIPLES OF FRACTURE MANAGEMENT
+The principles of fracture management are classically described as the 3R: Reduction, Retention, and
+Rehabilitation
+    1. Reduction – restore length, alignment, rotation, and articular congruity (LARA).
+    2. Retention – maintain reduction by cast, traction, internal or external fixation.
+    3. Rehabilitation – early mobilization, physio, and strengthening to restore function.
+
+1. Reduction
+    • Definition: Restore fracture to their normal anatomical position.
+    • Types:
+           o Closed reduction – manipulation without surgery (e.g., casting, traction).
+           o Open reduction – surgical exposure and direct alignment.
+    • Goals: Achieve acceptable alignment in terms of – LARA:
+           o Length
+           o Angulation
+           o Rotation
+           o Articular congruity (if intra-articular)
+
+2. Retention (Stabilization)
+    • Definition: Maintaining the reduction until healing occurs.
+    • Methods:
+            o Non-operative: cast, splint, traction, functional bracing.
+            o Operative: internal fixation (plates, screws, nails, wires), external fixation (uniplanar,
+                circular, hybrid).
+    • Factors influencing choice:
+            o Fracture type (stable vs unstable, open vs closed)
+            o Patient factors (age, comorbidities, activity level)
+            o Soft tissue condition
+
+3. Rehabilitation
+    • Definition: Restoring function of limb through early mobilization and physiotherapy.
+    • Components:
+            o Pain control and swelling management.
+            o Early range of motion (ROM) exercises for adjacent joints.
+            o Gradual progression to weight-bearing (if lower limb).
+            o Muscle strengthening and proprioceptive training.
+    • Importance: Prevents stiffness, disuse atrophy, osteoporosis, contractures → optimizes
+       return to function.
+
+“These principles also align with the AO principles of fracture fixation: anatomic reduction, stable
+fixation, preservation of blood supply, and early mobilization.”
+
+Viva Tips
+    • Start with: “The principles of fracture management are classically described as the 3R:
+        Reduction, Retention, and Rehabilitation.”
+    • For exam recall:
+           o Reduction → restore anatomy
+           o Retention → maintain position
+           o Rehabilitation → restore function
+
+
+
+                                                   51
+OPEN FRACTURE
+Def: Fracture with a communication between fracture/hematoma and external environment via a
+wound.
+• Orthopaedic emergency due to risk of infection, contamination, non-union.
+
+Gustilo–Anderson Classification
+   • Type I
+           o Wound < 1 cm, clean.
+           o Low energy, minimal soft tissue damage.
+           o Usually inside–out wound from bone spike.
+   • Type II
+           o Wound > 1 cm, moderate soft tissue damage.
+           o No periosteal stripping
+           o No extensive contamination, no flaps/avulsions.
+   • Type III (high energy, extensive soft tissue damage, high infection risk)
+           o III A → Adequate soft tissue coverage despite extensive laceration/contusion.
+              Presence of periosteal stripping
+           o III B → Extensive periosteal stripping, bone exposed, requires flap coverage.
+           o III C → Any open fracture with associated arterial injury requiring repair.
+
+This classification guides antibiotics, surgical planning, and prognosis. Higher grades mean higher
+infection and complication risks
+
+Clinical Relevance
+    • Guides management:
+             o Type I & II → usually primary closure after debridement + antibiotics.
+             o Type III A → may still achieve closure.
+             o Type III B → needs plastic surgery (flap).
+             o Type III C → vascular repair essential, limb-threatening.
+
+Antibiotic Protocol (start within 3 hours!)
+    • Type I & II:
+            o 1st-gen Cephalosporin (Cefazolin, 2g IV TDS) or
+            o 2nd-gen Cephalosporin (Cefuroxime, 1.5g IV TDS)
+    • Type III → Cefazolin + Gentamicin (5mg/kg, IV, OD)
+            o Alternative: Ceftriaxone 2g, IV, OD
+    • If Farm/soil/machinery contamination → Add Metronidazole (500mg, IV TDS)
+
+If water contamination:
+Freshwater: Tazocin 4.5g IV q6–8h*
+Seawater: Tazocin + Doxycycline 100mg PO q12h
+
+Duration:
+   • Type I → Stop after 24 hours
+   • Type II → Stop after 24-48 hours
+   • Type III → 72 hours OR until 24 hours after final debridement/closure (whichever longer).
+
+
+
+                                                  52
+Principles of OPEN FRACTURE MANAGEMENT
+Based on Principle of safe life, followed by safe limb:
+1. Safe Life (Resuscitation First!)
+   • Follow ATLS protocol (‘C’ABCDE).
+       o Stabilise airway, breathing, circulation → life takes priority over limb.
+   • Adequate resuscitate with IV access, fluids, blood if shock present.
+   • Primary survey → look for life threatening injuries (ATOM TC)
+   • Secondary survey → Look for associated injuries (polytrauma).
+
+2. Safe Limb (Limb Salvage & Function)
+Once patient is stable:
+A. Immediate Measures (prevent infection)
+    • Antibiotics: IV broad spectrum (Cephalosporin) within 3 hour
+             o If farm/soil contamination: add
+                 gentamycin (Clostridial cover)
+    • Tetanus prophylaxis as indicated.
+    • Analgesia
+    • Wound care: Remove gross contamination,
+         cover with sterile saline-soaked dressing.
+    • Do NOT perform washout/debridement in ED.
+    • Splintage and alignment of limb.
+    • Document neurovascular status & photograph wound.
+
+B. Definitive surgical management (at this point of time)
+   a) Urgent irrigation & debridement (I&D).
+   • Remove all devitalised tissue, foreign material, contaminated bone
+   • Preserve viable structures.
+   • Irrigation: copious warm saline.
+
+    Timing of debridement
+    o Immediate: vascular compromise or gross contamination (farm, aquatic, sewage).
+    o Within 12 hours: high-energy Gustilo II/III injuries.
+    o Within 24 hours: low-energy open fractures.
+
+    b) Stabilization of fracture
+    o Temporary fixation (external fixator) if not ready for cover.
+    o Definitive fixation (internal) only when soft tissue coverage available immediately.
+
+    c) Soft tissue management
+    • Do not close primarily if heavy contamination.
+    • Options: delayed closure, VAC dressing, local flap, free flap (plastic team
+    • Early soft tissue coverage (within 72 hours ideally).
+
+C. Further Care
+   • Repeat debridement if necessary (prepare for 2nd look debridement within 24 hours)
+   • Continue antibiotics as per Gustilo classification.
+   • Definitive fixation when soft tissue stable.
+   • Physiotherapy and rehab once stable.
+
+                                                  53
+Principle of OPEN FRACTURE DEBRIDEMENT
+Def: Fracture with a communication between fracture/hematoma and external environment via a
+wound.
+• Orthopaedic emergency due to risk of infection, contamination, non-union.
+
+Principle/Aim!
+a) Excise all devitalized tissue, foreign bodies, loose bone fragments
+b) preserve as much as viable tissue as possible
+c) Thorough irrigation
+d) Skeletal stabilization
+
+Steps of Open Fracture Debridement
+Preparation
+    • Patient under GA/SAB, supine.
+    • Tourniquet may be applied but not inflated until after wound assessment.
+    • Prep and drape entire limb to allow extensile approach if needed.
+
+Debridement Sequence
+1. Inspection
+        o Note contamination, foreign material, tissue condition.
+2. Wound extension
+        o Extend wound along fasciotomy lines (preserve
+            perforators)
+                 o 1.5 cm posterior to postero-medial tibia border
+                 o 10cm and 15cm from tip of medial malleolus
+3. Debridement by layers (Superficial → deep, Periphery → Centre)
+        o Skin: excise ragged, necrotic edges.
+        o Subcutaneous tissue/fascia: excise devitalised tissue.
+        o Muscle: use 4C’s (color, consistency, capability to bleed, contractility) test to decide
+            viability.
+        o Bone: preserve stable bone; excise small, loose, avascular fragments (by doing tug test)
+4. Irrigation
+        o Copious saline lavage, minimum 3L of low-pressure lavage saline with digital agitation of
+            tissues
+        o Volume: solution to pollution is dilution -> I – 3L, II – 6L, III-9L (Anglen, 2001)
+5. Stabilisation
+        o Apply external fixator in severe injuries (usually Grade 3)
+        o Pin inserted at safe corridors, outside zone of injury (5cm away), far from intended IF
+        o consider internal fixation if wound clean (Grade I/II)
+6. Wound closure
+        o Do not close primarily if heavily contaminated.
+        o Options: delayed primary closure, VAC dressing, local flap, free flap.
+        o Recommended definitive closure at 72H (delayed) or within 1 week to avoid secondary
+            nosocomial infections
+
+What is the prediction of infection risk?
+Timing of antibiotic administration & adequacy of debridement
+
+
+                                                  54
+Dressing:
+   • Clean, occlusive barrier dressing to provide a healing environment.
+   • Bone exposed with plastic team back up→ flap.
+   • Bone exposed but no plastic team support -> antibiotic pouch.
+   • Bone not exposed -> vacuum (NPWT)
+
+Advantages of NPWT
+   - Maintain moist protected environment
+   - Drain excess interstitial fluid from wound periphery
+   - Increase local vascularity
+   - Decrease bacterial colonization
+   - Temporary dressing while awaiting definitive fixation
+
+Second look surgery at 24 to 48 hours in case of doubtful viability/adequacy of debridement
+
+Wound closure
+  • Wound closure at or before internal fixation
+  • External to internal fix (4-28 days “safe”)
+  • Primary closure for Type I, clean incisional wound, very small zone of injury
+  • Recommended definitive closure at 72H (delayed) or within 1 week to avoid secondary
+      nosocomial infections
+          o SSG – Exposed muscle but no exposed bone, tendon, NVS
+          o Flap - exposed bone, tendon, NVS
+          o Acute Shortening option
+
+Flap options for leg
+    • Fasciocutaneous flap
+    • Muscle flap + SSG (gastroc flap for proximal defect / soleus flap for distal defect)
+    • Musculocutaneous flap
+    • Perforator flap
+    • Free flap
+
+
+
+
+                                                  55
+TRAUMA SEQUELAE &
+
+
+
+
+        56
+FAT EMBOLISM SYNDROME
+
+DEFINITION
+Fat embolism syndrome (FES) is a clinical condition/inflammatory response caused by systemic
+embolization of fat globules, typically from bone marrow (long bones, pelvis), leading to respiratory,
+neurological, and cutaneous symptoms.
+
+TIMING OF SYMPTOMS
+• Within 72 hours post trauma
+
+ETIOLOGY / CAUSES
+• Traumatic
+      o Orthopaedic trauma: esp. long bone fractures (femur, tibia, pelvis)
+      o Orthopaedic surgeries: IM nailing, TKA
+      o Burns
+• Non-traumatic:
+      o Pancreatitis
+      o Liposuction
+      o Sickle cell crisis
+      o Bone marrow transplant
+
+PATHOPHYSIOLOGY
+Two main theories:
+    Theory                                            Description
+                     Fat droplets enter venous system from bone marrow → embolize pulmonary
+  Mechanical
+                     capillaries & systemic circulation (via patent foramen ovale or overwhelmed
+   theory
+                                 pulmonary filter) → systemic embolus (brain, liver etc)
+  Biochemical      Hormonal & cytokine activation → hydrolysis of fat into toxic free fatty acids →
+     theory                        endothelial injury, capillary leakage, ARDS
+
+INCIDENCE & RISK FACTORS
+    • Seen in 0.9% – 2.2% of long bone fractures
+    • Increased risk with:
+          o Multiple fractures (especially bilateral femur)
+          o Delayed stabilization
+          o IM instrumentation (reaming > non-reamed)
+          o Young adults (more fatty marrow)
+          o Closed vs open fractures (closed higher risk)
+
+TRIAD OF FES (Gurd & Wilson)
+    1. Respiratory distress (95%): hypoxia, tachypnea
+    2. Neurological signs (86%): confusion, drowsiness, seizures, coma
+    3. Petechial rash (20–50%): axilla, conjunctiva, chest
+
+
+
+
+                                                 57
+DIAGNOSIS
+There’s no gold-standard test — diagnosis is clinical, often by Gurd’s Criteria
+
+Gurd’s Criteria (Modified, 1970s)
+Diagnosis requires: 1 major + 4 minor OR 2 major
+                         Major                                              Minor
+Respiratory insufficiency (PaO₂ <60 mmHg on FiO₂ 0.4)            Tachycardia >110 bpm
+Cerebral involvement                                                    Pyrexia >38.5°C
+                                                                      Retinal fat globules
+                                                                      Fat in urine/sputum
+Petechial rash (Pathognomonic signs!)
+                                                                Thrombocytopenia <150
+    • trunk, axilla, conjunctival folds, retina
+                                                                     Anemia (↓ Hct or Hb)
+                                                                            ↑ ESR
+
+Early warning signs (Apley):
+    • ↑ Temperature
+    • ↑ Pulse
+    • Mild breathlessness
+    • Mental confusion / restlessness
+
+INVESTIGATIONS
+      Test                                    Finding
+     ABG                           Hypoxemia (PaO₂ <60 mmHg)
+      CXR              “Snowstorm” appearance (diffuse bilateral infiltrates)
+  MRI brain         Starfield pattern (multiple microinfarcts) – pathognomonic
+ Fundoscopy                        Fat globules in retinal vessels
+Urine/sputum                      Fat globules with Sudan III stain
+      FBC                                ↓Platelets, ↓Hb
+
+DIFFERENTIALS
+    • Pulmonary embolism
+    • ARDS
+    • Sepsis
+    • TBI
+    • DAI
+    • Meningitis
+
+
+
+
+                                                  58
+MANAGEMENT
+Supportive care is the mainstay.
+                                             Intervention
+      Respiratory          Oxygen therapy (high flow or mechanical ventilation if PaO₂ < 60)
+     Hemodynamic           Fluid resuscitation (prevent pressure in veins which increases fat embolus)
+                           Intramedullary nailing NOT shown to increase risk
+  Fracture stabilization
+                               • No difference between reamed vs unreamed nail
+      Neurological         Close monitoring: ICU if altered mental status
+
+PREVENTION
+• Adequate oxygenation & fluid resuscitation
+• Early fracture fixation (ideally within 24 hours)
+      o Avoid aggressive IM reaming
+      o Consider unreamed nails if high risk
+
+Reamed nailing — increases transient embolic load, current evidence shows no significant increase
+in clinical FES incidence when performed early in hemodynamically stable patients.
+
+In polytrauma or unstable patients, unreamed nailing or temporary external fixation is preferred
+under the DCO principle
+
+Prevention during surgery
+                        SURGEON                                             ANAESTH
+ Stepwise reaming – prevent sudden pressure rise            Optimize O₂ delivery, fluid status to
+ Venting of IM canal - Reduces IM pressure                  buffer embolic load
+ • surgical technique to drain the IM content during        • High-flow oxygen during
+     femoral nailing by using a suction tip                     reaming/nailing
+                                                            • Adequate hydration (optimize
+ Pre-reaming lavage & suction – Reduces IM fat, air,            preload → prevent hypotension)
+ and debris
+ • Lavage & suction the medullary canal with saline
+     before reaming
+
+ Use sharp reamers at high speed
+ Alert anaesth before reaming or nail insertion
+
+
+
+
+                                                  59
+ COMPARTMENT SYNDROME
+ Definition
+     • “A condition in which there is increased pressure within a closed osseofascial compartment
+         exceeding perfusion pressure resulting in compromise in the circulation and function of the
+         tissues within that space.”
+
+ Etiology / Causes
+     1. INTRINSIC:
+             o TRAUMAs → Tibial shaft fracture (most common overall).
+             o Crush injuries, gunshot wounds.
+             o Extravasation of IV fluids.
+             o Bleeding disorders (haemophilia, anticoagulation).
+             o Hematoma
+     2. EXTRINSIC:
+             o Tight casts, dressings, traction bandages.
+             o Burns.
+             o Prolonged limb compression (coma, drug overdose).
+             o Extravasation of IV fluids.
+
+ Pathophysiology
+     • Normal compartment pressure: <10 mmHg.
+     • Capillary blood flow compromised when ICP rises to >20–30 mmHg.
+     • Muscle necrosis begins after 4–6 hours of ischemia.
+     • Nerve function lost earlier (2 hours), irreversible after 8 hours.
+
+   Clinical Features
+ I.    EARLY (must emphasize in viva)
+       • Pain out of proportion to injury.
+       • Pain on passive stretch of muscles in the involved compartment → most sensitive.
+       • Tense, swollen compartment.
+       • Paraesthesia (nerve ischemia).
+II.    LATE (unreliable — indicate missed diagnosis)
+       • Pallor.
+       • Paralysis.
+       • Pulselessness.
+
+ Sites
+     •   Leg (most common): 4 compartments (anterior, lateral, superficial posterior, deep posterior).
+     •   Forearm: Volar, dorsal, mobile wad.
+     •   Thigh, foot, hand, gluteal region (less common).
+
+ Diagnosis
+     • Clinical diagnosis: do not delay.
+     • Compartment pressure measurement: if doubtful (unreliable patient,
+        obtunded, children).
+           o Absolute ICP > 30–45 mmHg.
+           o ΔP (diastolic BP – compartment pressure) < 30 mmHg.
+     • Whiteside technique or commercial monitors (Stryker).
+
+
+
+
+                                                  60
+Management
+1. Immediate:
+   • Remove constricting dressings, casts.
+   • Keep limb at heart level (not elevated).
+   • Analgesia, oxygen, optimize perfusion.
+2. Definitive:
+   • Emergency fasciotomy: decompress all involved compartments (e.g., 4-compartment
+       fasciotomy in leg).
+   • Delayed closure, skin grafting often required.
+3. Adjuncts: Treat underlying cause, fluids for rhabdomyolysis, monitor renal function.
+
+Complications
+   • Early: Myonecrosis, infection, sepsis, renal failure (myoglobinuria).
+   • Late: Volkmann’s ischemic contracture (forearm), chronic pain, stiffness, sensory/motor
+       deficits.
+
+Why proximal 3rd tibia # more prone to compartment syndrome?
+  o More muscle bulk → more swelling potential
+  o Poor fascia compliance proximally → Fascia is thicker proximally than distally, offering less
+       “give”
+  o Rich vascular supply around metaphysis → more bleeding
+  o Proximity to trifurcation of popliteal artery → injury can cause bleeding
+
+Viva Traps & Pearls
+    • Earliest sign? Pain on passive stretch.
+    • Most reliable in unconscious patient? Compartment pressure monitoring.
+    • Why not elevate limb? Reduces arterial perfusion pressure → worsens ischemia.
+    • Time window? < 6 hours for best salvage.
+    • Do you primarily close fasciotomy? No, risk of recurrence.
+    • Which compartment first in leg? Anterior (highest risk of necrosis).
+
+
+
+
+                                                61
+  LEG – FASCIOTOMY (LEG COMPARTMENT RELEASE)
+
+  INDICATION: Acute compartment syndrome (ACS) of the leg, often from trauma, fracture (esp. tibial
+  shaft), crush injury, or vascular insult.
+
+    GOAL: Decompress all four compartments:
+  i.   Anterior – tibialis anterior, EHL, EDL, peroneus tertius
+ ii.   Lateral – peroneus longus & brevis
+iii.   Superficial posterior – gastrocnemius, soleus, plantaris
+iv.    Deep posterior – tibialis posterior, FHL, FDL, popliteus
+
+  POSITION/PREPARATION
+  • Supine
+         o Avoid using tourniquet as it may further compromise perfusion and mask bleeding
+
+  TWO-INCISION TECHNIQUE (MUBARAK) – Gold Standard!
+  LATERAL INCISON
+  Landmarks – Anterior crest of tibia & fibula
+  Incision
+  1. Longitudinal incision halfway between the
+       landmarks from level of tibia tuberosity
+       until 6cm above ankle
+  2. Incise subcutaneous tissue
+  3. Identify intermuscular septum at proximal
+       end of wound
+  4. Identify anterior compartment and make
+       small incision anterior to intermuscular
+       septum, then proceed with fasciotomy
+       using mayo scissors running cephalad and
+       caudally
+  5. Identify lateral compartment and make
+       small incision posterior to intermuscular
+       septum, then proceed with fasciotomy
+       using mayo scissors running cephalad and
+       caudally
+  6. Assess musculature of the compartments
+       – 4C
+  Structures to watch for:
+  • Superficial peroneal nerve (emerges ~10–
+       12 cm above lateral malleolus)
+
+
+
+
+                                                     62
+MEDIAL INCISION
+Landmark – posteromedial border of tibia
+Incision
+1. Longitudinal incision ~2cm medial to
+     posteromedial border of tibia, from level of TT
+     until 6cm above ankle
+2. Incise subcutaneous tissue
+3. Open superficial posterior compartment by
+     incising fascia overlying gastrocnemius and soleus
+4. Fascia of the deep posterior compartment is
+     carefully opened distally and proximally, under
+     the belly of the soleus muscle, paying special
+     attention to the posterior tibial neurovascular
+     bundle.
+5. Assess musculature of the compartments – 4C
+Structures to watch for:
+• Saphenous nerve and vein
+• Posterior tibial neurovascular bundle – at risk
+     during deep compartment release
+
+
+
+
+                                                  63
+PARAFIBULAR SINGLE INCISION TECHNIQUE (MATSEN)
+Not routinely preferred because of limited access to deep posterior compartment and higher risk of
+incomplete decompression
+
+Landmark – fibula head/shaft
+Incision
+1. Longitudinal incision over midportion of fibula starting from
+     fibular neck level until ~5-6cm above lateral malleolus
+2. Incise subcutaneous tissue
+3. Identify intermuscular septum at proximal end of wound
+4. Incise fascia over anterior and lateral compartment
+     longitudinally (anterior & posterior to intermuscular septum
+     respectively)
+5. Posterior skin retracted to expose superficial posterior
+     compartment which overlies the lateral head of
+     gastrocnemius – incise the fascia
+6. Retract anterior/lateral compartment anteriorly, and
+     superficial posterior compartment posteriorly
+7. Soleus released from fibula shaft
+8. Identify fascia overlying FHL (can be identified by passive
+     extension/flexion of big toe)
+9. Incise fascia over FHL
+10. Retract FHL laterally – exposes posterior neurovascular
+     bundle overlying tibialis posterior
+11. Incise fascia around tibialis posterior
+12. Assess musculature of the compartments – 4C
+Structures to watch for:
+• Superficial peroneal nerve
+• Posterior tibial neurovascular bundle – at risk during deep
+     compartment release
+
+
+
+
+                                                 64
+NON-UNION & DELAYED UNION
+
+DEFINITIONS
+Union
+Incomplete repair: the ensheathing callus is calcified. Clinically fracture site is painless upon
+palpation and weight bearing. Radiographically, fracture line completely or almost
+obliterated and crossed by bone trabeculae. Further protection unnecessary (Apley)
+
+Delayed union
+Failure to consolidate within the normally expected time for fracture types and location, but shows
+signs of progress (AO/Prof Amin)
+
+Non-union
+Fracture that has not healed 9 months post operation and there is no visible progress of healing
+during the last 3 months (Apley)
+    • the opinion of treating surgeon is that healing will not occur without intervention (AO/Prof
+        Amin)
+
+Pseudoarthrosis
+Formation of a false joint (free and painless) where a fibrocartilaginous cavity is lined with synovial
+membrane (AO/Prof Amin)
+
+       Feature                   Delayed Union                                  Non-union
+                                                               Healing has ceased and will not occur
+      Definition    Healing is slower than expected
+                                                               without intervention
+    Healing activity Ongoing, but delayed                      Absent or stalled (no signs of progression)
+     Time frame     Usually 3–6 months                         ≥6–9 months with no healing progression
+     Radiological
+                    Some callus, fracture lines may persist    No bridging callus, sclerotic bone ends
+        signs
+                    Observe, optimize biology, possibly        Surgical intervention +- biological
+    Management
+                    stimulation                                optimization required
+
+
+RISK FACTORS
+•     Patient-related: Smoking, diabetes, malnutrition, NSAIDs, steroids
+•     Fracture-related: Comminution, high-energy trauma, open fractures
+•     Iatrogenic: Poor reduction, inadequate stability, excessive periosteal stripping
+CLASSIFICATION OF NON-UNION
+ASEPTIC VS NON-UNION
+1) Aseptic non-union
+Occurs due to (1) mechanical instability or (2) impaired vascularity (Apley)
+   • Can further be divided into Weber-Cech Classification (Atrophic, Hypertrophic, Oligotrophic)
+   • Can either be stiff or mobile based on clinical examination
+
+2) Septic non-union
+Occurs with infected osteosynthesis (infection at fracture site)
+
+                                                    65
+How infection causes non-union?
+1. Prolongs inflammatory phase, preventing reparative phase → non-union
+2. Suppress osteoblast formation
+3. Direct bone damage/necrosis by bacteria
+4. Biofilm formation hinders fracture healing→ mechanical instability
+5. Vascular disruption causing impaired healing due to thrombosis, low 02 supply sequestrum
+   prevent normal bone formation, pus collection → increased pressure → further vascular
+   compromise
+
+WEBER-CECH CLASSIFICATION
+Widely used system to categorize non-unions based on their biological activity and radiographic
+appearance
+   • applied for aseptic non-union
+
+1) Atrophic non-union
+Callus – lack/absent of periosteal callus formation (no bridging callous)
+Biology – impaired vascularity at fracture site
+Mechanism – Often from severe trauma, devitalization, poor surgical
+handling
+Radiograph – Tapered bone ends, sclerosis, bone resorption
+
+2) Oligotrophic non-union
+Callus – Mild callous formation
+Biology – Preserved vascularity but reduced osteogenesis
+Mechanism – Often due to both mechanical and biological compromise
+Radiograph – Narrow fracture gap, no obvious callus, possibly malaligned
+
+3) Hypertrophic non-union
+Callus – Abundant
+Biology – Active, good
+Mechanism – mechanical instability (excess motion)
+Radiograph: Large, bulbous callus ("elephant foot", "horse foot")
+
+
+
+     Type          Callus        Biology                Cause                        Management
+ Hypertrophic Abundant           Active              Instability             Improve mechanical stability
+ Oligotrophic    Minimal     Partially active      Mixed factors            Address both biology & stability
+                                                  Poor biology ±            Fixation + bone graft (stimulate
+   Atrophic       Absent        Inactive
+                                                   mechanical                           biology)
+
+
+
+
+                                                   66
+  MANAGEMENT PRINCIPLES
+  Key concept: Address the "diamond concept":
+      i.   Stability (mechanical environment)
+     ii.   Biology (osteogenic cells, growth factors)
+    iii.   Scaffold (osteoconductive scaffold)
+    iv.    Vascularity
+
+ i.    Stability (Mechanical Environment)
+   Goal: Provide an environment with optimal strain (2-10%) for bone
+   healing.
+   Examples:
+       • Exchange nailing (↑ construct stiffness, reaming stimulates biology)
+       • Compression plating (absolute stability)
+       • Circular external fixator (Ilizarov) for deformity correction + stability
+       • Locking plate in osteoporotic bone to resist pullout
+       • Fixation across plane of shear in oblique fractures
+
+ii.   Biology (Osteogenic cells, Growth factors [osteoinductive])
+   Goal: Ensure presence of osteogenic cells and signals.
+   Examples:
+      • Autologous bone marrow aspirate (source of MSCs)
+      • Autologous cancellous bone graft
+      • BMP-2 / BMP-7 application for osteoinduction
+      • Platelet-rich plasma (PRP) in selected cases
+      • Reaming promotes endosteal blood flow → biological stimulation
+
+iii.   Scaffold (Osteoconductive Matrix)
+    Goal: Provide a structure for new bone to grow on.
+    Examples:
+       • Cortico-cancellous autograft (iliac crest or RIA)
+       • Demineralized bone matrix (DBM)
+       • Calcium phosphate / hydroxyapatite granules
+       • Allograft chips or blocks
+       • Masquelet-induced membrane cavity filled with graft
+
+iv.   Vascularity
+   Goal: Provide blood supply for nutrition and healing.
+   Examples:
+      • Periosteal preservation during surgery
+      • Vascularized fibula graft (e.g., in large defects or irradiated bone)
+      • IEF: gradual distraction stimulates angiogenesis
+      • Revascularization after proper debridement of infected site
+      • Avoid over-stripping soft tissue envelope
+
+
+
+
+                                                        67
+                        General Management of Aseptic Non-union
+Type of Non-                           Mechanical          Management
+                Biological Status                                                        Examples
+   union                                Stability           Principles
+                                                                           - Exchange nailing with reaming
+               Biologically active                      Improve mechanical
+Hypertrophic                             Unstable                          - Compression plating
+               (good vascularity)                            stability
+                                                                           - Augment with locking plate
+                                                                              - Autologous bone graft (e.g.,
+               Biologically inactive                      Improve biology
+                                     May be stable or                         iliac crest)
+  Atrophic             (poor                             ± Revise fixation if
+                                        unstable                              - BMPs
+                callus/vascularity)                           needed
+                                                                              - Revision plate with graft
+               Mildly biologically   Often malaligned                     - Correct alignment
+                                                        Address both
+Oligotrophic    active, minimal      or inadequately                      - Plate fixation with bone graft
+                                                      biology & stability
+                     callus              stabilized                       - Nail exchange + grafting
+
+
+
+
+                                               68
+FRACTURE RELATED INFECTION (FRI)
+Definition
+    • Infection occurring in the setting of a fracture, whether treated operatively or non-
+        operatively, commonly after fixation with implants.
+           o Term “FRI” is standardized by the AO/EBJIS consensus (2018, updated 2020).
+
+Pathophysiology
+    • Trauma + fixation → bacterial inoculation.
+    • Formation of biofilm on implants → protects bacteria from host immunity and antibiotics.
+    • Causes delayed or non-union, osteomyelitis, and implant failure.
+
+Risk Factors
+    • Patient: DM, smoking, obesity, immunosuppression.
+    • Injury: Open fractures (esp. Gustilo IIIB/IIIC), severe soft tissue damage, contamination.
+    • Surgery: Prolonged duration, poor asepsis, delayed fixation.
+
+Clinical Features
+    • Pain, persistent wound discharge, redness, swelling, fever (sometimes absent).
+    • Wound breakdown, exposed implant.
+    • Delayed union or non-union.
+
+
+
+Diagnosis (Consensus Criteria)
+A. Confirmatory signs (one is enough):
+    • Sinus, fistula, or wound
+       breakdown with communication
+       to bone/implant.
+    • Purulent drainage or presence of
+       pus during surgery
+    • Pathogen cultured from ≥2 deep
+       tissue/implant samples.
+    • HPE showing microorganisms.
+B. Suggestive signs:
+    • Clinical → Local redness,
+       warmth, swelling, fever
+    • Persistent wound drainage.
+    • Joint effusion
+    • Serological → Elevated
+       ESR/CRP/WCC.
+    • Radiology → periosteal reaction,
+       non-union, osteolysis around
+       implant.
+    • Pathogen cultured from 1 deep
+       tissue/implant samples
+
+
+
+
+                                                 69
+Investigations
+    • Labs: ESR, CRP (trends more useful than absolute).
+    • Microbiology: Deep tissue/implant cultures (not superficial swab).
+    • Imaging:
+            o Plain X-ray: periosteal reaction, lysis, implant loosening.
+            o CT: sequestrum, involucrum.
+            o MRI/PET-CT: helpful for extent of infection.
+
+Management
+   • Aim: Eradicate infection and achieve fracture union.
+
+Principles (from AO “Diamond + Infection” concept):
+    1. Debridement – thorough removal of necrotic tissue, biofilm.
+    2. Antibiotics – culture-guided, usually 6–12 weeks.
+    3. Stability – maintain fixation if implant stable and fracture unhealed (“DAIR” = Debridement,
+        Antibiotics, Implant Retention).
+    4. Dead space management – local antibiotic carriers (gentamicin beads, calcium sulphate),
+    5. Soft tissue coverage – early and adequate closure (muscle flap, skin flap)
+    6. Bone healing – bone graft, bone transport, Masquelet if needed.
+
+Treatment Strategies (Infection suppression vs eradication)
+a) Fracture healed → Debride, remove implant + Antibiotics (6 weeks)
+b) Fracture not healed:
+    • DAIR (Debridement, Abx, Implant Retention)
+           o Early FRI (<2 weeks)
+           o Implant stable with acceptable alignment
+           o Immediate/early soft tissue coverage possible
+           o Not a difficult to treat bug
+    • Late FRI (>10 weeks): Often need implant removal/exchange (one- or two-stage).
+           o One-stage exchange + Abx (12 weeks)
+                   ▪ Immediate/early soft tissue coverage possible
+                   ▪ Not a difficult to treat bug
+           o 2-stage exchange (1st – ROI, temporary stabilization, Abx 6 weeks → 2nd
+               Reosteosynthesis, Abx 6 weeks)
+                   ▪ Bad soft tissue cover
+                   ▪ Difficult to treat bug
+                            ▪ Rifampicin-resistant staph, Ciprofloxacin-resistant gram -ve bacteria,
+                                fungi (candida)
+
+
+
+
+                                                 70
+Complications
+   • Chronic osteomyelitis.
+   • Non-union.
+   • Implant failure.
+   • Amputation (in severe uncontrolled cases).
+
+Viva Pearls
+    • FRI ≠ simple SSI → biofilm involvement makes it unique.
+    • Superficial wound swabs are not reliable → need deep samples.
+    • Implant retention possible only if stable fracture & early infection.
+    • Always combine surgical debridement + systemic antibiotics.
+
+
+
+
+                                                  71
+OSTEOMYELITIS
+Definition
+    • Inflammation & infection of bone and marrow characterized by progressive inflammatory
+        destruction and apposition of new bone.
+            o Most common organism: Staphylococcus aureus.
+
+Classification
+By Duration
+    • Acute: <2 weeks, neutrophilic response, rapid onset.
+    • Subacute: >2 - 6weeks, often Brodie’s abscess.
+    • Chronic: > 6 weeks, feats of involucrum, sequestrum, cloaca
+
+By Source
+    • Hematogenous (children, metaphyseal bone).
+    • Contiguous spread (previous trauma, surgery, diabetic foot).
+    • Direct inoculation (penetrating injuries, open #)
+
+Cierny–Mader Classification
+    • Anatomic Types:
+          o I: Medullary.
+          o II: Superficial.
+          o III: Localized.
+          o IV: Diffuse.
+    • Host Status:
+          o A: Healthy.
+          o B: Compromised (local/systemic).
+          o C: Morbidity of treatment > disease itself.
+
+
+
+
+                                               72
+Clinical Features
+    • Acute: fever, localized pain, swelling, ↓ ROM.
+    • Chronic: persistent pain, sinus tract, discharge, deformity.
+
+Investigations
+    • Blood: ↑ TWC, ESR, CRP (monitoring).
+    • Imaging:
+            o X-ray: lags 10–14 days (periosteal reaction, lytic areas).
+            o MRI: most sensitive for early marrow involvement.
+            o Bone scan (Tc-99, WBC scan).
+    • Bone biopsy & culture (gold standard).
+
+Management
+Goal: eradicate infection without compromising patient’s life and long-term function
+
+Treatment requires multidisciplinary approach – includes Plastic (soft tissue recon), ID (abx of choice
+and duration)
+
+Acute OM
+   • High-dose IV antibiotics (4–6 weeks), based on culture.
+   • Surgical drainage if abscess present.
+Chronic OM
+1. Radical debridement (remove sequestrum).
+2. Long-term systemic antibiotics.
+   • Local antibiotic delivery (e.g., beads, cement).
+3. Bone stabilization
+4. Dead space management (muscle flap, bone graft, Masquelet technique).
+5. Soft tissue cover if necessary – best done without tension or by flap
+6. Reconstructive options (Ilizarov, vascularized bone graft).
+
+
+Done in stages:
+Stage I - control infection with antibiotics and debridement
+Stage II – soft tissue reconstruction by flaps
+Stage III – bone reconstruction once wound healed.
+
+
+Treatment strategies based on CM classification.
+A → limb salvage, antibiotic therapy, surgery if indicated.
+BL → limb salvage, antibiotic therapy, likely surgery adjunct
+BS → limb salvage, medical optimization first, address comorbid conditions, antibiotics, and surgery.
+C → palliative, suppressive antibiotics vs amputation
+
+Type I → intramedullary debridement (ROI if present), no dead space mx
+Type II → debride soft tissue and bone until healthy base, may require soft tissue coverage.
+Type III → excision of involved bone with medullary debridement, require dead space mx.
+Type IV → complete segmental excision and reconstruction, require complex dead space mx and
+osseus stabilization.
+
+
+
+                                                  73
+Dead space management
+Open space + poor vascularity = infection breeding ground
+Space can be obliterated by:
+   • Bone shortening – then lengthen at later stage.
+   • Muscle flap
+   • VAC
+   • Local antibiotic
+           o In PMMA form
+           o Properties are heat stable (exothermic
+               polymerization), water soluble, bactericidal, chemically stable (not react with other
+               molecules) (Eg: Gentamycin, vancomycin, tobramycin, clindamycin)
+           o Maximum elution concentration at day 2-3, drops from week 1-2
+           o Need to be removed after 6 weeks, as it become foreign body after antibiotic has
+               leached out.
+           o Pellet forms (faster abx release and resorption due to increase surface area) is
+               biodegradable, thus does not require 2nd surgery for removal.
+           o Advantages vs systemic abx – have high local concentration which avoids systemic
+               toxicity, obliterate dead space,
+
+
+
+
+                                                 74
+Bone Defect Management
+A bone gap or segmental defect = loss of a portion of bone continuity, where bone ends cannot
+unite by standard healing processes.
+
+Common after:
+   • High-energy trauma (open fracture, bone loss)
+   • Chronic osteomyelitis (debridement defect)
+   • Tumor resection (oncologic reconstruction)
+
+CLASSIFICATION OF BONE DEFECT ~ Paley
+• Type I: <2 cm (small)
+• Type II: 2–6 cm (moderate)
+• Type III: >6 cm (large/critical)
+
+Principles of Management
+    • Restore bone continuity, length, and alignment
+    • Preserve soft tissue and vascularity
+    • Provide stable fixation
+    • Promote osteogenesis
+
+Done after wound healed and infection has been settled.
+Small defect < 4cm
+   • Plate or IM nailing + bone graft
+   • Permits early rehab and minimal post-op care
+*Acute shortening >3cm may cause arterial flow impairment, can be reasonable definitive option for
+small bone defects or limited resources
+
+TREATMENT OPTIONS – based on size of bone gap
+    Defect Size                               Options                            Description / Notes
+                                                                                 Autograft (iliac crest)
+                      1. Autologous bone grafting + IF
+      < 2 cm                                                                    after debridement and
+                      2. Acute shortening
+                                                                                     stable fixation
+                      1. Acute shortening + gradual lengthening
+                                                                                If stable bed and good
+      2–6 cm          2. Distraction osteogenesis (Bone transport) - bifocal
+                                                                                       soft tissue
+                      3. Masquelet technique + non vascularized fibula graft
+                      1. Distraction osteogenesis - trifocal                    Gold standard for large
+       >6 cm
+                      2. Masquelet technique + vascularized fibula graft                defects
+ Extensive bone &
+                                                                                   Last resort if limb
+  soft tissue loss,                         Amputation
+                                                                                    salvage unlikely
+ elderly, poor host
+
+
+
+
+                                                75
+TECHNIQUES OVERVIEW
+A. Bone Transport (Ilizarov)
+    • Concept: Gradual distraction of osteotomized bone segment to fill defect.
+    • Phases: Latency → Distraction (1 mm/day) → Consolidation.
+    • Advantages: Bone + soft tissue regenerate.
+    • Disadvantages: Long frame time, joint stiffness, pin site infection.
+
+B. Masquelet (Induced Membrane Technique)
+    • Stage 1:
+           o Debridement of bone gap
+           o Insert antibiotic PMMA spacer (induces vascular membrane)
+
+    •   Stage 2 (6–8 weeks):
+            o Remove spacer, fill cavity with cancellous autograft
+            o Membrane provides growth factors & prevents graft resorption
+    •   Good for: infected or contaminated bone loss.
+
+C. Vascularized Bone Graft (e.g., Free Fibula)
+    • Indications: >6 cm gap, poor vascularity, post-oncology, or infection.
+    • Advantages: Immediate biological activity, single stage.
+    • Limitations: Technically demanding, donor site morbidity.
+
+D. Bone Substitutes & Biologics
+    • BMPs, DBM, calcium phosphate, hydroxyapatite can be adjuncts.
+    • Use in combination with autograft or membrane technique.
+
+
+
+
+                                                 76
+DISTRACTION OSTEOGENESIS (DO)
+Definition:
+A surgical process to generate new bone formation between bone segments that are gradually
+separated by controlled mechanical distraction following a corticotomy/osteotomy in a stable
+mechanical environment. (follows tension stress principle)
+    • Also known as callostasis (callous distraction)
+
+Tension Stress Principles
+“Controlled gradual traction stimulates tissue regeneration”
+   • New bone forms along tension vector
+   • Ossification by intramembranous ossification
+
+Indication
+    • Limb lengthening
+    • Deformity correction
+    • Bone transport for segmental defect
+
+Phases of DO
+    PHASES                      DESCRIPTION                                    DURATION
+     Latent        Interval between osteotomy and start of      Formation of soft callous like # healing
+                                 distraction                    • 5-7 days (children)
+                                                                • 14 days (adult)
+  Distraction      Correction and lengthening using external    Rate: 1 mm/day (0.25 mm × 4/day)
+                                      fixator                   • Stimulates intramembranous bone
+                     • Formation of fibrovascular bridge @          formation (“tension-stress effect”).
+                         collagen bundle (Fibrous Interzone =
+                            FIZ) at bone gap which contains
+                                    fibroblast like cells
+
+ Consolidation           End of distraction until bony union    2-3x longer than distraction phase
+                     •     Gap undergoes mineralization and     • 1 month/cm (children)
+                                      consolidation.            • 2-3 month/cm (adults)
+
+Docking site often needs bone graft.
+
+Ideal conditions for DO
+    • Stable fixation – prevents excessive motion
+    • Low-energy corticotomy/osteotomy – preserve
+        periosteal and endosteal blood supply
+    • Adequate latency period (children 5-7days, adult
+        ~14 days)
+    • Rate and rhythm – 1mm/day in 3-4 divided
+        increments (0.25 mm × 4/day)
+            o Too fast → fibrous tissue / nonunion.
+            o Too slow → early consolidation.
+
+
+
+
+                                                  77
+Radiographic classification of osteogenesis
+Shape
+   1. Fusiform – regen wider than original
+   2. Cylindrical – regen same width as original
+   3. Concave – regen narrower with attenuated mid
+       portion (hourglass)
+   4. Lateral – regen mainly at one side of distraction gap
+   5. Central – regen is thin pillar in central portion
+
+Density
+   1. Sparse
+   2. Homogenous
+   3. Heterogenous
+   4. Lucent
+
+
+
+
+Docking site
+Docking – transported segment meets the distal fragment.
+Usually filled with fibrocartilaginous tissue similar with non-union,
+therefore, to achieve union at docking site: remove fibrocartilage tissue,
+open marrow canal, realign bone ends & autologous bone grafting
+
+
+
+
+                                                  78
+Factors affecting DO
+    Category                          Key Factors                              Effect if Suboptimal
+                 •     Children (5-7d), Adult (14d)
+                                                                              Too short → poor callus
+                 •     Low energy corticotomy (preserve periosteum
+ Latency phase                                                          Too long → premature consolidation
+                       & endosteum)
+                                                                          Poor angiogenesis → weak callus
+                 •     Minimal soft tissue stripping
+                 •     Rate: 1 mm/day                                        Too fast → fibrous tissue
+   Distraction
+                 •     Rhythm: 0.25 mm × 4/day                            Too slow → early consolidation
+     phase
+                 •     Stable fixation                                 Instability → non-uniform regenerate
+ Consolidation •       Allow adequate time for consolidation
+                                                                       Premature frame removal → refracture
+    phase      •       Gradual mechanical loading/PWB (Wolff’s law)
+                 •     Age: young = faster
+                 •     Nutrition: Ca, Vit D, protein
+   Biologic /
+                 •     Comorbidities: DM, anemia, thyroid                   Delayed or poor regenerate
+    Patient
+                 •     Smoking/alcohol, infection, meds (steroids,
+                       NSAIDs)
+
+COMPLICATIONS
+     Bone      Poor regenerate, delayed consolidation, refracture.
+     Joint     Stiffness, subluxation/dislocation (esp. knee/ankle).
+ Neurovascular Nerve stretch neuropraxia, vessel compromise.
+   Infection   Pin tract infection, osteomyelitis.
+  Soft tissue  Contracture, pain.
+ Psychological Long treatment, poor compliance.
+
+Steps in performing osteotomy/corticotomy
+Aim: breaking of cortex without disruption of
+periosteum/medullary surface intact
+    1. Skin incision, protect periosteum.
+    2. Percutaneous multiple drill hole (low speed) in
+        multiple directions, water cooled
+    3. Break cortices using sharp osteotome (to connect
+        drill holes) followed by twisting/rotate the fragments
+        (osteoclasis).
+    4. Check completion of osteotomy using I/I. It is
+        complete if able to translate bone fragments.
+
+
+
+
+                                                    79
+PIN TRACT INFECTION
+DEFINITION
+Infection or inflammation at the skin–pin interface in external fixation
+
+Microbiology
+   • Most common: Staphylococcus aureus, Staphylococcus epidermidis
+   • Occasionally: Pseudomonas, Enterobacter, Streptococcus.
+
+MANAGEMENT – based on classification
+A. CHECKETTS–OTTERBURN CLASSIFICATION (most widely used)
+Stage                    Description                                       Management
+  1       Redness around pinsite, minimal discharge          Improve pin site care, daily dressing
+            Redness surrounding skin, discharge,          Continue local care + start oral antibiotics
+  2
+                        tenderness                                  (cover Staph aureus)
+           As stage 2 but no improvement with oral          Affected pin resited/exchanged + exfix
+  3
+                           antibiotics                                    continued
+  4       Severe soft-tissue infection, pin loosening                      Exfix removed
+          As stage 4 + radiographic bone involvement
+  5                                                                        Exfix removed
+                         (osteomyelitis)
+           Occurs after pinsite removal and wound
+  6                                                                   Curettage pin tract
+           healed. Gradual infection + OM occurs
+
+B. DAHL CLASSIFICATION (simpler, often used in Ilizarov)
+ Grade                    Description                                      Management
+      0                     Normal                                     Weekly dressing
+      1             Marginal inflammation                                  Daily dressing
+      2           Inflamed – serous discharge                               Antibiotics
+      3          Inflamed – purulent discharge                              Antibiotics
+      4                   Osteolysis                                       Pin removal
+      5                Ring sequestrum                     Surgical debridement, sequestrectomy
+
+C. SAW AIK CLASSIFICATION
+ Grade                           Description                                      Management
+      1    Presence of either skin erythema or purulent discharge                 Daily dressing
+      2       Both skin erythema & purulent discharge present                    Oral antibiotics
+           Grade 2 symptoms + radiological evidence of osteolysis
+      3                                                                    Pin removal + debridement
+                           at bone interface
+
+
+
+
+                                                   80
+PREVENTIVE MEASURES
+  Phase         Measure                                           Key Points
+                                       Control diabetes, improve nutrition, stop smoking, treat
+             Patient optimization
+                                       infections, optimize skin condition.
+                                       Extra precautions in diabetics, vascular disease, obesity,
+            Identify high-risk hosts
+                                       immunosuppressed.
+                                       Chlorhexidine or povidone-iodine antisepsis; avoid shaving
+               Skin preparation
+ Pre-op                                (clip instead).
+            Antibiotic prophylaxis     Single peri-op IV dose; no prolonged antibiotics routinely.
+                                       Avoid scars, burns, or near incisions; plan safe zones away
+            Pin placement planning
+                                       from zone of injury
+                                       Stainless steel or HA-coated pins reduce loosening &
+               Implant selection
+                                       colonization.
+                                       Maintain sterile field; clean handling of pins, drills, fixator
+              Aseptic technique
+                                       parts.
+             Low-speed drilling +
+                                       <300 rpm with saline to reduce thermal necrosis.
+                  irrigation
+                                       Small stab incision, blunt dissection to bone → avoids skin
+              Soft tissue handling
+                                       tension/ischemia.
+ Intra-op   Pin insertion technique    Perpendicular to bone, single attempt, firm fixation.
+             Avoid tendons/joints      Prevent mechanical irritation & septic arthritis risk.
+                                       Rigid construct minimizes micro-motion → less
+                Frame stability
+                                       colonization.
+                  Pin spacing          ≥ 2 cm from incisions/joint capsules.
+             Cooling between pins      Pause/irrigate between drilling to prevent overheating.
+                Initial dressing       Sterile gauze for 48–72 h; remove when dry.
+                                       Daily or alternate-day cleaning once dry; saline or 2 mg/mL
+               Pin-site cleaning
+                                       chlorhexidine preferred.
+                   Dressings           Dry gauze or foam; avoid occlusive types once site is clean.
+                                       Daily by patient/nurse, weekly by clinician; look for redness,
+              Routine inspection
+                                       discharge, loosening.
+ Post-op                               Teach cleaning technique & early infection signs (pain, pus,
+              Patient education
+                                       fever).
+                                       Unless prescribed (e.g., mupirocin for early superficial
+            Avoid topical ointments
+                                       infection).
+             Frame maintenance         Retighten frame, remove loose/infected pins early.
+                                       Check for bone lysis or ring sequestrum under symptomatic
+            Follow-up radiographs
+                                       pins.
+
+
+
+
+                                                 81
+MALUNION AND DEFORMITY ANALYSIS
+Deformity is a Structural deviation or distortion of the bone’s shape from its normal alignment,
+length, or size.
+Can be described as:
+    1. Angulation
+    2. Translation
+    3. Rotation
+    4. Length (shortening)
+Very common to see combinations of two or more of these deformity components together.
+
+Causes (varies with age of patient)
+   a. Children - Fibular hemimelia, proximal femoral focal deficiency
+   b. Adolescents - Trauma or pathology affecting the growth plate, such as infection, Blount’s
+        disease, and rickets.
+   c. Adult - Trauma (malunion/non-union)
+   d. Elderly - Metabolic conditions (Eg: Pagets disease, Renal osteodystrophy)
+
+History taking
+Why do you come today? – pain, instability, gait?
+When it all begins?
+What can you do? – current functional status?
+How the problems affects you?
+Expectations – what do they want? Pain relief, stable gait, stable limb
+
+Clinical Assessment
+Standing
+     • Scarring, colour changes, muscle atrophy, level of knee/pelvis/shoulder, signs of infection
+     • Deformity – varus/valgus knee, recurvatum/procurvatum knee, bowing.
+     • Shortening – use block test to level pelvis and determine amount of shortening.
+     • Gait – antalgic (short stance phase, avoid weight bear), short limb (tip toe, drooping of
+         shoulder and pelvic on affected site), Trendelenburg (contralateral pelvic droop, lurch toward
+         affected side), high stepping gait.
+Supine
+     • Feel tenderness, dryness of the skin or abnormal movement at the fracture site.
+     • Assess joints (ROM, contracture, ligamentous laxity)
+     • Neurovascular status
+     • Galeazzi test
+     • Lower limb measurement (true & apparent length) – often inaccurate and not consistently
+         reproducible
+
+Radiological Assessment
+   1. Radiographs
+            A. Weight bearing full length lower limb view.
+            B. Weight bearing AP/Lat view of each affected segments.
+   2. CT scan
+            o Indicated for rotational malalignment and preop planning (for multiplanar deformity)
+
+
+
+                                                  82
+In Weight bearing full length lower limb XR (patella facing forward, foot block to level
+pelvis), able to measure/calculate:
+    • Axes (Mechanical/Anatomical) – relationship of hip, knee, and ankle to each other
+    • Mechanical Axis Deviation
+    • Joint orientation lines
+    • Joint orientation angles
+
+Mechanical axis – Straight line connecting centre of femoral head, to centre of knee and
+centre of ankle
+Anatomical axis – mid-diaphyseal line of each bone, line drawn perpendicular to shaft
+Joint orientation line – line that represents orientation of joint in a plane (hip-2, knee-4,
+ankle-2)
+Joint orientation angle – angle between axis of lines of femur/tibia with their respective
+joint orientation lines
+
+NORMAL Joint orientation angle (IMPORTANT angles to
+memorize!)
+Anatomical axis (frontal plane)
+   1. Femur
+           o Neck shaft angle = 130’
+           o Lateral distal femoral angle (LDFA) = 81’
+   2. Tibia
+           o Medial proximal tibia angle (MPTA) = 87’
+           o Lateral distal tibia angle (LDFA) = 89’
+
+Anatomical axis (Sagittal plane)
+   1. Femur
+           o Posterior distal femoral angle (PDFA) = 83’
+   2. Tibia
+           o Posterior proximal tibia angle (PPTA) = 81’
+           o Anterior distal tibia angle (ADTA) = 80’
+
+
+
+
+                                                    83
+Deformity analysis approach
+MAP the ABC
+   a. Measure malalignment – measure MAD
+   b. Analyze angle – malorientation test
+   c. Pick the deformed bone
+   d. Apex of deformity – find CORA
+   e. Bone osteotomy – follow Osteotomy rule
+   f. Correction of deformity – acute/gradual by internal/external fixation
+
+   A. Measure malalignment (Malalignment test)
+   • Draw the mechanical axis.
+   • Measure Mechanical Axis Deviation (MAD) = Normal average
+      MAD 8±7 mm medial
+         o Medial MAD > 15mm = VARUS malalignment
+         o Lateral MAD > 1mm = VALGUS malalignment
+
+   B. Analyze angle (joint orientation angle) – Malorientation test.
+   • Measure the anatomical LDFA, MPTA, LDFA, PDFA, PPTA, ADTA
+   • Malorientation of the ankle or hip joints usually leads to minimal or no MAD because the
+      deformity apex is at or near the ends of the mechanical axis of the lower limb.
+
+   C. Pick the deformed bone.
+   • Abnormality in the JOA will determine area of deformity.
+   • Eg: MPTA = 95’, others normal. Therefore, deformity at tibia
+
+   D. Apex of deformity – CORA
+   • Identify CORA (Centre of rotation of angulation)- Point where proximal and distal
+      axis lines intersect.
+   • Angle form by 2 axes at CORA is a measure of angular deformity in that plane.
+
+   E. Bone osteotomy
+   • To restore alignment, and avoid translation,
+      surgeon need to know Rule of Osteotomy
+   • Important points to note.
+          o CORA – centre of rotation of angulation
+          o Bisector line – line that divides CORA into
+             2 equal halves
+          o ACA – axis of correction of angulation
+             (Hinge/rotation point)
+
+
+
+
+                                                84
+Rule of Osteotomy
+Rule 1: CORA, ACA, and osteotomy at same level
+    • Correction of alignment without translation
+Rule 2: CORA, ACA at same level, but osteotomy at different level
+    • Correction of alignment with translation at osteotomy site
+Rule 3: Osteotomy and ACA at level above or below CORA/bisector line
+    • Axis is parallel, but present of translational deformity.
+
+
+
+
+    F. Correction of deformity
+    • Acute correction – internal fixation
+    • Gradual correction – if present of poor soft tissue
+       condition, gradual is advisable.
+           o Can only be done using external fixation device.
+           o Single/dual plane deformity – Ilizarov or LRS
+           o Complex deformity – hexapod circular ex-fix
+               system which require a computer programmed
+               prescription.
+
+
+
+
+Limb length discrepancy (LLD)
+Shortening < 2cm
+   • Well tolerated with shoe raise
+Shortening > 2cm
+   • Alter joint kinematics causing different load distribution on each joint.
+   • Will cause early joint degeneration → from hip to ankle then back.
+   • Mx:
+           o Bone lengthening
+                   ▪ a/w contracture of joint because muscle is not able to lengthen – treated by
+                       tendon lengthening
+
+Joint contracture
+Prevention by early mobilisation, splint limb at functional position, proper technique of transfixing
+wire & screw, regular and compliance to physio
+Mx – MUA (when detected early, 6-12weeks) under GA
+
+
+
+
+                                                  85
+
