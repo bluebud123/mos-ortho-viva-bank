@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MOS viva tracker</title>
+<script data-goatcounter="https://bluebud123.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <style>
 :root{--bg:#f6f5f1;--card:#fff;--ink:#1d1d1b;--mute:#6b6a65;--line:#e4e2db;--acc:#0f766e;--acc2:#e6f4f2;--warn:#b45309;--warn2:#fdf3e4;--bad:#b42318;--ok:#15803d;--chip:#efeee9}
 @media (prefers-color-scheme:dark){:root{--bg:#141413;--card:#1e1e1c;--ink:#ecebe6;--mute:#a19f98;--line:#33322f;--acc:#2dd4bf;--acc2:#16302d;--warn:#f59e0b;--warn2:#33270f;--bad:#f87171;--ok:#4ade80;--chip:#2a2a27}}
@@ -105,12 +106,13 @@ a{color:var(--acc)}
   <div id="feedback" style="margin-top:12px"></div>
   <div class="row" style="margin-top:12px"><button id="reset">Reset everything</button></div>
 </div>
-<footer>Free and open. Report errors on <a href="https://github.com/bluebud123/mos-ortho-viva-bank/issues/new/choose">GitHub</a>.</footer>
+<footer>Free and open. Report errors on <a href="https://github.com/bluebud123/mos-ortho-viva-bank/issues/new/choose">GitHub</a>.<br>Counts visits and button taps anonymously (no cookies, no personal data) so the maintainer can see if this helps.</footer>
 </main>
 
 <script>
 const DATA = /*__DATA__*/null;
 const KEY = "mosTracker.v1";
+function track(name){ try { if (window.goatcounter && goatcounter.count) goatcounter.count({path: "event-" + name, title: name, event: true}); } catch(e){} }
 const TOPICS = [], BYID = {};
 DATA.sections.forEach(s => s.topics.forEach(t => { t.section = s.letter; TOPICS.push(t); BYID[t.id] = t; }));
 const TOTALQ = TOPICS.reduce((n, t) => n + t.questions.length, 0);
@@ -265,6 +267,7 @@ document.getElementById("copyPrompt").onclick = async () => {
   const p = buildPrompt(), box = document.getElementById("promptOut");
   box.value = p;
   const ok = await copyText(p, document.getElementById("promptMsg"), "Copied. Open your AI, start a new chat, and paste.");
+  track("copy-prompt");
   box.classList.toggle("hide", ok);
 };
 
@@ -311,7 +314,7 @@ document.getElementById("readPaste").onclick = () => {
   });
   if (fixedN) lines.push(`${fixedN} weak-list item${fixedN>1?"s":""} re-tested and cleared`);
   if (u.session || u.topics.length) S.log.push({date, topics: u.topics.map(x => x.id), n: u.session ? u.session.n : null, mean: u.session ? u.session.mean : null});
-  save(); box.value = ""; renderAll();
+  save(); box.value = ""; renderAll(); track("update-tracker");
   msg.innerHTML = `<div class="msg">Updated.\n${lines.join("\n")}</div>`;
 };
 
