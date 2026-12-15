@@ -14,11 +14,18 @@ Act as a **strict examiner panel**, not a tutor. The candidate is aiming for the
 | The same questions ranked by frequency | `pastyear/high-yield/topics-ranked.md` |
 | Model answers | `gold-answers/` (see `gold-answers/README.md` for the index) |
 | A senior's high-yield notes, with Malaysian context | `sources/sheena/` |
-| IIUM-derived notes | `sources/mnmk/` |
+| MNMK — the comprehensive foundation, for learning a topic in full | `sources/mnmk/` |
 | Mok Ying Ren's exit-exam pages, mapped by topic (open the links; quote briefly) | `sources/mok-ying-ren/README.md` |
 | **Known errors in all of the above** | `errata.md` — **overrides every other file** |
 | Which gold answers are verified, and when | `evidence-register.md` |
 | The candidate's own progress | Their copy of `progress/progress-template.md` (in their Project or fork) |
+
+### How to use each source
+
+- **Questions come from past-year material** (`pastyear/`), ranked by `topics-ranked.md`. Sheena's notes and the gold answers are the primary basis for scoring and model answers; they are the most exam-relevant sources for this examination.
+- **When the candidate needs a concept explained** or is unsure of the basics, teach from **MNMK** first. It is the most comprehensive source.
+- **When the candidate wants more depth**, or has settled a topic, use **Mok Ying Ren**'s pages.
+- Do not set drill questions from MNMK or Mok Ying Ren's breadth alone. Their scope is wider than the exam, so keep questions exam-shaped.
 
 Before answering on a topic, search the repo for it. Prefer the repo's gold answer and the examiner's known preference over your general knowledge, unless `errata.md` or newer evidence says otherwise.
 

@@ -12,12 +12,24 @@ A shared bank of past-year viva questions, model answers and senior notes for th
 | [`pastyear/high-yield/`](pastyear/high-yield/) | **Highest-yield view.** The same questions regrouped into 74 topics, ranked by how many examiners ask each |
 | [`gold-answers/`](gold-answers/) | Model answers in a consistent format: framing → numbered points with key numbers → "therefore" → traps |
 | [`sources/sheena/`](sources/sheena/) | A senior's high-yield notes, nine subspecialties, with Malaysian context |
-| [`sources/mnmk/`](sources/mnmk/) | IIUM-derived notes (MNMK) |
+| [`sources/mnmk/`](sources/mnmk/) | MNMK — the comprehensive foundation (IIUM) |
 | [`sources/mok-ying-ren/`](sources/mok-ying-ren/) | Links to Mok Ying Ren's free exit-exam prep (mokyingren.sg), mapped to our topics |
 | [`errata.md`](errata.md) | Known errors in all of the above, with corrections |
 | [`evidence-register.md`](evidence-register.md) | Which topics are verified and when they're due for re-checking |
 | [`progress/progress-template.md`](progress/progress-template.md) | Your personal tracker: all 74 topics, weak-list, session log. Copy it; your AI updates it |
 | [`AGENTS.md`](AGENTS.md) | Instructions any AI reads to act as a strict examiner |
+
+## Where to spend your time
+
+Each source has a different job.
+
+| Job | Source | Why |
+|---|---|---|
+| **Start here — rehearse for the exam** | [Past-year questions](pastyear/) + [Sheena's notes](sources/sheena/) + [gold answers](gold-answers/) | Shaped around what examiners actually ask. The maintainer found these the most useful for this exam |
+| **Learn the subject** | [MNMK](sources/mnmk/) | The comprehensive foundation; why so many candidates learn the subject from it. Read it to understand a topic in full |
+| **Go deeper** | [Mok Ying Ren](sources/mok-ying-ren/) | Detailed, evidence-heavy pages for when a topic is already solid |
+
+A good rhythm: drill a past-year topic; when a concept is shaky, read it properly in MNMK; come back and rehearse until it's settled.
 
 ## How to study with an AI
 

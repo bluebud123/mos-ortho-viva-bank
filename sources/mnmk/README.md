@@ -1,13 +1,17 @@
-# MNMK notes
+# MNMK — the comprehensive foundation
 
-IIUM-derived notes. Text only; figures were not included.
+MNMK's notes are the foundation many candidates learn orthopaedics from: broad, thorough, and built on IIUM teaching. Read them to understand a topic in full, then rehearse it with the past-year questions and Sheena's notes.
+
+## In this folder (text only; figures not included)
 
 | File | Contents |
 |---|---|
 | `viva-topics.md` | Viva topics by chapter (basic science onwards) |
-| `arthroplasty.txt` | Arthroplasty notes |
-| `atlr.txt` | ATLR notes |
+| `arthroplasty.txt` | Arthroplasty |
+| `atlr.txt` | ATLR |
 
-**Still to add** (originals are over the upload size the maintainer's tools could transfer): Spine, Sports, Paediatrics, Foot and Ankle, Hand, Surgical Approaches, Viva MNMK (full).
+## Full notes (PDF, with figures)
 
-Credit: MNMK. The surgical approaches notes credit AO Trauma, Campbell's Operative Orthopaedics, IIUM teaching, and IIUM colleagues' notes and CME. See [`../../CREDITS.md`](../../CREDITS.md).
+Spine, Sports, Paediatrics, Foot and Ankle, Hand, Surgical Approaches and Viva MNMK are kept as the original PDFs: *[shared folder link to be added]*
+
+Credit: MNMK. The surgical approaches notes acknowledge AO Trauma, Campbell's Operative Orthopaedics, IIUM teaching, and IIUM colleagues' notes and CME. See [`../../CREDITS.md`](../../CREDITS.md).
