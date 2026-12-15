@@ -26,7 +26,7 @@ Each source has a different job.
 | Job | Source | Why |
 |---|---|---|
 | **Start here — rehearse for the exam** | [Past-year questions](pastyear/) + [Sheena's notes](sources/sheena/) + [gold answers](gold-answers/) | Shaped around what examiners actually ask. The maintainer found these the most useful for this exam |
-| **Learn the subject** | [MNMK](sources/mnmk/) | The comprehensive foundation; why so many candidates learn the subject from it. Read it to understand a topic in full |
+| **Learn the subject** | [MNMK](sources/mnmk/) ([full PDFs](https://drive.google.com/drive/folders/14oRYw7wAO5KXlGLuDOHuZtKLaZO7T1kl)) | The comprehensive foundation; why so many candidates learn the subject from it. Read it to understand a topic in full |
 | **Go deeper** | [Mok Ying Ren](sources/mok-ying-ren/) | Detailed, evidence-heavy pages for when a topic is already solid |
 
 A good rhythm: drill a past-year topic; when a concept is shaky, read it properly in MNMK; come back and rehearse until it's settled.

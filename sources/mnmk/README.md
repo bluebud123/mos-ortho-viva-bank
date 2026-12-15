@@ -12,6 +12,6 @@ MNMK's notes are the foundation many candidates learn orthopaedics from: broad, 
 
 ## Full notes (PDF, with figures)
 
-Spine, Sports, Paediatrics, Foot and Ankle, Hand, Surgical Approaches and Viva MNMK are kept as the original PDFs: *[shared folder link to be added]*
+Spine, Sports, Paediatrics, Foot and Ankle, Hand, Surgical Approaches and Viva MNMK are kept as the original PDFs: **[MNMK folder on Google Drive](https://drive.google.com/drive/folders/14oRYw7wAO5KXlGLuDOHuZtKLaZO7T1kl)** (view only)
 
 Credit: MNMK. The surgical approaches notes acknowledge AO Trauma, Campbell's Operative Orthopaedics, IIUM teaching, and IIUM colleagues' notes and CME. See [`../../CREDITS.md`](../../CREDITS.md).
