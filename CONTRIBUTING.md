@@ -19,6 +19,18 @@ Every change is reviewed by the maintainer before it goes in. Your AI can draft 
 5. **Tag certainty.** Mark anything you couldn't check as **⚠️ VERIFY**.
 6. When an AI wrote the change, say so in the pull request, and check its numbers yourself.
 
+## Automatic checks (free)
+
+Every pull request runs `scripts/check_repo.py`:
+- **Blocks** the merge if it finds a likely IC number, RN, phone number, email or patient-name pattern.
+- **Warns** when a new number in `gold-answers/` or `errata.md` has no citation on the same line.
+
+A monthly job opens an issue when a topic in `evidence-register.md` is due for re-verification. Anyone can pick it up.
+
+## When an error is confirmed
+
+Fix the gold answer, add an `errata.md` row, **and** add the mistake as a trap question to the relevant gold-answer section ("Trap: …"). Then the next candidate gets tested on exactly what went wrong.
+
 ## Using AI to contribute
 
 Ask your assistant:

@@ -1,0 +1,31 @@
+name: Evidence review reminder
+on:
+  schedule:
+    - cron: "17 1 1 * *"   # 1st of each month
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  remind:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Find overdue topics
+        id: due
+        run: |
+          python scripts/check_evidence_dates.py > due.txt
+          echo "count=$(grep -c . due.txt || true)" >> "$GITHUB_OUTPUT"
+      - name: Open issue
+        if: steps.due.outputs.count != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --title "Evidence review due ($(date +%Y-%m))" \
+            --label evidence-review \
+            --body "These topics are due for re-verification against current guidelines and papers. Update the gold answer, then the dates in evidence-register.md.
+
+          $(cat due.txt)" || gh issue create --title "Evidence review due ($(date +%Y-%m))" --body-file due.txt

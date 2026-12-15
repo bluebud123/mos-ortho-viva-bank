@@ -15,6 +15,8 @@ A shared bank of past-year viva questions, model answers and senior notes for th
 | [`sources/mnmk/`](sources/mnmk/) | IIUM-derived notes (MNMK) |
 | [`sources/mok-ying-ren/`](sources/mok-ying-ren/) | Mok Ying Ren's material *(being added)* |
 | [`errata.md`](errata.md) | Known errors in all of the above, with corrections |
+| [`evidence-register.md`](evidence-register.md) | Which topics are verified and when they're due for re-checking |
+| [`progress/progress-template.md`](progress/progress-template.md) | Your personal tracker: all 74 topics, weak-list, session log. Copy it; your AI updates it |
 | [`AGENTS.md`](AGENTS.md) | Instructions any AI reads to act as a strict examiner |
 
 ## How to study with an AI
@@ -36,9 +38,19 @@ Then try:
 3. **Keep a weak-list** of what you got wrong, and re-test it.
 4. **Say numbers out loud.** Most lost marks are thresholds, classifications and trial results, not concepts.
 
+## Track your progress
+
+Copy [`progress/progress-template.md`](progress/progress-template.md) into your own Claude Project (or fork this repo). At the end of each session the AI gives you updated rows to paste back: status, best score, review date, and your weak-list. Your progress stays private to you.
+
 ## Improve it
 
 Found an error or have new past-year questions? See [`CONTRIBUTING.md`](CONTRIBUTING.md). Every change is reviewed before it's merged.
+
+**After your exam:** within a week, log what you were asked with the "Add past-year questions" issue. That's how the next batch's ranking stays current. Pay it forward.
+
+## Licence and removal
+
+Content is [CC BY-NC-SA 4.0](LICENSE): share and adapt non-commercially, credit the contributors, share alike. To remove anything, see [`TAKEDOWN.md`](TAKEDOWN.md).
 
 ## Credits
 
