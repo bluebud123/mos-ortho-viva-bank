@@ -56,7 +56,9 @@ Then try:
 
 ## Track your progress
 
-Copy [`progress/progress-template.md`](progress/progress-template.md) into your own Claude Project (or fork this repo). At the end of each session the AI gives you updated rows to paste back: status, best score, review date, and your weak-list. Your progress stays private to you.
+Download [`progress/progress-template.md`](progress/progress-template.md), rename it `my-progress.md`, and attach it to every AI session. When you type "end", the AI hands back the whole updated file (status, best score, review date, weak-list); save it over the old one. Your file stays private to you.
+
+Every week or two the AI offers to draft an anonymous **Progress report** issue (topics, scores, weak points, no names). Posting it tells the maintainer which gold answers juniors struggle with, so those get fixed first.
 
 ## Improve it
 

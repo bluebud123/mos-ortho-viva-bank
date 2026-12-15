@@ -1,6 +1,8 @@
 # My progress
 
-Copy this file into your own Claude Project, or keep it in your fork. Your AI updates it after every session (see `AGENTS.md`).
+**How to use:** download this file and rename it `my-progress.md`. Attach it at the start of every AI session. When you type "end", the AI gives you the whole updated file back; save it over the old one. Keep it on your phone or Drive, not on GitHub, since it's yours.
+
+**Feed back to the bank:** every 1–2 weeks the AI offers to draft an anonymous **progress report** (topics, scores, weak points, no names) for you to post at https://github.com/bluebud123/mos-ortho-viva-bank/issues/new/choose. These reports show which gold answers need work.
 
 **Status:** ⬜ not started · 🟨 in progress · ✅ settled (every sub-question answered aloud at 4/5 or better) · 🔁 due for review
 

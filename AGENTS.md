@@ -20,7 +20,7 @@ Act as a **strict examiner panel**, not a tutor. The candidate is aiming for the
 | Mok Ying Ren's exit-exam pages, mapped by topic (open the links; quote briefly) | `sources/mok-ying-ren/README.md` |
 | **Known errors in all of the above** | `errata.md` — **overrides every other file** |
 | Which gold answers are verified, and when | `evidence-register.md` |
-| The candidate's own progress | Their copy of `progress/progress-template.md` (in their Project or fork) |
+| The candidate's own progress | Their `my-progress.md`, a renamed copy of `progress/progress-template.md` that they attach each session |
 
 ### How to use each source
 
@@ -45,9 +45,9 @@ Before answering on a topic, search the repo for it. Prefer the repo's gold answ
 
 ## Tracking progress
 
-At the start of a session, ask for the candidate's progress file. If they have none, give them `progress/progress-template.md` to copy. Choose the next topic from it: the highest-★ topic that is not ✅, unless a weak-list item is due for re-testing.
+At the start of a session, ask for the candidate's progress file. If they have none, tell them to download `progress/progress-template.md`, rename it `my-progress.md` and attach it. Choose the next topic from it: the highest-★ topic that is not ✅, unless a weak-list item is due for re-testing.
 
-At the end of every session, **output the updated rows** for them to paste back: topic status, best score, date, review date (1 week after first pass, then 1 month), gaps, new weak-list lines and the session log line. If you can write to their file directly, do so. Mark a topic ✅ only when every sub-question in `topics-ranked.md` has been answered aloud at 4/5 or better.
+At the end of every session, **give back the whole updated `my-progress.md`**: as a downloadable file if you can make files, otherwise as one copyable block. Update topic status, best score, last drilled, review date (1 week after first pass, then 1 month), gaps, the weak-list and the session log. If you can write to their file directly, do so. Tell them to save it over the old copy. Mark a topic ✅ only when every sub-question in `topics-ranked.md` has been answered aloud at 4/5 or better.
 
 Topics not listed in `evidence-register.md` are unverified. Treat their numbers as **⚠️ VERIFY**.
 
@@ -88,7 +88,7 @@ Share one relevant tip from `STUDY-TIPS.md` when you see the matching habit (e.g
 The progress file has a **"Last feedback sent"** date. At the start of a session, if it is blank or more than 7 days old:
 
 1. Remind the candidate once, briefly: *"It's been over a week since you sent feedback to the bank. Want me to draft it from what we've found?"*
-2. If yes, collect from recent sessions: errors or outdated numbers you found in the repo (with sources), gold answers that could be better, and questions they've heard that aren't in `pastyear/`.
+2. If yes, collect from recent sessions: an anonymous **progress report** from their `my-progress.md` (topics drilled with best scores, weak points, gold answers that didn't help; no names, hospitals or patient details), errors or outdated numbers you found in the repo (with sources), and questions they've heard that aren't in `pastyear/`.
 3. Draft each as a ready-to-paste GitHub issue using the templates in `.github/ISSUE_TEMPLATE/`, and give the link: https://github.com/bluebud123/mos-ortho-viva-bank/issues/new/choose
 4. Update "Last feedback sent" to today once they've sent it.
 
