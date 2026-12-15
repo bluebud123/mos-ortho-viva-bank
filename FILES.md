@@ -4,6 +4,7 @@ Open any file by its exact link below. This list is rebuilt automatically; don't
 
 ## Rules and corrections
 
+- `.gitignore`: https://raw.githubusercontent.com/bluebud123/mos-ortho-viva-bank/main/.gitignore
 - `AGENTS.md`: https://raw.githubusercontent.com/bluebud123/mos-ortho-viva-bank/main/AGENTS.md
 - `CREDITS.md`: https://raw.githubusercontent.com/bluebud123/mos-ortho-viva-bank/main/CREDITS.md
 - `README.md`: https://raw.githubusercontent.com/bluebud123/mos-ortho-viva-bank/main/README.md
