@@ -2,7 +2,7 @@
 
 A shared bank of past-year viva questions, model answers and senior notes for the **Malaysian Master of Orthopaedic Surgery (MOS) exit examination**, organised so you can study with any AI assistant.
 
-> **New here? Open the [MOS viva tracker](https://bluebud123.github.io/mos-ortho-viva-bank/)** on your phone: all 74 topics, every examiner question as a tick box, and a button that copies the study prompt for any AI (Claude, ChatGPT, Gemini). How it works: [`START-HERE.md`](START-HERE.md).
+> **New here? Open the [MOS viva tracker](https://bluebud123.github.io/mos-ortho-viva-bank/)** on your phone: all 74 topics, every examiner question as a tick box, and a button that copies the study prompt for any AI (Claude, ChatGPT, Gemini). How it works: [`START-HERE.md`](START-HERE.md). On Gemini, add the free [mos-viva-examiner skill](https://gemini.google.com/customize/skills/d/1vZVCth9fRAQTMkBF1-KN1BzE-Yb0OLwM).
 
 > **Not medical advice.** This is exam-preparation material compiled by trainees. It contains errors; see [`errata.md`](errata.md). Check doses, thresholds and protocols against current guidelines and your own hospital before using anything clinically.
 

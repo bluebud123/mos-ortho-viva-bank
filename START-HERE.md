@@ -10,6 +10,15 @@ Open **[the MOS viva tracker](https://bluebud123.github.io/mos-ortho-viva-bank/)
 
 Your progress saves on your phone. Copy a backup into Notes now and then.
 
+## On Gemini: the ready-made skill
+
+Open **[the mos-viva-examiner skill](https://gemini.google.com/customize/skills/d/1vZVCth9fRAQTMkBF1-KN1BzE-Yb0OLwM)** and add it to your Gemini (it's free). It carries the whole bank inside it, so Gemini reads the real files instead of fetching links. Then in any Gemini chat:
+
+- type `/mos-viva-examiner anything` to start, or
+- paste the tracker's **Copy prompt** after `/mos-viva-examiner`, so it knows your progress.
+
+At **end**, paste the `=== MOS UPDATE ===` block back into the tracker as usual. The skill's files are refreshed after big updates to the bank, so they may lag the repo by a little.
+
 ## Without the tracker: the plain prompt
 
 Copy the box below into a **new chat** in any AI (Claude, ChatGPT or Gemini). Fill in the last two lines and send.
