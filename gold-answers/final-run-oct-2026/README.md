@@ -14,4 +14,4 @@ The most refined material, built in the last two weeks before the 26 Oct 2026 si
 | `molecular-genetics-translocations.md` | Translocations, point mutations, dysplasia genes — learnt tumour → test, with three viva scripts |
 | `long-case-cards/` | Long-case cards by family: one-breath presentation, discriminator, the three decisions, traps, the line that scores |
 
-**Still being added:** the remaining 3 full long-case forms — PAE-3, DJR-1, FA-1 (done: ONC-1, SPI-1–3, SPO-1, GEN-1–3, HND-1–2, TRA-1, DJR-2–3, PAE-1–2, FA-2).
+**Still being added:** the remaining 2 full long-case forms — DJR-1, FA-1 (done: ONC-1, SPI-1–3, SPO-1, GEN-1–3, HND-1–2, TRA-1, DJR-2–3, PAE-1–3, FA-2).
