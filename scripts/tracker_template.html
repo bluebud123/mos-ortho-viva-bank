@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOS viva tracker</title>
+<style>
+:root{--bg:#f6f5f1;--card:#fff;--ink:#1d1d1b;--mute:#6b6a65;--line:#e4e2db;--acc:#0f766e;--acc2:#e6f4f2;--warn:#b45309;--warn2:#fdf3e4;--bad:#b42318;--ok:#15803d;--chip:#efeee9}
+@media (prefers-color-scheme:dark){:root{--bg:#141413;--card:#1e1e1c;--ink:#ecebe6;--mute:#a19f98;--line:#33322f;--acc:#2dd4bf;--acc2:#16302d;--warn:#f59e0b;--warn2:#33270f;--bad:#f87171;--ok:#4ade80;--chip:#2a2a27}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:16px 14px 80px}
+h1{font-size:1.35rem;margin:4px 0 2px}
+h2{font-size:1.05rem;margin:0 0 10px}
+.sub{color:var(--mute);font-size:.88rem;margin:0 0 14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:0 0 14px}
+.bar{font-family:ui-monospace,Menlo,monospace;font-size:1.25rem;letter-spacing:1px}
+.meter{height:10px;border-radius:6px;background:var(--chip);overflow:hidden;margin:8px 0 4px}.meter i{display:block;height:100%;background:var(--acc)}
+.big{font-size:1.6rem;font-weight:700}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.stat{background:var(--chip);border-radius:10px;padding:8px;text-align:center;font-size:.8rem;color:var(--mute)}
+.stat b{display:block;font-size:1.15rem;color:var(--ink)}
+button,select,input,textarea{font:inherit;color:inherit}
+button{border:0;border-radius:10px;padding:10px 14px;background:var(--chip);cursor:pointer;min-height:44px}
+button.pri{background:var(--acc);color:#fff}
+@media (prefers-color-scheme:dark){button.pri{color:#0b1f1d}}
+button.link{background:none;padding:6px 0;min-height:0;color:var(--acc);text-decoration:underline}
+select,input[type=search],textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--bg)}
+textarea{min-height:120px;font-size:.85rem}
+label.f{font-size:.8rem;color:var(--mute);display:block;margin:8px 0 4px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.chips button{padding:6px 12px;min-height:36px;font-size:.85rem}
+.chips button.on{background:var(--ink);color:var(--bg)}
+.sec{font-weight:700;margin:18px 2px 8px;display:flex;justify-content:space-between;font-size:.95rem}
+.sec span{color:var(--mute);font-weight:400;font-size:.85rem}
+.topic{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:0 0 8px}
+.topic>summary{list-style:none;padding:12px;display:flex;gap:10px;align-items:center;cursor:pointer}
+.topic>summary::-webkit-details-marker{display:none}
+.tid{font-family:ui-monospace,Menlo,monospace;font-size:.8rem;background:var(--chip);border-radius:6px;padding:2px 6px;color:var(--mute)}
+.tname{flex:1;min-width:0}
+.tname small{display:block;color:var(--mute);font-size:.75rem}
+.star{font-size:.8rem;color:var(--warn);white-space:nowrap}
+.pill{font-size:.72rem;border-radius:20px;padding:2px 8px;white-space:nowrap}
+.p-new{background:var(--chip);color:var(--mute)}.p-prog{background:var(--warn2);color:var(--warn)}.p-done{background:var(--acc2);color:var(--acc)}.p-due{background:var(--bad);color:#fff}
+.qs{padding:0 12px 12px}
+.q{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-top:1px solid var(--line);font-size:.9rem}
+.q input{width:20px;height:20px;margin-top:1px;flex:none;accent-color:var(--acc)}
+.meta{font-size:.78rem;color:var(--mute);padding:4px 0 8px}
+.weak{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--line);font-size:.88rem}
+.weak input{width:20px;height:20px;flex:none;accent-color:var(--acc)}
+.weak.done{opacity:.55;text-decoration:line-through}
+.note{font-size:.82rem;color:var(--mute)}
+.msg{font-size:.88rem;padding:10px;border-radius:10px;background:var(--acc2);margin-top:10px;white-space:pre-wrap}
+.msg.err{background:var(--warn2)}
+.hide{display:none}
+footer{color:var(--mute);font-size:.78rem;text-align:center;margin-top:24px}
+a{color:var(--acc)}
+</style>
+</head>
+<body>
+<main>
+<h1>MOS viva tracker</h1>
+<p class="sub">74 past-year topics, every examiner question as a tick box. Saved on this phone only. From the <a href="https://github.com/bluebud123/mos-ortho-viva-bank">MOS viva bank</a>.</p>
+
+<div class="card" id="overview"></div>
+
+<div class="card">
+  <h2>1 · Start a session</h2>
+  <label class="f" for="pick">Topic</label>
+  <select id="pick"></select>
+  <label class="f" for="fmt">Format</label>
+  <select id="fmt"><option>viva</option><option>MEQ</option><option>long case</option><option>OSCE</option><option>BAQ</option></select>
+  <div class="row" style="margin-top:12px"><button class="pri" id="copyPrompt">Copy prompt</button></div>
+  <p class="note">Then open Claude, ChatGPT or Gemini, start a <b>new chat</b>, and paste.</p>
+  <textarea id="promptOut" class="hide" readonly></textarea>
+  <div id="promptMsg"></div>
+</div>
+
+<div class="card">
+  <h2>2 · After the session</h2>
+  <p class="note">Type <b>end</b> in the AI chat. Copy the block that starts with <code>=== MOS UPDATE ===</code> and paste it here.</p>
+  <textarea id="paste" placeholder="=== MOS UPDATE === …"></textarea>
+  <div class="row" style="margin-top:10px"><button class="pri" id="readPaste">Update tracker</button></div>
+  <div id="pasteMsg"></div>
+</div>
+
+<div class="card" id="weakCard">
+  <h2>Weak-list</h2>
+  <div id="weakList"></div>
+  <button class="link" id="toggleDone">Show re-tested items</button>
+</div>
+
+<input type="search" id="search" placeholder="Search a topic or question (e.g. A2, Gustilo)">
+<div class="chips" id="filters"></div>
+<div class="row"><label class="note" for="sort">Sort</label><select id="sort" style="width:auto"><option value="section">By section</option><option value="stars">By ★ (most asked first)</option></select></div>
+<div id="list"></div>
+
+<div class="card" style="margin-top:20px">
+  <h2>Backup and feedback</h2>
+  <p class="note">This page saves on this phone only. Clearing your browser wipes it, so copy a backup now and then and keep it in Notes.</p>
+  <div class="row"><button id="backup">Copy backup</button><button id="restoreBtn">Restore backup</button></div>
+  <textarea id="restoreBox" class="hide" placeholder="Paste your backup here, then tap Restore backup again"></textarea>
+  <div id="backupMsg"></div>
+  <div id="feedback" style="margin-top:12px"></div>
+  <div class="row" style="margin-top:12px"><button id="reset">Reset everything</button></div>
+</div>
+<footer>Free and open. Report errors on <a href="https://github.com/bluebud123/mos-ortho-viva-bank/issues/new/choose">GitHub</a>.</footer>
+</main>
+
+<script>
+const DATA = /*__DATA__*/null;
+const KEY = "mosTracker.v1";
+const TOPICS = [], BYID = {};
+DATA.sections.forEach(s => s.topics.forEach(t => { t.section = s.letter; TOPICS.push(t); BYID[t.id] = t; }));
+const TOTALQ = TOPICS.reduce((n, t) => n + t.questions.length, 0);
+
+const today = () => { const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" + String(d.getDate()).padStart(2,"0"); };
+const addDays = (iso, n) => { const d = new Date(iso + "T00:00:00"); d.setDate(d.getDate()+n); return d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" + String(d.getDate()).padStart(2,"0"); };
+const nice = iso => { if (!iso) return ""; const d = new Date(iso + "T00:00:00"); return d.toLocaleDateString(undefined, {day:"numeric", month:"short"}); };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]));
+
+let S = load();
+function blank(){ return {topics:{}, weak:[], log:[], feedback:null}; }
+function load(){ try { const s = JSON.parse(localStorage.getItem(KEY)); if (s && s.topics) return s; } catch(e){} return blank(); }
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e){} }
+function T(id){ return S.topics[id] || (S.topics[id] = {ticks:[], score:null, last:null}); }
+
+function ticked(t){ const r = S.topics[t.id]; return r ? r.ticks.filter(i => i < t.questions.length).length : 0; }
+function settled(t){ return ticked(t) === t.questions.length; }
+function review(t){
+  const r = S.topics[t.id]; if (!r || !r.last) return null;
+  if (settled(t)) return addDays(r.last, 30);
+  if (r.score == null) return null;
+  return addDays(r.last, r.score <= 3 ? 2 : 7);
+}
+function status(t){
+  const due = review(t);
+  if (due && due <= today()) return "due";
+  if (settled(t)) return "done";
+  const r = S.topics[t.id];
+  return (r && (r.ticks.length || r.score != null)) ? "prog" : "new";
+}
+const PILL = {new:["p-new","Not started"], prog:["p-prog","In progress"], done:["p-done","Settled"], due:["p-due","Due"]};
+
+function suggestion(){
+  const openWeak = S.weak.filter(w => !w.done).map(w => w.topic);
+  const due = TOPICS.filter(t => status(t) === "due").sort((a,b) => review(a).localeCompare(review(b)));
+  if (due.length) return [due[0], "due for review"];
+  const w = TOPICS.find(t => openWeak.includes(t.id));
+  if (w) return [w, "has weak-list items to re-test"];
+  const next = [...TOPICS].sort((a,b) => b.stars - a.stars).find(t => !settled(t));
+  return next ? [next, "highest-ranked topic not yet settled"] : [TOPICS[0], "everything is settled — revise"];
+}
+
+function bar(n){ const f = Math.floor(n/74*10); return "▓".repeat(f) + "░".repeat(10-f); }
+
+function renderOverview(){
+  const done = TOPICS.filter(settled).length;
+  const prog = TOPICS.filter(t => status(t) === "prog").length;
+  const due = TOPICS.filter(t => status(t) === "due");
+  const q = TOPICS.reduce((n,t) => n + ticked(t), 0);
+  const [sug, why] = suggestion();
+  const openWeak = S.weak.filter(w => !w.done);
+  document.getElementById("overview").innerHTML =
+    `<div class="big">${done}/74 settled</div><div class="meter"><i style="width:${(done/74*100).toFixed(1)}%"></i></div><div class="note">${Math.round(done/74*100)}% of topics settled · ${(q/TOTALQ*100).toFixed(0)}% of examiner questions</div>
+     <div class="stats"><div class="stat"><b>${prog}</b>in progress</div><div class="stat"><b>${due.length}</b>due today</div><div class="stat"><b>${q}/${TOTALQ}</b>questions ticked</div></div>
+     <p style="margin:12px 0 0"><b>Today:</b> ${esc(sug.id)} ${esc(sug.name)} <span class="note">(${why})</span></p>
+     ${due.length ? `<p class="note" style="margin:6px 0 0">Due: ${due.map(t => esc(t.id + " " + t.name)).join(" · ")}</p>` : ""}
+     ${openWeak.length ? `<p class="note" style="margin:6px 0 0">${openWeak.length} weak-list item${openWeak.length>1?"s":""} to re-test</p>` : ""}`;
+  const pick = document.getElementById("pick"), keep = pick.value;
+  pick.innerHTML = `<option value="${sug.id}">Suggested: ${esc(sug.id + " · " + sug.name)}</option>` +
+    DATA.sections.map(s => `<optgroup label="${esc(s.letter + " · " + s.name)}">` + s.topics.map(t => `<option value="${t.id}">${esc(t.id + " · " + t.name)} ★${t.stars||"–"}${t.plus} — ${PILL[status(t)][1]}</option>`).join("") + "</optgroup>").join("");
+  if (keep && keep !== sug.id) pick.value = keep;
+}
+
+let filter = "all", showDone = false;
+const FILTERS = [["all","All"],["due","Due"],["prog","In progress"],["new","Not started"],["done","Settled"],["hy","★10+"]];
+function renderFilters(){
+  document.getElementById("filters").innerHTML = FILTERS.map(([k,l]) => `<button data-f="${k}" class="${k===filter?"on":""}">${l}</button>`).join("");
+}
+function renderList(){
+  const term = document.getElementById("search").value.trim().toLowerCase();
+  const sort = document.getElementById("sort").value;
+  const match = t => {
+    if (filter === "hy" && t.stars < 10) return false;
+    if (!["all","hy"].includes(filter) && status(t) !== filter) return false;
+    if (!term) return true;
+    return (t.id + " " + t.name + " " + t.questions.join(" ")).toLowerCase().includes(term);
+  };
+  const topicHTML = t => {
+    const r = S.topics[t.id] || {ticks:[]}, st = status(t), rv = review(t), n = ticked(t);
+    const open = term && t.questions.some(q => q.toLowerCase().includes(term)) ? " open" : "";
+    return `<details class="topic" data-id="${t.id}"${open}><summary><span class="tid">${t.id}</span><span class="tname">${esc(t.name)}<small>${n}/${t.questions.length} questions${r.score!=null?` · last ${r.score}/5`:""}${rv?` · review ${nice(rv)}`:""}</small></span><span class="star">★${t.stars||"–"}${t.plus}</span><span class="pill ${PILL[st][0]}">${PILL[st][1]}</span></summary>
+      <div class="qs">${t.questions.map((q,i) => `<label class="q"><input type="checkbox" data-t="${t.id}" data-i="${i}" ${r.ticks.includes(i)?"checked":""}><span>${esc(q)}</span></label>`).join("")}
+      <div class="meta">Tick a question once you've answered it aloud at 4/5 or better.${t.examiners?`<br>Asked by: ${esc(t.examiners)}`:""}</div></div></details>`;
+  };
+  let html = "";
+  if (sort === "stars") {
+    const ts = TOPICS.filter(match).sort((a,b) => b.stars - a.stars);
+    html = ts.map(topicHTML).join("") || `<p class="note">No topics match.</p>`;
+  } else {
+    DATA.sections.forEach(s => {
+      const ts = s.topics.filter(match); if (!ts.length) return;
+      html += `<div class="sec">${esc(s.letter + " · " + s.name)}<span>${s.topics.filter(settled).length}/${s.topics.length} settled</span></div>` + ts.map(topicHTML).join("");
+    });
+    html = html || `<p class="note">No topics match.</p>`;
+  }
+  const openIds = [...document.querySelectorAll("details.topic[open]")].map(d => d.dataset.id);
+  document.getElementById("list").innerHTML = html;
+  openIds.forEach(id => { const d = document.querySelector(`details.topic[data-id="${id}"]`); if (d) d.open = true; });
+}
+function renderWeak(){
+  const items = S.weak.map((w,i) => ({...w, i})).filter(w => showDone || !w.done);
+  document.getElementById("weakList").innerHTML = items.length ? items.map(w =>
+    `<label class="weak ${w.done?"done":""}"><input type="checkbox" data-w="${w.i}" ${w.done?"checked":""}><span><b>${esc(w.topic)}</b> ${BYID[w.topic]?esc(BYID[w.topic].name):""} <span class="note">· ${nice(w.date)}</span><br>${esc(w.text)}</span></label>`).join("")
+    : `<p class="note">${S.weak.length ? "All re-tested. Well done." : "Nothing yet. Items you score 3/5 or below appear here. Tick one once you've re-tested it at 4/5 or better."}</p>`;
+  document.getElementById("toggleDone").textContent = showDone ? "Hide re-tested items" : "Show re-tested items";
+}
+function renderFeedback(){
+  const sessions = S.log.length;
+  const stale = !S.feedback || S.feedback <= addDays(today(), -7);
+  const el = document.getElementById("feedback");
+  if (sessions >= 2 && stale) {
+    el.innerHTML = `<p class="note"><b>Help the bank improve:</b> it's been a week or more since you sent feedback. Copy an anonymous progress report and post it on GitHub. It shows which answers juniors struggle with.</p><div class="row"><button id="report">Copy progress report</button></div>`;
+    document.getElementById("report").onclick = copyReport;
+  } else el.innerHTML = "";
+}
+function renderAll(){ renderOverview(); renderFilters(); renderList(); renderWeak(); renderFeedback(); }
+
+function buildPrompt(){
+  const t = BYID[document.getElementById("pick").value], fmt = document.getElementById("fmt").value;
+  const done = TOPICS.filter(settled).length, prog = TOPICS.filter(x => status(x) === "prog").length;
+  const due = TOPICS.filter(x => status(x) === "due").map(x => x.id).join(", ") || "none";
+  const weak = S.weak.filter(w => !w.done);
+  const r = S.topics[t.id] || {ticks:[]};
+  const qs = t.questions.map((q,i) => `${i+1}. ${q}${r.ticks.includes(i) ? " [already settled]" : ""}`).join("\n");
+  return `${DATA.prompt}
+
+MY PROGRESS (from my tracker; show it as the progress overview before the first question):
+${bar(done)} ${done}/74 settled · ${prog} in progress · due today: ${due}
+Weak-list to re-test first:${weak.length ? "\n" + weak.slice(0,8).map(w => `- ${w.topic} (${w.date}): ${w.text}`).join("\n") : " none"}
+
+TODAY: ${fmt} on ${t.id} · ${t.name} (★${t.stars||"–"}${t.plus})
+Its past-year examiner questions, numbered:
+${qs}
+Re-test any weak-list items for this topic first, then work through the questions not yet settled. You may ask beyond this list in the same style.
+
+WHEN I TYPE "end": after the weak-list and session mean, give me this block exactly, one item per line, so my tracker can read it. Use the question numbers above.
+=== MOS UPDATE ===
+DATE | ${today()}
+TOPIC | ${t.id} | score <my best score this session>/5 | ticked <numbers of the questions above I answered at 4/5 or better, comma-separated, or none>
+WEAK | ${t.id} | <exactly what was missing, one line per item>
+FIXED | <topic ID> | <weak-list item I re-tested at 4/5 or better, one line per item>
+SESSION | <number of questions> questions | mean <session mean>
+=== END ===`;
+}
+
+async function copyText(text, msgEl, ok){
+  try { await navigator.clipboard.writeText(text); msgEl.innerHTML = `<div class="msg">${ok}</div>`; return true; }
+  catch(e){ msgEl.innerHTML = `<div class="msg err">Couldn't copy automatically. Select all the text in the box and copy it.</div>`; return false; }
+}
+
+document.getElementById("copyPrompt").onclick = async () => {
+  const p = buildPrompt(), box = document.getElementById("promptOut");
+  box.value = p;
+  const ok = await copyText(p, document.getElementById("promptMsg"), "Copied. Open your AI, start a new chat, and paste.");
+  box.classList.toggle("hide", ok);
+};
+
+function parseUpdate(text){
+  const out = {date:null, topics:[], weak:[], fixed:[], session:null};
+  text.split(/\r?\n/).forEach(raw => {
+    const line = raw.replace(/^[\s>*\-`•]+/, "").replace(/[`*]+$/,"").trim();
+    const parts = line.split("|").map(s => s.trim());
+    const tag = (parts[0] || "").toUpperCase();
+    if (tag === "DATE" && /\d{4}-\d{2}-\d{2}/.test(parts[1]||"")) out.date = parts[1].match(/\d{4}-\d{2}-\d{2}/)[0];
+    else if (tag === "TOPIC" && BYID[(parts[1]||"").toUpperCase()]) {
+      const id = parts[1].toUpperCase(), rest = parts.slice(2).join(" | ");
+      const sc = rest.match(/score\s*:?\s*([0-5](?:\.5)?)/i) || rest.match(/([0-5](?:\.5)?)\s*\/\s*5/);
+      const tk = rest.match(/ticked\s*:?\s*([^|]*)/i);
+      const nums = tk ? (tk[1].match(/\d+/g) || []).map(Number).filter(n => n >= 1 && n <= BYID[id].questions.length).map(n => n-1) : [];
+      out.topics.push({id, score: sc ? parseFloat(sc[1]) : null, ticks: nums});
+    }
+    else if (tag === "WEAK" && BYID[(parts[1]||"").toUpperCase()] && parts.slice(2).join(" | ").trim()) out.weak.push({topic: parts[1].toUpperCase(), text: parts.slice(2).join(" | ")});
+    else if (tag === "FIXED" && BYID[(parts[1]||"").toUpperCase()]) out.fixed.push({topic: parts[1].toUpperCase(), text: parts.slice(2).join(" | ")});
+    else if (tag === "SESSION") { const n = line.match(/(\d+)\s*question/i), m = line.match(/mean\s*:?\s*([0-5](?:\.\d+)?)/i); out.session = {n: n ? +n[1] : null, mean: m ? +m[1] : null}; }
+  });
+  return out;
+}
+
+document.getElementById("readPaste").onclick = () => {
+  const box = document.getElementById("paste"), msg = document.getElementById("pasteMsg");
+  const u = parseUpdate(box.value);
+  if (!u.topics.length && !u.weak.length && !u.fixed.length) {
+    msg.innerHTML = `<div class="msg err">I couldn't find a MOS UPDATE block. In the AI chat, type: "Give me the MOS UPDATE block exactly in the format I asked for." Then paste it here.</div>`; return;
+  }
+  const date = u.date || today(), lines = [];
+  u.topics.forEach(x => {
+    const r = T(x.id); r.last = date; if (x.score != null) r.score = x.score;
+    x.ticks.forEach(i => { if (!r.ticks.includes(i)) r.ticks.push(i); });
+    lines.push(`${x.id}: ${x.score != null ? x.score + "/5" : "no score"}, ${x.ticks.length} question${x.ticks.length===1?"":"s"} ticked`);
+  });
+  u.weak.forEach(w => { if (!S.weak.some(o => o.topic === w.topic && o.text === w.text)) S.weak.push({date, topic: w.topic, text: w.text, done: false}); });
+  if (u.weak.length) lines.push(`${u.weak.length} weak-list item${u.weak.length>1?"s":""} added`);
+  let fixedN = 0;
+  u.fixed.forEach(f => {
+    const open = S.weak.filter(w => w.topic === f.topic && !w.done);
+    const hit = open.find(w => f.text && (w.text.toLowerCase().includes(f.text.toLowerCase().slice(0,25)) || f.text.toLowerCase().includes(w.text.toLowerCase().slice(0,25))));
+    (hit ? [hit] : open.slice(0,1)).forEach(w => { w.done = true; fixedN++; });
+  });
+  if (fixedN) lines.push(`${fixedN} weak-list item${fixedN>1?"s":""} re-tested and cleared`);
+  if (u.session || u.topics.length) S.log.push({date, topics: u.topics.map(x => x.id), n: u.session ? u.session.n : null, mean: u.session ? u.session.mean : null});
+  save(); box.value = ""; renderAll();
+  msg.innerHTML = `<div class="msg">Updated.\n${lines.join("\n")}</div>`;
+};
+
+document.getElementById("list").addEventListener("change", e => {
+  const c = e.target; if (!c.dataset.t) return;
+  const r = T(c.dataset.t), i = +c.dataset.i;
+  if (c.checked) { if (!r.ticks.includes(i)) r.ticks.push(i); if (!r.last) r.last = today(); }
+  else r.ticks = r.ticks.filter(x => x !== i);
+  if (settled(BYID[c.dataset.t]) && c.checked) r.last = today();
+  save(); renderOverview(); renderList();
+});
+document.getElementById("weakList").addEventListener("change", e => {
+  const c = e.target; if (c.dataset.w == null) return;
+  S.weak[+c.dataset.w].done = c.checked; save(); renderWeak(); renderOverview();
+});
+document.getElementById("toggleDone").onclick = () => { showDone = !showDone; renderWeak(); };
+document.getElementById("filters").addEventListener("click", e => { const f = e.target.dataset.f; if (f) { filter = f; renderFilters(); renderList(); } });
+document.getElementById("search").addEventListener("input", renderList);
+document.getElementById("sort").addEventListener("change", renderList);
+
+document.getElementById("backup").onclick = () => copyText("MOS-TRACKER-BACKUP " + JSON.stringify(S), document.getElementById("backupMsg"), "Backup copied. Paste it into your Notes app.");
+document.getElementById("restoreBtn").onclick = () => {
+  const box = document.getElementById("restoreBox"), msg = document.getElementById("backupMsg");
+  if (box.classList.contains("hide")) { box.classList.remove("hide"); box.focus(); return; }
+  try {
+    const s = JSON.parse(box.value.replace(/^\s*MOS-TRACKER-BACKUP\s*/, ""));
+    if (!s.topics) throw 0;
+    S = Object.assign(blank(), s); save(); renderAll(); box.value = ""; box.classList.add("hide");
+    msg.innerHTML = `<div class="msg">Restored.</div>`;
+  } catch(e){ msg.innerHTML = `<div class="msg err">That doesn't look like a tracker backup. Copy the whole text, starting with MOS-TRACKER-BACKUP.</div>`; }
+};
+document.getElementById("reset").onclick = () => { if (confirm("Delete all your progress on this phone? Copy a backup first if you might want it back.")) { S = blank(); save(); renderAll(); } };
+
+function copyReport(){
+  const drilled = TOPICS.filter(t => S.topics[t.id] && S.topics[t.id].last);
+  const rows = drilled.map(t => `| ${t.id} ${t.name} | ${S.topics[t.id].score != null ? S.topics[t.id].score : "–"} | ${ticked(t)}/${t.questions.length} |`).join("\n");
+  const weak = S.weak.filter(w => !w.done).map(w => `- ${w.topic}: ${w.text}`).join("\n") || "- none";
+  const text = `**Period:** up to ${nice(today())}\n\n**Topics drilled:**\n| Topic | Last score /5 | Questions settled |\n|---|---|---|\n${rows}\n\n**Weak points still open:**\n${weak}\n\n**Gold answers that didn't help:** \n\n**Questions I was asked that aren't in the bank:** \n\n**AI used:** `;
+  copyText(text, document.getElementById("backupMsg"), "Report copied. On the GitHub page that opens, choose \"Progress report (anonymous)\" and paste it into the box.").then(ok => {
+    if (ok) { S.feedback = today(); save(); renderFeedback(); window.open("https://github.com/bluebud123/mos-ortho-viva-bank/issues/new/choose", "_blank"); }
+  });
+}
+
+renderAll();
+</script>
+</body>
+</html>

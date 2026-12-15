@@ -1,4 +1,16 @@
-# Start here: the study prompt
+# Start here
+
+## The easy way: the tracker
+
+Open **[the MOS viva tracker](https://bluebud123.github.io/mos-ortho-viva-bank/)** on your phone and bookmark it. It lists all 74 past-year topics with every examiner question as a tick box.
+
+1. Tap **Copy prompt**. It copies the study prompt below with your progress and today's topic filled in.
+2. Paste it into a **new chat** in Claude, ChatGPT or Gemini, and study.
+3. Type **end**. Copy the block that starts with `=== MOS UPDATE ===` and paste it back into the tracker.
+
+Your progress saves on your phone. Copy a backup into Notes now and then.
+
+## Without the tracker: the plain prompt
 
 Copy the box below into a **new chat** in any AI (Claude, ChatGPT or Gemini). Fill in the last two lines and send.
 
@@ -24,20 +36,13 @@ Ask questions like a real examiner: give the stem only, never a list of what my 
 Score against the exact numbers in the repo's gold answer. If your link tool only gives summaries, ask it targeted questions (e.g. "quote the antibiotic timings in the open fracture section") until you have the exact wording.
 Open other files only by their exact links, never by building a link yourself:
 - Topic ranking: https://raw.githubusercontent.com/bluebud123/mos-ortho-viva-bank/main/pastyear/high-yield/topics-ranked.md
-- Progress template: https://raw.githubusercontent.com/bluebud123/mos-ortho-viva-bank/main/progress/progress-template.md
 - Every other file, with its link: https://raw.githubusercontent.com/bluebud123/mos-ortho-viva-bank/main/FILES.md
 
-ONLY if opening a link gives you an error: say so in one line, then tell me to open https://github.com/bluebud123/mos-ortho-viva-bank, tap Code → Download ZIP, unzip it, and attach AGENTS.md, errata.md, my-progress.md and today's topic file. Never pretend you have read a file you haven't.
+ONLY if opening a link gives you an error: say so in one line, then tell me to open https://github.com/bluebud123/mos-ortho-viva-bank, tap Code → Download ZIP, unzip it, and attach AGENTS.md, errata.md and today's topic file. Never pretend you have read a file you haven't.
 
 TODAY I WANT: [e.g. viva on spine / long case DDH / MEQ trauma / "anything"]
-MY PROGRESS FILE: [attach my-progress.md. First time? Download the progress template, rename it my-progress.md, and attach it]
+MY PROGRESS: [first time]
 ```
-
-## Your progress file
-
-Before your **first** session, download [`progress/progress-template.md`](progress/progress-template.md) and rename it `my-progress.md`. Attach it every session, starting with the first. The rules at the top of the file tell any AI how to draw your progress bar, set review dates and hand the whole file back. When you type **"end"**, the AI hands back the whole updated file; save it over the old one.
-
-Every week or two, the AI offers to draft an anonymous progress report for GitHub. This shows the maintainer which answers juniors struggle with.
 
 ## Tips
 

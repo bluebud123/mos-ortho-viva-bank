@@ -1,5 +1,7 @@
 # My progress
 
+> **Easier option:** the [tracker page](https://bluebud123.github.io/mos-ortho-viva-bank/) does all of this for you with tick boxes, and needs no file. This file is the older method.
+
 **How to use:** download this file and rename it `my-progress.md`. Attach it at the start of **every** AI session, including your first. When you type "end", the AI gives you the whole updated file back; save it over the old one. Keep it on your phone or Drive, not on GitHub, since it's yours.
 
 ## Rules for the AI (read these every session)

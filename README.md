@@ -2,7 +2,7 @@
 
 A shared bank of past-year viva questions, model answers and senior notes for the **Malaysian Master of Orthopaedic Surgery (MOS) exit examination**, organised so you can study with any AI assistant.
 
-> **New here? Open [`START-HERE.md`](START-HERE.md)**: one prompt to copy into any AI (Claude, ChatGPT, Gemini) and start studying.
+> **New here? Open the [MOS viva tracker](https://bluebud123.github.io/mos-ortho-viva-bank/)** on your phone: all 74 topics, every examiner question as a tick box, and a button that copies the study prompt for any AI (Claude, ChatGPT, Gemini). How it works: [`START-HERE.md`](START-HERE.md).
 
 > **Not medical advice.** This is exam-preparation material compiled by trainees. It contains errors; see [`errata.md`](errata.md). Check doses, thresholds and protocols against current guidelines and your own hospital before using anything clinically.
 
@@ -56,9 +56,11 @@ Then try:
 
 ## Track your progress
 
-Download [`progress/progress-template.md`](progress/progress-template.md), rename it `my-progress.md`, and attach it to every AI session. When you type "end", the AI hands back the whole updated file (status, best score, review date, weak-list); save it over the old one. Your file stays private to you.
+Use the [tracker page](https://bluebud123.github.io/mos-ortho-viva-bank/). Tick examiner questions as you settle them, tap **Copy prompt** to start a session in any AI, and paste the AI's end-of-session block back in. It sets review dates (2 days after a weak answer, 1 week after a good one, 1 month once settled) and saves on your phone. Copy a backup into Notes now and then.
 
-Every week or two the AI offers to draft an anonymous **Progress report** issue (topics, scores, weak points, no names). Posting it tells the maintainer which gold answers juniors struggle with, so those get fixed first.
+Every week or so, the tracker offers an anonymous **Progress report** to post on GitHub. It shows the maintainer which answers juniors struggle with, so those get fixed first.
+
+The older file method, [`progress/progress-template.md`](progress/progress-template.md), still works if you prefer it.
 
 ## Improve it
 
