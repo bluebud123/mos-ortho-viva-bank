@@ -2,6 +2,8 @@
 
 A shared bank of past-year viva questions, model answers and senior notes for the **Malaysian Master of Orthopaedic Surgery (MOS) exit examination**, organised so you can study with any AI assistant.
 
+> **New here? Open [`START-HERE.md`](START-HERE.md)**: one prompt to copy into any AI (Claude, ChatGPT, Gemini) and start studying.
+
 > **Not medical advice.** This is exam-preparation material compiled by trainees. It contains errors; see [`errata.md`](errata.md). Check doses, thresholds and protocols against current guidelines and your own hospital before using anything clinically.
 
 ## What's inside
