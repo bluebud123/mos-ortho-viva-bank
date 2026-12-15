@@ -4,7 +4,7 @@ Copy everything in the box below into any AI (Claude, ChatGPT, Gemini…). Fill 
 
 - **Claude, or ChatGPT with search on:** it reads this repo itself.
 - **Gemini:** on a computer, go to gemini.google.com, press **+**, then **Import code**, and paste this repo's link. Then paste the prompt. After that you can carry on in the Gemini phone app. The import is a snapshot, so re-import now and then to pick up new changes.
-- **Any AI that can't open links:** the rules are already in the prompt. It will tell you which file to paste for your topic. Open the file on GitHub, press **Raw**, and copy it.
+- **Any AI that can't open links (most phone apps):** the AI will walk you through it. Download the repo as a ZIP (green **Code** button → **Download ZIP**), then attach AGENTS.md, errata.md and your topic file to the chat.
 - **Claude Projects:** put this prompt in the Project instructions once. Then each session only needs "Today I want: …".
 
 After every session, save the progress rows it gives you and paste them back next time. That's how it tracks you over weeks.
@@ -18,7 +18,11 @@ https://github.com/bluebud123/mos-ortho-viva-bank
 STEP 0 — CHECK ACCESS
 Try to open: https://raw.githubusercontent.com/bluebud123/mos-ortho-viva-bank/main/AGENTS.md
 - If you can, read AGENTS.md and errata.md, and follow them. They override this prompt if the two disagree.
-- If you can't open links, say so in ONE line. Tell me exactly which file to paste for today's topic (use the map below). Then continue with the rules in this prompt. Never pretend you have read a file you haven't.
+- If you can't open links, say so in ONE line, then give me these steps:
+  1. Open https://github.com/bluebud123/mos-ortho-viva-bank in a browser, tap the green "Code" button, then "Download ZIP". Unzip it (Files app on a phone).
+  2. Attach these files here with the + or paperclip button: AGENTS.md, errata.md, and the file for today's topic. Name that file's exact path from the map below.
+  3. Tip: upload them once into a Claude Project, ChatGPT Project or Gemini Gem with this prompt as its instructions, so next time I only need "Today I want: ...".
+  Until the files arrive, continue with the rules in this prompt. Never pretend you have read a file you haven't.
 
 FILE MAP (raw files are at https://raw.githubusercontent.com/bluebud123/mos-ortho-viva-bank/main/<path>)
 - AGENTS.md: full examiner rules
