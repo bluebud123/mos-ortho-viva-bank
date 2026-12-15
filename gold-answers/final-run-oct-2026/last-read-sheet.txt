@@ -1,0 +1,762 @@
+🔴      LAST READ — BAQ MORNING SHEET
+Mon 26 Oct 2026 · everything in one file, ordered by what you lose first
+
+   HOW TO USE THIS IN 90 MINUTES
+   0–25 min — PART 1. The 34 lines. Say them OUT LOUD. Cover the right side.
+   25–50 min — PART 2. Yesterday's numbers. These are the freshest and least rehearsed — they are
+   the ones you will lose under pressure. Read twice.
+   50–65 min — PART 3. Genes and molecules. Pure recognition. Read once, fast.
+   65–85 min — PART 4. Everything else, by domain. Skim; stop on anything that doesn't come instantly.
+   Last 5 min — PART 5. Close the file. Read the six lines. Go.
+
+   DO NOT learn anything new today. If a fact isn't here, you don't need it this morning.
+
+
+
+
+PART 1 · THE 34 LINES — SAY THESE OUT LOUD
+
+   1   Gurd and Wilson: ONE major plus FOUR minor.
+   2   Wells DVT: TWO.
+   3   Delta P: THIRTY.
+   4   TLICS burst + PLC + incomplete: EIGHT.
+   5   mJOA: 15–17, 12–14, 0–11.
+   6   UFH 1–1.5 hours. Enoxaparin 4.5–7.
+   7   Dabigatran–IDARUCIZUMAB. Xabans–ANDEXANET.
+   8   PJI: SIX OR MORE.
+   9   Gissane 120–145. Böhler 20–40.
+ 10    Prophylaxis is NARROW, not broad.
+ 11    Open fracture antibiotics: ONE HOUR.
+ 12    Transfuse at EIGHT, not ten.
+ 13    Denosumab: never stopped alone, never followed by an anabolic.
+ 14    Fasciotomy is IMMEDIATE. 6–8 h is the deadline, not the window.
+ 15    THERMAL NECROSIS. RING SEQUESTRUM.
+ 16    Tibial shaft pin: 20° to sagittal. Femur: 8–10 cm above the patella.
+ 17    Lenke sagittal: T5–T12. Minus <10, N 10–40, plus >40.
+ 18    A between, B touching, C CLEAR.
+ 19    Selective fusion: all THREE ratios over 1.2.
+ 20    Mehta: TWENTY degrees. INFANTILE, not congenital.
+ 21    Risser FIVE is maturity, not four. American 4 = European 3.
+ 22    Apex above T7–T8 means MILWAUKEE.
+ 23    ISIS over SIX = 70% recurrence. Do a Latarjet.
+ 24    The Latarjet WIDENS the track. No remplissage needed.
+ 25    Hamstring <8 mm: 7% revision. Under 18 years: 18%.
+ 26   KANON: no difference at 2 or 5 years. Half never needed surgery.
+ 27   Coper and non-coper. I reconstruct for INSTABILITY, not the MRI.
+ 28   Energy cost: SPLIT traumatic from vascular. BKA 25/40. AKA 68/100.
+ 29   The insensate foot is NOT an indication to amputate.
+ 30   Load Sharing: SEVEN or more needs anterior support.
+ 31   NOT fused anteriorly → SPO opening wedge. FUSED → PSO closing wedge.
+ 32   Magerl reduces FIRST. Goel-Harms reduces AFTER.
+ 33   Flexion-type supracondylar: pin in EXTENSION. Anterior hinge intact.
+ 34   Grier: IE helps LOCALISED Ewing, does NOTHING for metastatic.
+
+
+
+
+PART 2 · YESTERDAY'S NUMBERS —                              ⚠️     HIGHEST RISK OF
+LOSS
+
+2A · PJI
+
+
+ 2018 ICM score    ⭐              ≥6 infected · 2–5 inconclusive · 0–1 not. Sens 97.7%, spec 99.5%
+
+
+ Lineage                          MSIS 2011 → ICM 2013 → ICM 2018
+
+
+ Major criteria (either alone)    2 positive cultures, same organism · sinus tract
+
+
+                                  CRP/D-dimer 2 · ESR 1 · synovial WBC 3 · alpha-defensin 3 ·
+ Pre-op minors
+                                  synovial PMN% 2 · leucocyte esterase 3 · synovial CRP 1
+
+
+                                  histology 3 · purulence 3 · single culture 2. ≥6 infected · 4–5
+ Intra-op minors
+                                  inconclusive · ≤3 not
+
+
+
+ CHRONIC thresholds     ⭐         synovial WBC >3,000/µL knee · >1,700/µL hip · PMN >80% (ICM) /
+                                  >65% (classic) · CRP >10 mg/L
+
+
+ ACUTE thresholds                 WBC >10,000 · PMN >90% · CRP >100 mg/L
+
+
+ Incidence                        TKA 1–2% · THA 0.3–1.3% · revision 3–7%. 5-yr mortality 20–25%
+
+
+ Biofilm                          4 stages · matures 2–4 wks · 1000× tolerance
+
+
+ D-dimer threshold                >860 ng/mL
+
+
+                                  ≥5, clean instrument each · culture 14 days (C. acnes) · histology
+ Tissue samples
+                                  >5 PMN/hpf
+ Gruen 7 zones (femoral stem) ·
+                                          Migration >2 mm significant
+ DeLee–Charnley I/II/III (cup)
+
+
+                                          Cefazolin 2 g (3 g if >120 kg), within 60 min. Vancomycin START
+ Prophylaxis
+                                          2 h BEFORE
+
+
+ Post-op prophylaxis   ⭐                  ≤24 HOURS. FULL STOP.
+
+
+                                          DAIR 3 mo hip / 6 mo knee · two-stage ~12 weeks · unexpected
+ Treatment duration
+                                          positive culture 6 weeks
+
+
+                                          HbA1c <7.5% · BMI <40 · albumin >3.5 · TLC >1500 · smoking
+ Host targets
+                                          stop ≥4 wks
+
+
+                                          Vanc 2–4 g + gent 2–4 g per 40 g cement (vs 0.5–1 g fixation
+ Spacer dose
+                                          cement)
+
+
+
+
+2B · POLYTRAUMA
+
+
+
+ BERLIN   ⭐                       AIS ≥3 in ≥2 regions PLUS one of: SBP ≤90 · GCS ≤8 · BD ≥6 · INR ≥1.4 or
+                                  APTT ≥40 s · age ≥70
+
+
+                                  Sum of squares of 3 highest AIS, DIFFERENT regions. 1–75. Any AIS 6
+ ISS
+                                  → 75. ≥16 = major trauma
+
+ NISS                             Squares of 3 highest REGARDLESS of region — better MODS predictor
+
+
+ AIS                              1 minor → 6 unsurvivable. 6 regions
+
+
+                                  T >38 or <36 · HR >90 · RR >20 or PaCO₂ <32 · WBC >12k or <4k or >10%
+ SIRS (any 2)
+                                  bands
+
+
+ Mediators                        SIRS IL-1, IL-6, TNF-α · CARS IL-10, TGF-β
+
+
+ CARS timing                      begins ~2 weeks, lasts ~4 weeks
+
+
+ The window     ⭐                 Definitive day 5–10. AVOID days 2–4
+
+
+ Pape — 4 parameter groups
+ ⭐⭐                               ① SHOCK ② COAGULATION ③ TEMPERATURE ④ SOFT TISSUE
+
+
+ Stable → Borderline →            SBP ≥100 / 80–100 / 60–90 / <50–60 · temp >35 / 33–35 / 30–32 / <30
+ Unstable → Extremis              · plt >110k / 90–110k / 70–90k / <70k
+                                   ISS >40 no chest · ISS >20 WITH chest · bilateral femurs · pulmonary
+ Borderline
+                                   contusion · PAP >24 mmHg
+
+
+                                   Lactate <2.5 · BD > −6 · pH >7.25 · normothermic · haemodynamically
+ EAC criteria (Sheena)
+                                   stable
+
+
+ TXA                               1 g/10 min then 1 g/8 h, WITHIN 3 HOURS (CRASH-2)
+
+
+                                   hypothermia, acidosis, coagulopathy + hypocalcaemia = DIAMOND OF
+ Lethal triad +
+                                   DEATH
+
+
+ Tertiary survey                   within 24 h. Missed injury up to 10%
+
+
+ Blood loss                        Femur 1–1.5 L · pelvis up to 4 L · tibia 0.5–1 L
+
+
+
+
+2C · FRI
+
+
+                                 fistula/sinus/breakdown · purulence · ≥2 deep cultures same organism ·
+ Confirmatory
+                                 organisms on special stain      ⭐   OR >5 PMN/HPF
+
+
+ ⚠️   Pre-operatively only the
+ CLINICAL criteria confirm
+
+
+                                 redness/swelling/fever · NEW JOINT EFFUSION ·
+ Suggestive                      persistent/increasing/new WOUND DRAINAGE · raised ESR/WBC/CRP ·
+                                 radiology/nuclear · single positive culture
+
+
+                                 early <2 wks · delayed 3–10 wks · late >10 wks. (No validated FRI
+ Willenegger & Roth
+                                 classification exists — say so)
+
+
+                                 debridement · antibiotics · stability · dead space · soft-tissue cover · bone
+ Six elements
+                                 healing   ⚠️   don't call it "the AO diamond"
+
+
+                                 rifampicin-resistant staph · quinolone-resistant GNB · fungi (+ enterococci,
+ Difficult-to-treat
+                                 SCVs)
+
+
+                                 6–12 weeks, MDT-decided · ≤7 days IV then oral non-inferior (OVIVA) · ~2
+ Antibiotics
+                                 weeks after complete excision
+
+
+ Debridement                     to uniform punctate bleeding (paprika) · low-pressure saline, NO additives
+
+
+ NPWT                            ~1 week bridge only
+
+
+ Follow-up                       ≥12 months after ALL treatment ends
+ Glucose intra-op              140–180 mg/dL (7.8–10 mmol/L) in EVERYONE
+
+
+ ⚠️   Vitamin D                NOT routinely recommended
+
+
+
+
+2D · VTE       ⭐    MALAYSIAN CPG
+
+
+ MOH Malaysia CPG
+ 2013    ⭐⭐              35 DAYS for THR, TKR AND hip fracture — all three
+
+
+
+ NICE NG89
+                         THR 28 days · TKR 14 days
+ (contrast)
+
+
+ IMPROVE bleeding
+                         ≥7 = high risk. Ulcer 4.5 · bleed <3 mo 4 · plt <50k 4 · age >85 3.5
+ score
+
+
+ MOH Pathway 1
+                         surgery >90 min, or >60 min pelvis/lower limb; reduced mobility; any risk factor
+ trigger
+
+
+ Strongest risk factor
+ ⭐                       PREVIOUS DVT/PE — not age, not obesity
+
+
+
+ Upper limb surgery
+ ⭐                       Do NOT routinely offer prophylaxis
+
+
+
+ Cast                    continue until cast removed
+
+
+ Catch-all               "until significantly reduced mobility resolves"
+
+
+ First dose              LMWH 6–12 h · fondaparinux 6 h · rivaroxaban 6–10 h · dabigatran 1–4 h
+
+
+ Enoxaparin              40 mg OD prophylactic · 1 mg/kg BD treatment
+
+
+                         LMWH prophylactic ≥12 h · therapeutic ≥24 h · catheter out ≥10 h after dose, next
+ Neuraxial
+                         dose 2–4 h after removal · UFH SC 4 h
+
+
+                         LMWH 12 h (24 h therapeutic) · UFH 4 h · warfarin INR <1.5 · clopidogrel 7 days ·
+ Stop before surgery
+                         aspirin — continue
+
+
+ Incidence no
+                         THR DVT 40–60% · TKR 40–80% · fatal PE 0.2–0.5%
+ prophylaxis
+
+
+                         age · ISS · obesity · ventilator >3 days · lower-limb trauma. 0–14, cut-off >6, sens
+ TESS
+                         81.6% spec 84%, AUC 0.89 (validation only 0.71, underestimates)
+                               enoxaparin > aspirin, RD 1.97% (0.54–3.41, p=0.007) — but AUD$50,567/QALY,
+ CRISTAL
+                               only 60% confidence
+
+
+ ⭐                             D-dimer is USELESS post-op. 12 h is the DOSING INTERVAL, not the half-life
+
+
+
+
+2E · NERVE
+
+
+ Regeneration                           1 mm/day, latency 3–4 weeks
+
+
+ Motor end-plate dies      ⭐            12–18 months. Sensory has no hard limit
+
+
+ Wallerian starts                       24–48 h · BANDS OF BÜNGNER
+
+
+ NCS/EMG       ⭐                        uninformative before 3 WEEKS. Fibrillations at 2–3 wks
+
+
+ Repair timing                          Primary <72 h · delayed primary 3–21 days · secondary >3 weeks
+
+
+ Graft if                               gap >5–10 mm after debridement, or >8–10% elongation
+
+
+ Suture                                 8-0 to 10-0 nylon, epineurial, minimum number
+
+
+ Splint                                 3 weeks
+
+
+ Radial palsy + humeral shaft           ~70% spontaneous recovery
+
+
+ Intra-op NAP      ⭐                    conducted → neurolysis. Absent → resect and graft
+
+
+ Sural graft                            30–40 cm available
+
+
+ Two-point discrimination               6 mm normal pulp
+
+
+ Sunderland                             I–II recover. IV–V do not. III uncertain. VI = Mackinnon mixed
+
+
+
+
+2F · VASCULAR
+
+
+ Warm ischaemia        ⭐          4–6 hours
+
+
+ ABI/API    ⭐                     <0.9 → image or explore. ≥0.9 NPV >95%
+
+
+ Sequence    ⭐⭐                   SHUNT → FIX → REPAIR
+
+
+ Knee dislocation                 popliteal injury up to ~30%
+ Palpable pulse                does NOT exclude injury — 10–20% have one
+
+
+ Graft                         reversed saphenous from the UNINJURED leg; gap >2 cm
+
+
+ Suture                        6-0 / 7-0 polypropylene
+
+
+ Lateral repair only if        narrows lumen <⅓
+
+
+ Fasciotomy if                 ischaemia >4–6 h, combined arterial+venous, crush, delay
+
+
+ Reperfusion                   hyperkalaemia · acidosis · myoglobinuria → AKI · ARDS · DIC
+
+
+ MESS                          ≥7 historically — not reliable alone. LEAP: no difference at 2 years
+
+
+
+
+2G · INDUSTRY / ETHICS
+
+
+ MMC                      Guideline v2/2025, endorsed 18 Feb 2025, complements MMC Code
+
+
+ AAOS                     Opinion 1204, ©1992, revised 2016
+
+
+ MMC test    ⭐            "Is the arrangement defensible under PUBLIC AND PROFESSIONAL SCRUTINY?"
+
+
+ The only number
+ ⭐                        6 hours of education for an all-day event, or ≥50% of allocated time
+
+
+
+ No monetary cap
+                          reasonableness test only
+ exists
+
+
+                          Spouse sponsorship NEVER justifiable · cash never · no advisory board + formulary
+ Absolutes
+                          committee
+
+
+ AAOS money rule
+ ⭐                        Subsidy to the ORGANISER yes. Direct payment to the INDIVIDUAL to attend, no
+
+
+
+ AAOS verbatim    ⭐       "It is unethical to receive compensation of any kind for USING a particular device"
+
+
+                          grants to the INSTITUTION · trial payment into a managed fund · per-patient
+ Research
+                          payment needs specific ethics approval
+
+
+ Local                    MACC Act 2009 — you are a public officer
+
+
+                          Khan: 85% (22/26) industry-funded RCTs favoured the new treatment, p<0.001.
+ Evidence
+                          Bailey: not explained by quality
+PART 3 · GENES AND MOLECULES
+
+TRANSLOCATIONS
+Ewing                  t(11;22)(q24;q12)     EWSR1-FLI1          85–90%
+Ewing variant          t(21;22)              EWSR1-ERG           5–10%
+Synovial sarcoma       t(X;18)(p11;q11)      SS18(SYT)-SSX1/2/4
+Myxoid liposarcoma     t(12;16)              FUS-DDIT3(CHOP)
+Alveolar RMS           t(2;13)               PAX3-FOXO1     [t(1;13) PAX7-FOXO1]
+Clear cell sarcoma     t(12;22)              EWSR1-ATF1
+DSRCT                  t(11;22)(p13;q12)     EWSR1-WT1      ← p13, NOT q24
+Extraskel myxoid CS t(9;22)                  EWSR1-NR4A3
+DFSP                   t(17;22)              COL1A1-PDGFB
+ASPS                   t(X;17)               ASPSCR1-TFE3
+Infantile fibrosarc t(12;15)                 ETV6-NTRK3
+ABC (primary)          t(16;17)              CDH11-USP6
+Nodular fasciitis      t(17;22)              MYH9-USP6
+PVNS / TGCT            t(1;2)                COL6A3-CSF1
+
+
+POINT MUTATIONS / MARKERS
+GCT of bone            H3F3A    G34W   92%    ← STROMAL CELL ONLY, not osteoclasts
+Chondroblastoma        H3F3B    K36M   95%
+Chondrosarcoma         IDH1 / IDH2           (also enchondroma, Ollier, Maffucci)
+Osteochondroma/HME     EXT1 (8q24) / EXT2 (11p11)
+Fibrous dysplasia      GNAS (20q13) — activating, MOSAIC
+Chordoma               BRACHYURY (TBXT)
+Epithelioid sarcoma SMARCB1 (INI1) LOSS       ← a deletion, not a fusion
+Desmoid                CTNNB1 / APC (FAP, Gardner)
+GIST                   KIT (CD117) / PDGFRA
+
+
+⭐ THE BIG NEGATIVE
+OSTEOSARCOMA — NO characteristic translocation. Complex karyotype. RB1, TP53.
+
+
+SYNDROMES
+Li-Fraumeni        TP53 germline     → osteosarcoma
+Retinoblastoma     RB1 germline      → osteosarcoma ~500× risk
+NF1                NF1 17q11.2 (neurofibromin) → MPNST, scoliosis, tibial
+pseudarthrosis
+NF2                NF2 22q12 (merlin)           → schwannoma
+FAP / Gardner      APC 5q21                     → desmoid, osteoma
+HME                EXT1/EXT2                    → ~1–5% chondrosarcoma risk
+
+DYSPLASIAS
+Achondroplasia         FGFR3 G380R (4p16.3), AD GOF, 80% new, paternal age
+Apert/Crouzon/Pfeiffer        FGFR2
+OI                     COL1A1 / COL1A2          (type I collagen)
+Marfan                 FBN1 (15q21)             (fibrillin-1)
+Vascular EDS           COL3A1
+  Pseudoachondro/MED      COMP
+  SED/Kniest/Stickler COL2A1
+  Diastrophic             SLC26A2 (DTDST)
+  Cleidocranial           RUNX2 (CBFA1)
+  Osteopetrosis           CLCN7, TCIRG1, CA2
+  XLH rickets             PHEX
+  DMD/Becker              Dystrophin (Xp21)
+  CMT1A                   PMP22 duplication 17p11.2 → cavovarus
+  FOP                     ACVR1     ← NEVER BIOPSY
+
+
+MEMORY HOOKS
+
+    EWSR1 (22q12) is promiscuous — FLI1 Ewing · WT1 DSRCT · ATF1 clear cell · NR4A3 myxoid CS ·
+    ERG Ewing variant. Chromosome 22 keeps appearing.
+
+    USP6 (17p13) = the benign-but-scary gene — ABC and nodular fasciitis. USP6 rearrangement
+    supports primary ABC and argues AGAINST telangiectatic osteosarcoma.
+
+    Histone pair, one letter apart: H3F3A G34W = GCT (A for Adult) · H3F3B K36M = chondroblastoma
+    (B for Boy).
+
+    Synovial sarcoma t(X;18), gene SS18 — the name tells you the number.
+
+THE DENOSUMAB ANSWER (say it as mechanism)
+
+   "The neoplastic cell in GCT is the mononuclear STROMAL cell carrying H3F3A G34W — Behjati
+   showed the mutation is confined to the stromal population and absent from the osteoclasts. Those
+   stromal cells express RANKL, which recruits the non-neoplastic giant cells that actually resorb bone.
+   Denosumab blocks RANKL, so resorption stops and the tumour ossifies — but it does not kill the
+   stromal cell. That is why it is cytostatic and why it recurs on stopping."
+
+
+
+
+PART 4 · EVERYTHING ELSE, BY DOMAIN
+
+4A · TIME LIMITS
+
+Compartment syndrome IMMEDIATE (6–8 h = necrosis, not permission) · warm ischaemia 6 h · open
+fracture antibiotics 1 h (BOAST 4) · debridement 12–24 h · soft-tissue cover 72 h (Godina: infection
+1.5%, flap failure 0.75%), 7 days latest · cauda equina 48 h · hip dislocation 6 h · hip fracture surgery 36
+h · septic arthritis same day · zoledronic acid within 90 days · fat embolism 24–72 h    ⭐
+4B · COMPARTMENT SYNDROME
+
+Delta pressure = diastolic − compartment <30 mmHg        ⭐   · absolute >30 · measure within 5 cm of
+fracture · Whitesides · earliest sign pain on passive stretch, pulses PRESENT · thigh has three
+compartments · closed femoral fracture → CT angiogram first
+
+
+
+4C · FAT EMBOLISM
+
+Gurd & Wilson: ONE major + FOUR minor + fat macroglobulinaemia           ⭐⭐
+Majors: respiratory insufficiency (PaO₂ <60), cerebral, petechial rash
+Minors: tachycardia >110 · pyrexia >38.5 · ESR >71 · retinal changes, jaundice, renal, thrombocytopenia,
+anaemia
+Rash only 20–50%, appears LAST · syndrome <1% · Schonfeld ≥5, Lindeque · snowstorm CXR, starfield
+MRI · treatment supportive
+
+
+
+4D · TOURNIQUET
+
+Upper +100 mmHg above systolic · lower +150 · cuff width > half the limb DIAMETER        ⭐   · 2 h working,
+3 h max, deflate 15 min · paeds SBP + 50–75, max 75 min · exsanguinate by elevation 2–5 min ·
+tourniquet palsy is PRESSURE not ischaemia · haemostasis AFTER deflation · tumour — use but do not
+exsanguinate
+
+
+
+4E · ANTIBIOTICS
+
+NARROW and TARGETED        ⭐   · cefazolin 2 g then 1 g 8-hrly · cefuroxime 1.5 g then 750 mg · 60 min of
+incision, 30 min before tourniquet · redose at two half-lives (~4 h) or >1.5 L blood loss · single pre-op
+dose for clean elective · clindamycin 900 mg · gentamicin 1.5 mg/kg · BOA/BAPRAS 24–48 h gr I, max
+72 h gr II–III · never forget TETANUS
+
+
+
+4F · BONE HEALTH
+
+T-score ≥−1 / −1 to −2.5 / ≤−2.5 · FRAX MOF >20%, hip >3% · Ca 1000–1200 mg, vit D 800–1000 IU,
+deficiency <30 nmol/L · alendronate 70 weekly · zoledronic 5 mg yearly · denosumab 60 mg 6-monthly ·
+teriparatide 20 µg daily max 24 months · drug holiday 5 yr oral / 3 yr IV · denosumab never stopped
+alone, never followed by an anabolic    ⭐   · anabolic FIRST, then antiresorptive · AFF 3.2–50/100,000,
+~100 long-term, radiograph BOTH femora · hip fracture 1-yr mortality ~30%
+
+
+
+4G · PAEDIATRIC MATURITY
+
+Risser American: 1 <25 · 2 26–50 · 3 51–75 · 4 76–100% NOT fused · 5 fused = MATURITY
+European (thirds): 3 = complete excursion · 4 beginning to fuse. American 4 ≈ European 3     ⭐
+Lateral to medial (ASIS→PSIS) · Sanders 8 stages, Sanders 3 = PHV, Sanders 4 = TRC closes
+PHV: girls ~11.5 yrs 8 cm/yr · boys ~13.5 yrs 9.5 cm/yr. PHV precedes menarche by 6–12 months;
+after menarche only 5–7 cm and ~2 years remain
+Crankshaft: Sanders 1997 — before/during PHV 8/8 · after 2/15, p=0.000009. Hamill — closed TRC 0 of
+9. Fuse when the TRC is CLOSED
+Drennan MDA >16° progressive · <10° physiological · varus corrects by age 2 · lateral thrust is the
+discriminator
+Torticollis → DDH up to 20% · congenital vertical talus ~50% syndromic
+
+
+
+4H · SCOLIOSIS
+
+Brace criteria Cobb 20–45 · Risser 0–2 · age ≥10 · premenarchal or <1 yr post
+Apex at or above T7–T8 → Milwaukee      ⭐   · BrAIST 72% vs 48% ITT · 90–93% at ≥12.9 h/day · success =
+stayed below 50° · contraindication thoracic hypokyphosis
+Scheuermann: brace 50–75, surgery >75. Milwaukee apex ≤T8, TLSO ≥T9
+Lenke sagittal T5–T12: − <10 · N 10–40 · + >40 · lumbar A between, B touching, C Clear · non-structural
+bends to <25°
+Selective fusion: Cobb, apical TRANSLATION, apical ROTATION all >1.2 · 1C complication = coronal
+decompensation
+Left shoulder elevated → T2. Right or level → T4 · Mehta RVAD >20° progressive, INFANTILE not
+congenital, phase 2 progressive regardless · infantile: left thoracic norm, boys > girls, MRI anomaly
+~20%
+
+
+
+4I · SPINE
+
+mJOA 15–17 / 12–14 / 0–11 · TLICS compression 1, burst 2, translation 3, distraction 4; PLC 0/2/3;
+neuro 0/2/2/3 — ≤3 non-op, 4 discretion, ≥5 operative; burst + PLC + incomplete = 8    ⭐
+SINS 0–18: 0–6 stable, 7–12 indeterminate, 13–18 unstable, ≥7 referral · Bilsky 0, 1a, 1b, 1c, 2, 3 · SLIC
+≥5
+LSC (McCormack) 3–9: comminution <30/30–60/>60% · apposition <2mm / ≥2mm <50% / ≥2mm >50%
+· kyphosis CORRECTED ≤3/4–9/≥10°. ≥7 → anterior support        ⭐  . Paradox: more correction scores
+higher
+SPO vs PSO   ⭐⭐     — NOT fused anteriorly → SPO opening wedge. FUSED → PSO closing wedge,
+hinges on ALL. SPO ~5–10° · PSO ~30–35° · VCR >35°
+Facet dislocation: unilateral ~25%, bilateral ≥50% translation · Gardner-Wells 10 lb + 5 lb/level, Cotler
+max 140 lb, stop at >10 mm distraction · exclude craniocervical dissociation first   ⭐
+Halo 6 in-lb (Rizzolo: 8 no better, trend worse), retighten once at 24–48 h, then replace a loose pin · GW
+pins anterior to EAM → extension, posterior → flexion
+C2 pedicle: 22.5% ≤4 mm. It's a MEDIALLY-SHIFTED VA · bail-out Wright translaminar
+MAP 85–90 for 7 days · prevertebral C2 ≤6 mm, C6 ≤22 mm · ADI >3 adult, >5 child · Meyerding V =
+spondyloptosis >100% · PJK ≥10° and ≥10° more than pre-op, 26% (Glattes)
+Schober 15 cm → ≥20 cm. Sensitive for lumbar stiffness, NOT specific for AS. Normal in
+Scheuermann's   ⭐
+4J · ARTHROPLASTY
+Lewinnek 40° ± 10 inclination, 15° ± 10 anteversion · Charnley head 22.225 mm · under-ream 1–2 mm ·
+LLD within 1 cm, >4 cm risks sciatic palsy · superior gluteal — don't split >5 cm above GT
+Hip JRF: walking 2.5–3× BW · running 4–5× · stumble >8×
+Kozinn & Scott: ACL intact, ROM >90°, FFD <5°, deformity <15° (medial <10° varus)
+Patella residual ≥12–15 mm, asymmetry >2 mm · femoral rotation 3° external to posterior condylar
+axis
+TKR dissatisfaction ~20% classic / ~10% modern · NICE revision benchmark <5% at 10 yrs · NJR 2002,
+~95% ascertainment, ODEP 10A*
+Peroneal palsy after TKA: 50% full recovery; valgus >12°, FFD >10°; flex 20–30°, do NOT elevate
+Knee kinematics   ⭐   — FLEXION: femur rotates EXTERNALLY / tibia INTERNALLY (lateral condyle rolls
+back, medial pivots). EXTENSION: screw-home, tibia EXTERNALLY ~10°. Popliteus unlocks. PS cam-
+post engages 70–90°. Paradoxical anterior translation = failed CR with incompetent PCL
+
+
+
+4K · HAND
+
+Durkan's 30 s, sens 87% spec 90% · Lanz 46/31/23 · Boyes 33/50/70 mm · cubital tunnel volume falls
+~55% in flexion · flexor repair ≥4 core strands, purchase 7–10 mm, Bruner flap ≥60° · trigger finger
+steroid 50–70% · dorsal ganglion from SL ligament 80–90%; Dias: 58% resolve untreated, recurrence
+58% aspiration vs 39% excision · EPB separate subsheath ~44% cadavers vs ~62% in De Quervain's         ⭐
+· scaphoid screw 2–4 mm shorter · nerve conduction lost ~2 h, irreversible ~8 h
+
+
+
+4L · SPORTS
+
+BPTB: 10 mm wide, blocks 20–25 mm long — the width rule is "no more than a third"; 25 mm is BLOCK
+LENGTH   ⭐
+Hamstring ≤8 mm: 7% revision (14/199) vs 0% (0/64). ≤18 yrs: 18.3% · Spragg 0.82× per 0.5 mm · semi-
+T 24–30 cm, gracilis 20–24 cm · all-inside needs 60–65 mm, full tunnel 75–85 mm
+KANON: KOOS₄ 39.2 vs 39.4 (p=0.96) at 2 yrs; 42.9 vs 44.9 (p=0.54) at 5 yrs. 51% reconstructed by 5
+yrs
+MARS: rerupture autograft 3.5% vs allograft 8.4%
+ISIS 10 points: age ≤20 (2) · competitive (2) · contact/overhead (1) · hyperlaxity (1) · Hill-Sachs on ER
+AP (2) · glenoid contour loss (2). >6 → 70% recurrence → Latarjet   ⭐⭐
+Glenoid track GT = 0.83 × D − d. HSI > GT = off-track. Latarjet widens the track — no remplissage
+Hovelius 10-yr surgery: 12–22 yrs 34% · 23–29 28% · 30–40 9%. 25-yr: 43% never redislocated
+Simonet & Cofield: <20 yrs 66% · 20–40 40% · >40 0%. Athletes 82% vs 30%
+Belk: recurrence 6.3% vs 46.6% · no Bankart in a traumatic dislocator → think HAGL (1.6%, all acute;
+ALPSA 10.2%, all chronic)
+MPFL: gracilis, proximal third to half of the medial border, Schöttle's point, tension at 30° leaving 1–2
+quadrants. Paediatric — adductor magnus (52 ± 5 mm) or quadriceps tendon
+Pre-tension removes CREEP from the GRAFT (~80 N, 10 min). Cycling removes SLACK from the
+CONSTRUCT (15–20 cycles)
+Meniscus inside-out: posterior incision BEFORE any needle. Lateral — knee at 90°, incise ANTERIOR to
+biceps, NEVER posterior. Medial — "no safe zone" (Patterson), nerve crosses from 5.3 cm above to 3.0
+cm below
+
+
+
+4M · ONCOLOGY
+
+Ewing chemo VDC/IE alternating, 14 cycles, every 14 days, local control at week 13 · Grier: non-
+metastatic 5-yr EFS 69% vs 54% (p=0.005); metastatic NO difference (p=0.81)           ⭐⭐    · Womer q14 vs
+q21: 73% vs 65% (p=0.048) · Ewing is RADIOSENSITIVE, osteosarcoma is not
+Seed and soil: Paget 1889 (microenvironment) vs Ewing 1928 (mechanical). Proof — spleen and
+skeletal muscle have huge blood flow and almost never harbour metastases            ⭐
+Mirels 4–12: site 1/2/3 · pain 1/2/3 · lytic 1/2/3 · size <⅓/⅓–⅔/>⅔. ≥9 fix · 8 consider · ≤7
+radiotherapy.   ⚠️   Derived for METASTASES — NOT validated in myeloma (all lesions lytic, doesn't
+capture diffuse osteopenia, myeloma is chemo/radiosensitive). Long bones only — spine use SINS,
+periacetabular use Harrington. Bone scan is NEGATIVE in myeloma
+Schwannoma ECCENTRIC → shell out, preserve nerve. Neurofibroma CENTRAL → sacrifice and graft.
+Target sign, split fat, nerve continuity. Plexiform = NF1, ~10% MPNST. MPNST signs: >5 cm, rapid
+growth, new pain, loss of target sign, high SUV
+Amputation energy cost — SPLIT: Syme 15% · BKA 25%/40% · through-knee 40% · AKA 68%/100% ·
+bilateral AKA ~200%      ⭐   · BKA 12–15 cm below joint line, <8 cm no lever · bevel 30–45°, fibula 1–2 cm
+shorter · LEAP: SIP 12.6 vs 11.8 (p=0.53) · insensate foot NOT an indication — only 1 of 29 still
+insensate at 2 yrs
+
+
+
+4N · EX-FIX SAFE ZONES
+
+Proximal tibia below 2 cm from plateau (DeCoster: capsule 4–14 mm, safe >14 mm) · tibial shaft
+anteromedial, ~20° to sagittal    ⭐   · distal tibia >12.2 mm above plafond (Vora) · distal tibiofibular joint
+communicates with the ankle in 100%, up to 20.6 mm — never transfix · femur anterolateral/lateral, >8–
+10 cm above the superior pole of the patella · convert-to-nail pins into the PROXIMAL THIRD
+Pin diameter ≤30% of bone diameter · predrill, low speed, irrigate · commonest cause of loosening =
+THERMAL NECROSIS → RING SEQUESTRUM                ⭐
+4O · TRIAL CARDS
+
+HORIZON-RFT zoledronic within 90 days — new fracture 8.6 vs 13.9%, mortality 9.6 vs 13.3% (28%
+reduction)
+FOCUS liberal 10 vs restrictive 8 — 35.2 vs 34.7%, no difference → transfuse at 8
+DATA-Switch denosumab→teriparatide LOSES bone
+Patchell MESCC — ambulatory 84 vs 57%, 122 vs 13 days
+STASCIS CERVICAL ONLY, <24 h, 19.8 vs 8.8% improving ≥2 AIS grades
+SPORT stenosis crossover 67%/43%
+HEALTH THA vs hemi — secondary procedure 7.9 vs 8.3%, dislocation 4.7 vs 2.4%
+Godina cover within 72 h → infection 1.5%, flap failure 0.75%
+Haynes WHO checklist death 1.5→0.8%, complications 11→7%; Urbach 2014 failed to replicate
+
+
+
+4P · WORDS THAT GARBLE WHEN DICTATED — TYPE THESE
+
+Gurd and Wilson · Whitesides · Schizas · Tetreault · Glattes · Lewinnek · Kozinn and Scott · AO-EBJIS ·
+Tsukayama · Paprosky · Purtscher · Winquist · Meyerding · Wiltse-Newman · Anderson-D'Alonzo ·
+Rajasekaran · idarucizumab · andexanet alfa · Böhler · Gissane · Drennan · Ranawat · Bilsky · Dubousset ·
+Mehta · Harrington · DeCoster · Nayagam · Lenke · Metsemakers · Willenegger · Pape · Behjati · Schöttle
+
+
+
+
+PART 5 · THE LAST SIX LINES — READ, CLOSE, GO
+
+  1   COUNT THE VERBS BEFORE YOU SPEAK. Two verbs, two answers.
+  2   ONE number, ONE paper, ONE controversy — then STOP.
+      Shape: decision → mechanism → number → trade-off → restate.
+  3   READ THE STEM before reaching for a framework.
+  4   NEVER LEAVE A HEADING EMPTY. Two words under "Complications"
+      beats a beautiful paragraph on pathology.
+  5   A SENSIBLE RANGE SCORES. A blank scores nothing. A confidently
+      wrong precise number costs you the rest of the answer.
+  6   If you don't know it — say what you WOULD do, and who you'd ask.
+      "I'd discuss with the MDT" is an answer, not an admission.
+
+
+   Your profile: reasoning and definitions 4–5. Named attributions and numbers 2–3.
+   Parts 1, 2 and 3 of this sheet ARE your weak half. You have rehearsed the rest for months.
+
+   Go and do it.
+

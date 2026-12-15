@@ -6,6 +6,8 @@ Copy this file into your own Claude Project, or keep it in your fork. Your AI up
 
 **Next topic:** highest-★ row that is not ✅.
 
+**Last feedback sent to the bank:** _(date)_ — your AI reminds you weekly and drafts it for you.
+
 | Topic | ★ | Status | Best score | Last drilled | Review due | Gaps |
 |---|---|---|---|---|---|---|
 | A2 Open fracture | 20 | ⬜ | | | | |

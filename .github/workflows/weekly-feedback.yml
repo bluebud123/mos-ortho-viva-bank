@@ -1,0 +1,28 @@
+name: Weekly feedback thread
+on:
+  schedule:
+    - cron: "3 1 * * 1"   # Monday 09:03 Malaysia time
+  workflow_dispatch:
+permissions:
+  issues: write
+jobs:
+  thread:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Open this week's feedback thread
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          WEEK=$(date +%G-W%V)
+          gh issue list -R "$REPO" --state open --search "Weekly feedback in:title" --json number --jq '.[].number' | while read n; do gh issue close "$n" -R "$REPO" --comment "Closed — see this week's thread."; done
+          gh issue create -R "$REPO" --title "Weekly feedback — $WEEK" --body "What did you find this week? Reply with any of:
+
+          - an error or outdated number (with the source)
+          - a gold answer that could be better
+          - a past-year question that's missing
+          - a study tip that worked
+
+          Short is fine. Ask your AI: *\"Draft this week's feedback for the MOS bank from our sessions.\"* Bigger items: use the [issue templates](https://github.com/$REPO/issues/new/choose).
+
+          **Watch** this repo (Watch → Custom → Issues) to get this thread every Monday."

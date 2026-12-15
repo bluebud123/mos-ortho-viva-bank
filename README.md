@@ -10,6 +10,7 @@ A shared bank of past-year viva questions, model answers and senior notes for th
 |---|---|
 | [`pastyear/by-lecturer/`](pastyear/by-lecturer/) | **Complete view.** Every recalled question, grouped by the examiner who asked it (~80 examiners), plus the USM Q&A by team and the surgical-viva operative steps |
 | [`pastyear/high-yield/`](pastyear/high-yield/) | **Highest-yield view.** The same questions regrouped into 74 topics, ranked by how many examiners ask each |
+| [`gold-answers/final-run-oct-2026/`](gold-answers/final-run-oct-2026/) | **Latest.** Final-run numbers sheet, exam-morning sheet, basic-science gap sheet, long-case cards |
 | [`gold-answers/`](gold-answers/) | Model answers in a consistent format: framing → numbered points with key numbers → "therefore" → traps |
 | [`sources/sheena/`](sources/sheena/) | A senior's high-yield notes, nine subspecialties, with Malaysian context |
 | [`sources/mnmk/`](sources/mnmk/) | MNMK — the comprehensive foundation (IIUM) |
@@ -17,6 +18,7 @@ A shared bank of past-year viva questions, model answers and senior notes for th
 | [`errata.md`](errata.md) | Known errors in all of the above, with corrections |
 | [`evidence-register.md`](evidence-register.md) | Which topics are verified and when they're due for re-checking |
 | [`progress/progress-template.md`](progress/progress-template.md) | Your personal tracker: all 74 topics, weak-list, session log. Copy it; your AI updates it |
+| [`STUDY-TIPS.md`](STUDY-TIPS.md) | **Read this first.** 22 habits for studying with AI, learned from a full exam run |
 | [`AGENTS.md`](AGENTS.md) | Instructions any AI reads to act as a strict examiner |
 
 ## Where to spend your time

@@ -4,6 +4,7 @@ Model viva answers. Format: framing sentence → numbered points with key number
 
 | File | Covers |
 |---|---|
+| **`final-run-oct-2026/`** | **Latest — use first.** Numbers sheet, exam-morning sheet, basic-science gap sheet, long-case cards |
 | `vol1-spine-chris-chiu-kwan.md` | Spine (Prof Chris), early-onset scoliosis (Prof Chiu), first-principles questions (Prof Kwan), surgical approaches |
 | `vol2-principles-arthroplasty-oncology.md` | Universal principles (CMR, open fracture, ex-fix, lag screw, plating, healing, graft, cement, tourniquet, VTE, compartment syndrome, nerve and tendon, flaps, amputation), arthroplasty, oncology, rapid reference for other subspecialties |
 | `vol3-hand-paeds-sports.md` | Hand and upper limb, paediatrics, sports |

@@ -1,0 +1,562 @@
+🧪     BAQ GAP SHEET — BASIC SCIENCE NOT IN YOUR
+NUMBERS SHEET
+
+Mon 26 Oct · the domains your fact sheet doesn't cover
+
+   Your numbers sheet is trauma/spine/arthroplasty/sports/onc. This fills the metabolic, cellular and
+   physiological half.
+
+
+
+
+1 · RANK / RANKL / OPG — THE AXIS                       ⭐⭐
+ OSTEOBLAST (and stromal cell) secretes BOTH:
+     RANKL     → binds RANK on osteoclast precursor → DIFFERENTIATION,
+                fusion, activation, survival → RESORPTION ↑
+     OPG       → DECOY receptor, soaks up RANKL → RESORPTION ↓
+
+ THE RATIO RANKL : OPG DETERMINES BONE TURNOVER.
+
+
+
+  Driver                                 Effect
+
+
+  PTH (intermittent)                     ↑ bone formation → anabolic (teriparatide)
+
+  PTH (continuous)                       ↑ RANKL → resorption
+
+  Vitamin D (1,25), IL-1, IL-6, TNF-α,
+                                         ↑ RANKL → resorption
+  PGE₂, glucocorticoids
+
+
+                                         ↑ OPG, ↓ RANKL → protective. Loss at menopause = ↑RANKL =
+  Oestrogen
+                                         the mechanism of postmenopausal osteoporosis
+
+
+  DENOSUMAB                              Human monoclonal antibody against RANKL — a man-made OPG
+
+
+
+Also: M-CSF is the other essential osteoclast factor (binds c-fms). Osteoclast = haematopoietic,
+monocyte-macrophage lineage. Osteoblast = mesenchymal stem cell lineage.
+Osteoclast resorption tools: carbonic anhydrase II (acid) + cathepsin K (collagen), in the sealed
+Howship's lacuna via the ruffled border, sealed by αvβ3 integrin.
+CA2 deficiency → osteopetrosis with renal tubular acidosis.
+
+WNT / SCLEROSTIN       ⭐
+Wnt–β-catenin (LRP5/6) DRIVES osteoblast formation. SCLEROSTIN (from OSTEOCYTES, gene SOST)
+INHIBITS Wnt → less bone.
+Romosozumab = anti-sclerostin. LRP5 loss-of-function → osteoporosis-pseudoglioma; gain-of-
+function → high bone mass.
+The osteocyte is the mechanosensor — 90–95% of bone cells, and the source of sclerostin and FGF-23.
+
+
+
+
+2 · INFLAMMATION              ⭐
+FIVE CARDINAL SIGNS: rubor (redness) · calor (heat) · tumor (swelling) · dolor (pain) · functio laesa
+(loss of function — Virchow added the fifth).
+
+ACUTE — minutes to days
+
+    Vascular: transient vasoconstriction → vasodilatation (histamine, NO, PGs) → ↑ permeability →
+    exudate → stasis
+
+    Cellular: margination → rolling (SELECTINS) → firm adhesion (INTEGRINS–ICAM) → diapedesis →
+    chemotaxis (C5a, LTB4, IL-8, bacterial peptides) → phagocytosis
+
+    Dominant cell: NEUTROPHIL (first 24 h), then MACROPHAGE (24–48 h onward)
+
+    Mediators: histamine, serotonin · prostaglandins and leukotrienes (arachidonic acid) · cytokines IL-
+    1, IL-6, TNF-α · complement C3a, C5a (anaphylatoxins), C5a chemotaxis, C3b opsonin, C5b-9 MAC ·
+    bradykinin (pain) · NO · PAF
+
+ARACHIDONIC ACID PATHWAY           ⭐
+   Phospholipid —(phospholipase A₂)→ ARACHIDONIC ACID
+   → COX-1/COX-2 → prostaglandins, thromboxane (blocked by NSAIDs; steroids block phospholipase
+   A₂, so they block BOTH arms)
+   → 5-lipoxygenase → LEUKOTRIENES
+   COX-1 constitutive (gastric mucosa, platelets — TXA₂). COX-2 inducible (inflammation). Aspirin
+   IRREVERSIBLY acetylates COX — hence 7–10 days for platelet recovery.
+
+CHRONIC: macrophages, lymphocytes, plasma cells, giant cells; granuloma = epithelioid histiocytes +
+giant cells (TB, sarcoid, foreign body).
+ACUTE PHASE: IL-6 drives CRP from the liver. CRP peaks ~48 h, half-life 19 h, normalises ~3 weeks.
+ESR peaks later, normalises ~3 months. (That's why CRP is the post-op marker.)
+
+
+
+
+3 · CALCIUM / PTH / VITAMIN D                   ⭐
+  LOW CALCIUM → PTH ↑ →        ① BONE: resorption (via RANKL)
+                              ② KIDNEY: ↑ Ca reabsorption (DCT),
+                                       ↓ phosphate reabsorption (PCT)
+                                       ↑ 1-α-hydroxylase
+                              ③ GUT (indirect, via 1,25-vit D): ↑ Ca absorption
+ → SERUM Ca ↑, SERUM PHOSPHATE ↓
+ CALCITONIN (parafollicular C cells) = the opposite; minor in humans
+
+
+VITAMIN D PATHWAY      ⭐
+  Skin 7-dehydrocholesterol —UVB→ cholecalciferol (D3) → LIVER 25-hydroxylase → 25-OH-D
+  (calcidiol — THE ONE YOU MEASURE) → KIDNEY 1-α-hydroxylase → 1,25-(OH)₂-D (CALCITRIOL —
+  THE ACTIVE ONE)
+  1-α-hydroxylase is stimulated by PTH and low phosphate; inhibited by FGF-23.
+  FGF-23 comes from OSTEOCYTES: ↓ phosphate reabsorption and ↓ calcitriol → phosphaturia.
+
+
+
+
+4 · THE METABOLIC BONE DISEASE TABLE                         ⭐⭐     (the single highest-
+yield BAQ table)
+
+ Condition                       Ca    PO₄     ALP       PTH             Key point
+
+
+                                                                         ALL NORMAL — that's the
+ Osteoporosis                    N     N       N         N
+                                                                         diagnosis
+
+
+                                 ↓
+ Osteomalacia / rickets (vit D                                           Secondary
+                                 or    ↓       ↑↑        ↑
+ deficiency)                                                             hyperparathyroidism
+                                 N
+
+
+ Primary hyperparathyroidism     ↑     ↓       ↑         ↑               Adenoma 85%
+
+
+ Secondary                       ↓                                       Phosphate HIGH — the
+ hyperparathyroidism (renal      or    ↑       ↑         ↑↑              discriminator vs vit D
+ failure)                        N                                       deficiency
+
+
+                                                                         Autonomous after long-
+ Tertiary hyperparathyroidism    ↑     ↑       ↑         ↑↑↑
+                                                                         standing secondary
+
+
+                                                                         Isolated ALP rise with
+ Paget's disease                 N     N       ↑↑↑       N
+                                                                         normal Ca/PO₄
+
+
+ Hypoparathyroidism              ↓     ↑       N         ↓               Post-thyroidectomy
+
+
+                                                                         End-organ resistance;
+ Pseudohypoparathyroidism        ↓     ↑       N         ↑               Albright — short 4th/5th
+                                                                         metacarpals
+
+
+ Osteopetrosis                   N     N       N         N               Osteoclast failure
+  Condition                        Ca      PO₄      ALP         PTH                Key point
+
+
+                                                                                   Normal calcium, normal
+  X-linked hypophosphataemic
+                                   N       ↓↓       ↑           N                  PTH — vitamin D will NOT
+  rickets (PHEX)
+                                                                                   fix it
+
+
+                                                                                   Mixed osteomalacia +
+  Renal osteodystrophy             ↓       ↑        ↑           ↑↑
+                                                                                   osteitis fibrosa
+
+
+                                                                ↓                  PTH suppressed = the
+  Malignancy (PTHrP)               ↑       ↓        ↑
+                                                                (suppressed)       giveaway
+
+
+
+   ⭐   The two discriminators to say out loud:
+   "Osteoporosis has normal biochemistry. Osteomalacia does not."
+   "Low phosphate = vitamin D deficiency or XLH. HIGH phosphate = renal failure."
+
+
+
+
+5 · RICKETS AND OSTEOMALACIA                         ⭐
+Same disease, different skeleton: RICKETS = the growing child (physis involved). OSTEOMALACIA =
+the adult (no physis).
+Defect: FAILURE OF MINERALISATION of osteoid → excess unmineralised osteoid.
+
+Histology: widened osteoid seams, >15 µm thick, >25% of surface — on undecalcified tetracycline-
+labelled biopsy.
+Radiographs — CHILD: widened, cupped, frayed physis with splaying · metaphyseal irregularity · genu
+varum/valgum · rachitic rosary (costochondral) · Harrison's sulcus · frontal bossing · delayed fontanelle
+closure · the physis is where you look.
+Radiographs — ADULT: LOOSER'S ZONES (pseudofractures / Milkman lines) — perpendicular to the
+cortex, on the compression side: medial femoral neck, pubic rami, scapula, ribs. Protrusio.
+
+Causes — classify them, that's the mark:
+
+
+  Type                           Causes
+
+
+  Vitamin D deficient            Dietary, lack of sunlight, malabsorption (coeliac, bariatric), anticonvulsants
+  (commonest)                    (↑ P450 breakdown), liver disease
+
+
+                                 Type I — 1-α-hydroxylase deficiency (responds to calcitriol) · Type II —
+  Vitamin D dependent
+                                 receptor defect (alopecia, high calcitriol, resistant)
+
+
+                                 XLH — PHEX, X-linked DOMINANT, commonest heritable rickets. Normal
+  Phosphate-related
+                                 Ca, normal PTH, LOW phosphate · Tumour-induced osteomalacia (FGF-23
+  (hypophosphataemic)
+                                 from a mesenchymal tumour) · Fanconi
+  Type                            Causes
+
+
+  Renal                           Renal osteodystrophy — CKD, ↓1-α-hydroxylation, phosphate retention
+
+
+  Hypophosphatasia                ALP gene (TNSALP) — ALP is LOW, not high. The one exception.
+
+
+
+Treatment: nutritional → vitamin D + calcium. XLH → oral phosphate + CALCITRIOL (not plain vitamin
+D), or BUROSUMAB (anti-FGF-23).
+⭐   Correct the biochemistry BEFORE osteotomy — otherwise the deformity recurs.
+
+
+
+
+6 · THYROID, PARATHYROID AND STEROID EFFECTS                                   ⭐
+HYPERTHYROIDISM (he asked specifically)
+
+    Thyroid hormone ↑ BOTH formation and resorption, but resorption more — net BONE LOSS.
+
+    Shortens the remodelling cycle (normally ~4–6 months) to ~2–3 months, so more bone is lost per
+    cycle.
+
+    Causes high-turnover OSTEOPOROSIS; a recognised secondary cause. Ca may be mildly ↑, ALP
+    ↑.
+    Thyrotoxic periodic paralysis; proximal myopathy.
+
+    Over-replacement with thyroxine does the same thing — ask about the TSH in any osteoporotic
+    patient.
+
+    HYPOthyroidism in a child: delayed skeletal maturation, epiphyseal dysgenesis, short stature;
+    associated with SUFE.
+
+GLUCOCORTICOIDS      ⭐   — the commonest cause of secondary osteoporosis
+
+    ↓ osteoblast number and function · ↑ osteoblast and osteocyte APOPTOSIS · ↑ RANKL and ↓
+    OPG · ↓ gut calcium absorption · ↑ urinary calcium · hypogonadism.
+    Bone loss is FASTEST in the first 3–6 months; TRABECULAR bone first (spine, ribs). Risk at ≥7.5 mg
+    prednisolone/day for ≥3 months. Also causes AVN.
+
+HYPERPARATHYROIDISM — the skeletal signs         ⭐
+OSTEITIS FIBROSA CYSTICA · BROWN TUMOURS (osteoclast-rich, haemosiderin — looks like giant cell
+tumour histologically; the calcium tells you which) · SUBPERIOSTEAL RESORPTION on the RADIAL side
+of the middle phalanx of the index and middle finger — the classic sign · terminal tuft resorption · "salt
+and pepper" skull · chondrocalcinosis · "rugger jersey spine" in SECONDARY/renal.
+
+
+
+
+7 · PAGET'S DISEASE             ⭐
+Disordered, excessive, chaotic bone remodelling. Osteoclast is the primary abnormal cell (possible
+paramyxovirus inclusion bodies). SQSTM1/p62 mutation in familial disease.
+Three phases: ① LYTIC (osteoclastic — "osteoporosis circumscripta" in skull, flame/blade-of-grass
+front in long bone) → ② MIXED → ③ BLASTIC/sclerotic.
+Histology: MOSAIC pattern of irregular cement lines — pathognomonic.
+Biochemistry: ALP ↑↑↑, calcium and phosphate NORMAL (calcium rises only with immobilisation or
+fracture).
+Bone scan is the most sensitive for extent; radiographs for diagnosis.
+Complications: pain · bowing (sabre tibia), coxa vara · pathological "chalk-stick" transverse fracture ·
+secondary OA · high-output cardiac failure · deafness (CN VIII), cranial neuropathies, spinal stenosis ·
+MALIGNANT TRANSFORMATION <1% — usually OSTEOSARCOMA, and the prognosis is dire.
+Treatment: BISPHOSPHONATES — zoledronic acid is first line. Before arthroplasty or osteotomy in
+active Paget's, pre-treat to reduce vascularity and bleeding.
+
+
+
+
+8 · FRACTURE HEALING                 ⭐
+PRIMARY (direct) — absolute stability, strain <2%. NO callus. CUTTING CONES cross the fracture;
+contact healing (gap <0.01 mm) or gap healing (<1 mm, lamellar bone laid perpendicular then
+remodelled). This is what a compression plate achieves.
+SECONDARY (indirect) — relative stability, strain 2–10%. CALLUS. This is nails, ex-fix, casts, bridge
+plating.
+
+PERREN'S STRAIN THEORY       ⭐   : strain = change in length ÷ original length.
+
+   Granulation tissue tolerates 100% · cartilage 10% · lamellar bone 2%.
+   A tissue cannot form in a gap whose strain exceeds its tolerance. This is why a multifragmentary
+   fracture heals with callus and a simple one needs absolute stability — many small gaps share the
+   motion and lower the strain at each.
+
+FOUR STAGES: ① HAEMATOMA/inflammation (0–7 d, cytokines IL-1/IL-6, TNF-α, BMPs) → ② SOFT
+CALLUS (fibrocartilage, ~2–3 wks) → ③ HARD CALLUS (endochondral ossification, woven bone, 6–12
+wks) → ④ REMODELLING (Wolff's law, months–years).
+
+BONE GRAFT PROPERTIES        ⭐
+                                          Osteogenic     Osteoconductive      Osteoinductive   Structural
+
+
+  Autograft (cancellous)                  ✅              ✅                    ✅                ✗
+
+  Autograft (cortical)                    limited        ✅                    limited          ✅
+  Allograft (fresh-frozen)                ✗              ✅                    limited          ✅
+  DBM                                     ✗              ✅                    ✅                ✗
+                                            Osteogenic      Osteoconductive      Osteoinductive   Structural
+
+
+  Ceramics (HA, TCP)                        ✗               ✅                    ✗                limited
+
+
+  BMA concentrate                           ✅               ✗                    ✗                ✗
+
+  BMP-2 / BMP-7                             ✗               ✗                    ✅✅               ✗
+
+  Autograft is the only one with all
+  three. BMPs are TGF-β superfamily.
+  BMP-2 and BMP-7 (OP-1) are the
+  osteoinductive ones; BMP-3 is
+  INHIBITORY.
+
+
+  Creeping substitution — cancellous
+  graft is revascularised and
+  remodelled from the outside in;
+  cortical graft is resorbed first then
+  replaced, so it is WEAKEST at 6
+  weeks to 6 months.
+
+
+
+
+9 · COLLAGEN AND CARTILAGE                         ⭐
+  Type         Where
+
+
+  I            BONE, tendon, ligament, meniscus (outer), skin, annulus fibrosus. OI
+
+
+  II           HYALINE CARTILAGE, nucleus pulposus, vitreous. SED, Kniest, Stickler
+
+
+  III          Granulation tissue, early healing, blood vessels. Vascular EDS (COL3A1)
+
+
+  IV           Basement membrane. Alport
+
+
+  V            With type I; classical EDS
+
+
+  IX, XI       Minor cartilage collagens — MED
+
+
+  X            HYPERTROPHIC ZONE of the physis      ⭐    — Schmid metaphyseal dysplasia
+
+
+
+ARTICULAR CARTILAGE — composition by WET weight: water 65–80% · collagen 10–20% (95% type II)
+· proteoglycan 10–15% · chondrocytes <5%. Aneural, avascular, alymphatic — nutrition by diffusion.
+Four zones: ① SUPERFICIAL/tangential (collagen PARALLEL, highest water, flattened cells, resists
+shear — the first to go in OA) ② MIDDLE/transitional (oblique) ③ DEEP/radial (PERPENDICULAR,
+largest cells, highest proteoglycan, highest compressive strength) ④ CALCIFIED (below the
+TIDEMARK).
+Proteoglycan = AGGRECAN on a hyaluronic acid backbone via link protein; GAGs are chondroitin and
+keratan sulphate — the fixed negative charge draws water and gives compressive stiffness.
+
+OA BIOCHEMISTRY      ⭐   — know the direction of each:
+
+   WATER CONTENT ↑ (not down — the classic trap) · PROTEOGLYCAN ↓ · chondroitin sulphate ↓,
+   keratan sulphate ↑ · collagen type unchanged but network disorganised · MMPs and aggrecanase
+   (ADAMTS) ↑, driven by IL-1 and TNF-α · modulus ↓, permeability ↑.
+
+PHYSIS ZONES: reserve/resting → PROLIFERATIVE (longitudinal growth, columns — the only zone that
+divides) → HYPERTROPHIC (widest, weakest — where SH fractures go, subdivided into maturation,
+degeneration, provisional calcification) → metaphysis (primary spongiosa).
+Diseases by zone: achondroplasia — PROLIFERATIVE. SUFE, rickets, SH fractures, MHE —
+HYPERTROPHIC. Gaucher, Kniest — reserve.
+
+
+
+
+10 · MISCELLANEOUS HIGH-YIELD
+
+MUSCLE: Type I = slow, oxidative, red, fatigue-resistant (endurance). Type II = fast, glycolytic, white
+(power). Immobilisation causes type I atrophy first. Eccentric contraction generates the most force and
+causes most DOMS.
+NERVE conduction: myelinated = saltatory. A-alpha motor/proprioception fastest; C fibres
+unmyelinated, slow pain.
+TOURNIQUET palsy is PRESSURE on large myelinated fibres, not ischaemia.
+
+BIOMECHANICS: Stress = force/area · strain = ΔL/L · Young's modulus = stress/strain (stiffness). Area
+under the curve = TOUGHNESS; yield point = where plastic deformation begins.
+Stiffness of a cylinder ∝ r⁴ (bending) — so a slightly bigger nail is much stiffer. Plate bending stiffness
+∝ thickness³. Cortical bone is ANISOTROPIC and VISCOELASTIC (stiffer at higher strain rate — hence
+more comminution at high energy).
+Modulus order: ceramic/alumina > CoCr > stainless steel > titanium > cortical bone > PMMA >
+polyethylene > cancellous bone.
+Titanium has the modulus closest to bone (less stress shielding) and is the most biocompatible; CoCr
+is hardest, best for bearings.
+PMMA: exothermic polymerisation, strongest in COMPRESSION, weakest in tension/shear. It is a
+GROUT, not a glue.
+
+STATISTICS: Type I error (α) = false positive = you found an effect that isn't there. Type II (β) = false
+negative. Power = 1 − β, conventionally 80%. Sensitivity = rule OUT (SnNOut) · specificity = rule IN
+(SpPIn). PPV and NPV depend on PREVALENCE; sensitivity and specificity do not.
+
+PAEDIATRIC quick facts from the question bank:
+Kocher (septic hip): non-weight-bearing · fever >38.5 · WBC >12,000 · ESR >40. 4/4 = 99%, 3/4 = 93%.
+(CRP >20 is the added fifth.)
+Brachial plexus birth palsy — Erb's C5–6 (waiter's tip), Klumpke C8–T1 (claw). >80% are upper.
+Recovery of elbow flexion by 3 months predicts full recovery.
+Blount's: lateral thrust + positive "cover-up" test; standing full-length films; physiological varus corrects
+by age 2; Drennan MDA >16°.
+Lateral condyle: <2 mm non-op, >2 mm ORIF; lateral spurring is common and does NOT affect final
+ROM.
+Radial neck: <30° immobilise · >30° closed reduction · >30° residual → percutaneous (Metaizeau) ·
+then open.
+Sickle cell TRAIT — exertional sickling collapse: rest, hydration, OXYGEN.
+
+
+
+
+   THE FIVE GAP-SHEET LINES
+
+   1. RANKL resorbs, OPG blocks it, oestrogen raises OPG. Denosumab is a man-made OPG.
+   2. Osteoporosis has NORMAL biochemistry. Osteomalacia does not.
+   3. LOW phosphate = vitamin D deficiency or XLH. HIGH phosphate = renal failure.
+   4. Paget's: ALP sky-high, calcium and phosphate normal, mosaic cement lines.
+   5. In OA the water content goes UP and the proteoglycan goes DOWN.
+
+
+
+
+11 · INHERITANCE                   ⭐⭐          — the pattern table
+
+The rules, fast
+
+  Pattern                 Rule                                       Clues
+
+
+                          One copy enough. Vertical — every          Variable expressivity, incomplete
+  AUTOSOMAL
+                          generation. Male = female. Male-to-        penetrance, anticipation, high NEW-
+  DOMINANT
+                          male transmission POSSIBLE                 MUTATION rate
+
+
+                          Two copies needed. Horizontal —
+  AUTOSOMAL                                                          CONSANGUINITY. Usually ENZYME
+                          siblings affected, parents unaffected
+  RECESSIVE                                                          DEFECTS (storage, metabolic)
+                          carriers. 25% recurrence
+
+
+                          Males affected, females carriers. NO
+  X-LINKED
+                          male-to-male. Affected father → ALL        Maternal uncles affected
+  RECESSIVE
+                          daughters carriers
+
+
+                          Affected father → ALL daughters
+  X-LINKED
+                          affected, NO sons. Females often           Some lethal in males
+  DOMINANT
+                          milder
+ Pattern                Rule                                         Clues
+
+
+                        MATERNAL ONLY. Affected mother →
+ MITOCHONDRIAL                                                       Heteroplasmy
+                        ALL children. Affected father → NONE
+
+
+ SPORADIC / de          No family history. New mutation —
+ novo                   paternal age effect in AD conditions
+
+
+
+
+The orthopaedic lists
+
+AUTOSOMAL DOMINANT (the long list — most skeletal dysplasias)
+
+  Achondroplasia (FGFR3) · hypochondroplasia · thanatophoric · Apert/Crouzon/Pfeiffer (FGFR2) ·
+  OSTEOGENESIS IMPERFECTA types I–IV (COL1A1/2) · MARFAN (FBN1) · classical and vascular
+  EHLERS–DANLOS · PSEUDOACHONDROPLASIA and MED (COMP) · SED congenita, Kniest, Stickler
+  (COL2A1) · CLEIDOCRANIAL DYSPLASIA (RUNX2) · MULTIPLE HEREDITARY EXOSTOSES
+  (EXT1/EXT2) · NF1 · NF2 · FAP/GARDNER (APC) · Li–Fraumeni (TP53) · hereditary retinoblastoma
+  (RB1) · FOP (ACVR1) · CMT1A (PMP22 dup) · nail–patella · Charcot–Marie–Tooth (most) ·
+  hereditary multiple osteochondromatosis · fibrous dysplasia is NOT inherited (somatic mosaic
+  GNAS)
+
+AUTOSOMAL RECESSIVE
+
+  DIASTROPHIC DYSPLASIA (SLC26A2) · most OSTEOPETROSIS (malignant infantile,
+  CLCN7/TCIRG1; CA2 deficiency) · HYPOPHOSPHATASIA (perinatal/infantile) ·
+  mucopolysaccharidoses EXCEPT Hunter · Gaucher · alkaptonuria/OCHRONOSIS · Friedreich ataxia
+  (FXN) · sickle cell · Werner, Bloom, ROTHMUND–THOMSON (RECQL4) · spinal muscular atrophy
+  (SMN1) · Ellis–van Creveld · OI types VII–VIII and most recessive forms
+
+X-LINKED RECESSIVE
+
+  DUCHENNE and BECKER (dystrophin, Xp21) · HAEMOPHILIA A and B · HUNTER syndrome (MPS II
+  — the ONLY X-linked MPS) · Menkes · G6PD
+
+X-LINKED DOMINANT    ⭐   (short list — learn it, it's a cheap question)
+
+  X-LINKED HYPOPHOSPHATAEMIC RICKETS (PHEX) — the classic orthopaedic one · Rett syndrome
+  · incontinentia pigmenti · Alport (most)
+
+SPORADIC / SOMATIC MOSAIC (not inherited at all — important negatives)       ⭐
+  FIBROUS DYSPLASIA and McCUNE–ALBRIGHT (GNAS — post-zygotic mosaic; if it were germline it
+  would be lethal) · OLLIER and MAFFUCCI (IDH1/IDH2 mosaic) · most OSTEOSARCOMA and EWING
+  (somatic, NOT heritable) · Proteus (AKT1) · Klippel–Trénaunay · most Blount's, SUFE, DDH,
+  idiopathic scoliosis (MULTIFACTORIAL/polygenic)
+
+TRINUCLEOTIDE REPEAT
+ Friedreich ataxia (GAA, AR) · myotonic dystrophy (CTG, AD, anticipation) · Huntington (CAG, AD)
+
+
+
+The numbers to quote
+
+
+ Achondroplasia     ~80% are NEW mutations · paternal age effect · homozygous = lethal
+
+
+                    ~90% COL1A1/COL1A2. Type I mildest (quantitative, blue sclerae, normal stature) ·
+ OI                 type II lethal · type III most severe survivable (progressive deforming) · type IV
+                    moderate. Types V+ are non-collagen
+
+
+ Marfan             ~25% sporadic; Ghent criteria; FBN1
+
+
+ DMD                ~⅓ new mutations; Gower's sign, calf pseudohypertrophy; CK ↑↑
+
+
+ MHE                AD, ~1–5% lifetime chondrosarcoma risk; EXT1 worse than EXT2
+
+
+ NF1                AD, ~50% sporadic, 17q11.2; tibial pseudarthrosis, dystrophic scoliosis, MPNST ~10%
+
+
+
+ ⭐     The two traps:
+ ① Fibrous dysplasia / McCune–Albright is NOT inherited — it's a post-zygotic somatic mosaic
+ GNAS mutation. That mosaicism explains the patchy, unilateral distribution.
+ ② X-linked hypophosphataemic rickets is X-linked DOMINANT, not recessive — so affected fathers
+ pass it to ALL daughters and NO sons.
+
