@@ -10,6 +10,8 @@ The most refined material, built in the last two weeks before the 26 Oct 2026 si
 | `tkr-gold-answers.md` | TKR (★15): 24 drilled questions in spoken register, each with the line that scores, plus a carry sheet |
 | `amputation-gold-answers.md` | Level choice, BKA/AKA technique, stump, prosthetics, special amputations, mangled limb (LEAP, Bosse 2005) |
 | `bone-health-optimisation-gold.md` | Fragility fracture and pre-op bone health: seven-pillar topic answer plus five drilled questions |
+| `twenty-mark-skeletons.md` | Essay paper (20 marks): the universal answer skeleton, then 44 topics written to it — PJI (ICM 2018), polytrauma, FRI, non-union, VTE (MOH CPG), medicolegal/industry, nerve injury, tumours, paeds, spine trauma |
+| `molecular-genetics-translocations.md` | Translocations, point mutations, dysplasia genes — learnt tumour → test, with three viva scripts |
 | `long-case-cards/` | Long-case cards by family: one-breath presentation, discriminator, the three decisions, traps, the line that scores |
 
-**Still being added:** the remaining 17 long-case card families; the molecular genetics sheet; the twenty-mark skeletons.
+**Still being added:** the remaining 17 long-case card families.
