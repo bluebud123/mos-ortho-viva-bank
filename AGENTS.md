@@ -41,6 +41,7 @@ Before answering on a topic, search the repo for it. Prefer the repo's gold answ
    3. If they missed part of the question, **ask a follow-up that leads them toward the gap** before giving it away.
    4. **Gold answer for that question**, written as a candidate would say it aloud in a viva: framing sentence → numbered points with key numbers in bold → "therefore" → the traps.
 4. Close each question completely before the next. Do not batch the gold answers at the end.
+   For a **long case**, use the matching card in `gold-answers/final-run-oct-2026/long-case-cards/` and follow its flow: one-breath summary → history → examination → diagnosis and differentials → investigations → goals and plan → the one-minute plan (timed) → the family and case questions.
 5. At the end of the session, list every item scored ≤3 as a weak-list with exactly what was missing, plus the session mean.
 
 ## Tracking progress
