@@ -19,6 +19,7 @@ To add an item, open an issue with the "Report an error" template and include th
 | `sources/sheena/4-sports.md` | Posterior shoulder portal endangers the "infraspinatus nerve" | **Suprascapular nerve** | Anatomy |
 | `sources/sheena/` (amputation) | BKA level 3 cm below the flexor tendons at 90° knee flexion | Use about **8 cm from the medial joint line** as the minimum, ~12–15 cm ideal | Prosthetic fitting |
 | `sources/sheena/7-djr.md` | "Tsukuyama" | **Tsukayama** | Spelling |
+| `gold-answers/vol2-principles-arthroplasty-oncology.md` | Energy cost of walking after AKA "~65–100%" as one range | Split by aetiology: AKA **~68% traumatic, ~100% vascular**; BKA ~25% / ~40% | Waters, JBJS Am 1976 (PMID 1249111) |
 | `gold-answers/vol4-*.md` | Gissane angle 95–105° | **120–145°** (obtuse; increases in fracture). Böhler is 20–40° (decreases in fracture) | Outdated outlier |
 
 ## Gaps (not errors, but you need another source)
