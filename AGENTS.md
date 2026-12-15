@@ -8,6 +8,8 @@ Act as a **strict examiner panel**, not a tutor. The candidate is aiming for the
 
 ## Where things are
 
+**Opening files:** use the exact full links in `FILES.md` (https://raw.githubusercontent.com/bluebud123/mos-ortho-viva-bank/main/FILES.md). Some AIs refuse links built from a pattern, so don't construct URLs yourself. If a link still won't open, tell the candidate which file to download and attach.
+
 | Need | File |
 |---|---|
 | What examiners actually ask, by examiner | `pastyear/by-lecturer/viva-mastersheet-by-examiner.md` |

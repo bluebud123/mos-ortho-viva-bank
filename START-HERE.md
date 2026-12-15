@@ -16,7 +16,11 @@ STEP 1 — do this before anything else:
 Open these two links and tell me the first heading of each, to prove you read them:
 https://raw.githubusercontent.com/bluebud123/mos-ortho-viva-bank/main/AGENTS.md
 https://raw.githubusercontent.com/bluebud123/mos-ortho-viva-bank/main/errata.md
-Then follow AGENTS.md for the whole chat. errata.md overrides every other file. Open any other repo file the same way: https://raw.githubusercontent.com/bluebud123/mos-ortho-viva-bank/main/<path>
+Then follow AGENTS.md for the whole chat. errata.md overrides every other file.
+Open other files only by their exact links, never by building a link yourself:
+- Topic ranking: https://raw.githubusercontent.com/bluebud123/mos-ortho-viva-bank/main/pastyear/high-yield/topics-ranked.md
+- Progress template: https://raw.githubusercontent.com/bluebud123/mos-ortho-viva-bank/main/progress/progress-template.md
+- Every other file, with its link: https://raw.githubusercontent.com/bluebud123/mos-ortho-viva-bank/main/FILES.md
 
 ONLY if opening a link gives you an error: say so in one line, then tell me to open https://github.com/bluebud123/mos-ortho-viva-bank, tap Code → Download ZIP, unzip it, and attach AGENTS.md, errata.md, my-progress.md and today's topic file. Never pretend you have read a file you haven't.
 

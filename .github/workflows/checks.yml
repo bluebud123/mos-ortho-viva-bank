@@ -17,3 +17,5 @@ jobs:
           python-version: "3.12"
       - name: Patient-identifier and citation checks
         run: python scripts/check_repo.py
+      - name: FILES.md is up to date
+        run: python scripts/build_index.py --check
