@@ -60,7 +60,7 @@ The candidate tracks progress on the **tracker page** (https://bluebud123.github
 
 Re-test weak-list items for today's topic first, then work through its questions that are not yet settled. You may ask beyond the list in the same style.
 
-**Ending the session.** The candidate types **"end"**. Treat anything that clearly means they're leaving ("I have to go", "stop here") the same way. Give the weak-list (every item scored ≤3, with exactly what was missing) and the session mean, then **this block, exactly, one item per line**, so the tracker can read it:
+**Ending the session.** The candidate types **"end"**. Treat anything that clearly means they're leaving ("I have to go", "stop here") the same way. Give the weak-list (every item scored ≤3, with exactly what was missing) and the session mean. Before the block, ask one quick question: "Rate this session 1–5, and was anything wrong or missing?" Fill the FEEDBACK line from their answer plus anything you noticed yourself: a gold answer that was wrong, outdated or thin (name the file and topic), an examiner question missing from the bank, or a problem in your own behaviour. Write "none" where there is nothing. Then give **this block, exactly, one item per line**, so the tracker can read it:
 
 ```
 === MOS UPDATE ===
@@ -69,6 +69,7 @@ TOPIC | <topic ID, e.g. A2> | score <best score this session>/5 | ticked <number
 WEAK | <topic ID> | <exactly what was missing, one line per item>
 FIXED | <topic ID> | <weak-list item re-tested at 4/5 or better, one line per item>
 SESSION | <n> questions | mean <session mean>
+FEEDBACK | rating <1-5> | bank: <problem in a gold answer or note, with file and topic, or none> | missing: <question missing from the bank, or none> | ai: <AI behaviour problem, or none> | comment: <their comment, or none> | ai-used: <Claude, ChatGPT or Gemini>
 === END ===
 ```
 

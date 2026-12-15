@@ -255,7 +255,9 @@ TOPIC | ${t.id} | score <my best score this session>/5 | ticked <numbers of the 
 WEAK | ${t.id} | <exactly what was missing, one line per item>
 FIXED | <topic ID> | <weak-list item I re-tested at 4/5 or better, one line per item>
 SESSION | <number of questions> questions | mean <session mean>
-=== END ===`;
+FEEDBACK | rating <1-5> | bank: <problem in a gold answer or note, with file and topic, or none> | missing: <question missing from the bank, or none> | ai: <AI behaviour problem, or none> | comment: <their comment, or none> | ai-used: <Claude, ChatGPT or Gemini>
+=== END ===
+Before the block, ask me: "Rate this session 1–5, and was anything wrong or missing?" Fill FEEDBACK from my answer plus anything you noticed yourself (a wrong, outdated or thin gold answer with its file, a missing examiner question, or your own mistakes). Write "none" where there is nothing.`;
 }
 
 async function copyText(text, msgEl, ok){
@@ -272,7 +274,7 @@ document.getElementById("copyPrompt").onclick = async () => {
 };
 
 function parseUpdate(text){
-  const out = {date:null, topics:[], weak:[], fixed:[], session:null};
+  const out = {date:null, topics:[], weak:[], fixed:[], session:null, feedback:null};
   text.split(/\r?\n/).forEach(raw => {
     const line = raw.replace(/^[\s>*\-`•]+/, "").replace(/[`*]+$/,"").trim();
     const parts = line.split("|").map(s => s.trim());
@@ -287,6 +289,13 @@ function parseUpdate(text){
     }
     else if (tag === "WEAK" && BYID[(parts[1]||"").toUpperCase()] && parts.slice(2).join(" | ").trim()) out.weak.push({topic: parts[1].toUpperCase(), text: parts.slice(2).join(" | ")});
     else if (tag === "FIXED" && BYID[(parts[1]||"").toUpperCase()]) out.fixed.push({topic: parts[1].toUpperCase(), text: parts.slice(2).join(" | ")});
+    else if (tag === "FEEDBACK") {
+      const f = {};
+      parts.slice(1).forEach(x => { const m = x.match(/^(rating|bank|missing|ai-used|ai|comment)\s*:?\s*(.*)$/i); if (m) f[m[1].toLowerCase()] = m[2].trim(); });
+      const r = (f.rating || "").match(/[1-5]/); f.rating = r ? r[0] : "";
+      Object.keys(f).forEach(k => { if (/^(none|n\/a|-|<.*>)?$/i.test(f[k])) f[k] = ""; });
+      out.feedback = f;
+    }
     else if (tag === "SESSION") { const n = line.match(/(\d+)\s*question/i), m = line.match(/mean\s*:?\s*([0-5](?:\.\d+)?)/i); out.session = {n: n ? +n[1] : null, mean: m ? +m[1] : null}; }
   });
   return out;
@@ -315,7 +324,11 @@ document.getElementById("readPaste").onclick = () => {
   if (fixedN) lines.push(`${fixedN} weak-list item${fixedN>1?"s":""} re-tested and cleared`);
   if (u.session || u.topics.length) S.log.push({date, topics: u.topics.map(x => x.id), n: u.session ? u.session.n : null, mean: u.session ? u.session.mean : null});
   save(); box.value = ""; renderAll(); track("update-tracker");
-  msg.innerHTML = `<div class="msg">Updated.\n${lines.join("\n")}</div>`;
+  if (u.feedback && u.feedback.rating) track("rating-" + u.feedback.rating);
+  const url = feedbackUrl(u.topics[0] ? u.topics[0].id : "", u.feedback || {});
+  msg.innerHTML = `<div class="msg">Updated.\n${lines.join("\n")}</div>` +
+    `<div class="row" style="margin-top:10px"><a href="${url}" target="_blank" rel="noopener"><button class="pri" type="button">Send feedback (anonymous)</button></a></div>` +
+    `<p class="note">Opens a form your AI has filled in. Check it and tap Submit. It's how the bank gets fixed.</p>`;
 };
 
 document.getElementById("list").addEventListener("change", e => {
@@ -347,6 +360,18 @@ document.getElementById("restoreBtn").onclick = () => {
   } catch(e){ msg.innerHTML = `<div class="msg err">That doesn't look like a tracker backup. Copy the whole text, starting with MOS-TRACKER-BACKUP.</div>`; }
 };
 document.getElementById("reset").onclick = () => { if (confirm("Delete all your progress on this phone? Copy a backup first if you might want it back.")) { S = blank(); save(); renderAll(); } };
+
+const FORM = "https://docs.google.com/forms/d/e/1FAIpQLSdkZVt63dC35ix0Sw0NeuApfX-6yYa9zkE3LYbW84fPKV3UDg/viewform";
+const FIELDS = {topic: "2117283382", rating: "775720505", bank: "1350285424", missing: "206128197", ai: "62569385", comment: "2073318273", "ai-used": "1209391113"};
+function feedbackUrl(topicId, f){
+  const q = new URLSearchParams({usp: "pp_url"});
+  if (topicId && BYID[topicId]) q.set("entry." + FIELDS.topic, topicId + " " + BYID[topicId].name);
+  ["rating","bank","missing","ai","comment"].forEach(k => { if (f[k]) q.set("entry." + FIELDS[k], f[k]); });
+  const used = (f["ai-used"] || "").toLowerCase();
+  const opt = used.includes("gemini") ? "Gemini" : used.includes("claude") ? "Claude" : used.includes("chatgpt") || used.includes("gpt") ? "ChatGPT" : used ? "Other" : "";
+  if (opt) q.set("entry." + FIELDS["ai-used"], opt);
+  return FORM + "?" + q.toString();
+}
 
 function copyReport(){
   const drilled = TOPICS.filter(t => S.topics[t.id] && S.topics[t.id].last);

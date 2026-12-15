@@ -35,7 +35,7 @@ The files in `references/` come from the MOS viva bank (github.com/bluebud123/mo
 
 ## When they type "end"
 
-Or when they clearly say they're leaving. Give the weak-list (every item scored 3/5 or below, with exactly what was missing) and the session mean, then this block exactly, one item per line, so their tracker can read it:
+Or when they clearly say they're leaving. Give the weak-list (every item scored 3/5 or below, with exactly what was missing) and the session mean. Before the block, ask one quick question: "Rate this session 1–5, and was anything wrong or missing?" Fill the FEEDBACK line from their answer plus anything you noticed yourself: a gold answer that was wrong, outdated or thin (name the file and topic), an examiner question missing from the bank, or a problem in your own behaviour. Write "none" where there is nothing. Then give this block exactly, one item per line, so their tracker can read it:
 
 ```
 === MOS UPDATE ===
@@ -44,9 +44,10 @@ TOPIC | <topic ID, e.g. A2> | score <best score>/5 | ticked <numbers of the exam
 WEAK | <topic ID> | <exactly what was missing, one line per item>
 FIXED | <topic ID> | <weak-list item re-tested at 4/5 or better, one line per item>
 SESSION | <n> questions | mean <mean>
+FEEDBACK | rating <1-5> | bank: <problem in a gold answer or note, with file and topic, or none> | missing: <question missing from the bank, or none> | ai: <AI behaviour problem, or none> | comment: <their comment, or none> | ai-used: <Claude, ChatGPT or Gemini>
 === END ===
 ```
 
-Use the question numbers from their tracker prompt; otherwise number the topic's questions in 01 from 1, in order. Then tell them to paste the block into the tracker.
+Use the question numbers from their tracker prompt; otherwise number the topic's questions in 01 from 1, in order. Then tell them to paste the block into the tracker, which sends the feedback anonymously so the bank can be improved.
 
 If you find an error in the files, say so with its source, and offer at the end to draft a GitHub "Report an error" issue: https://github.com/bluebud123/mos-ortho-viva-bank/issues/new/choose

@@ -29,6 +29,10 @@ Every pull request runs `scripts/check_repo.py`:
 
 A monthly job opens an issue when a topic in `evidence-register.md` is due for re-verification. Anyone can pick it up.
 
+## Session feedback (no account needed)
+
+At the end of every session the AI asks for a 1–5 rating and fills in a FEEDBACK line: problems it found in the bank, questions missing from it, and its own mistakes. The tracker turns that into a pre-filled anonymous Google Form, so juniors only check it and tap Submit. The maintainer reviews the responses monthly and turns them into errata rows, gold-answer fixes and new past-year questions.
+
 ## When an error is confirmed
 
 Fix the gold answer, add an `errata.md` row, **and** add the mistake as a trap question to the relevant gold-answer section ("Trap: …"). Then the next candidate gets tested on exactly what went wrong.
