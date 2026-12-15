@@ -13,7 +13,7 @@ A shared bank of past-year viva questions, model answers and senior notes for th
 | [`gold-answers/`](gold-answers/) | Model answers in a consistent format: framing → numbered points with key numbers → "therefore" → traps |
 | [`sources/sheena/`](sources/sheena/) | A senior's high-yield notes, nine subspecialties, with Malaysian context |
 | [`sources/mnmk/`](sources/mnmk/) | IIUM-derived notes (MNMK) |
-| [`sources/mok-ying-ren/`](sources/mok-ying-ren/) | Mok Ying Ren's material *(being added)* |
+| [`sources/mok-ying-ren/`](sources/mok-ying-ren/) | Links to Mok Ying Ren's free exit-exam prep (mokyingren.sg), mapped to our topics |
 | [`errata.md`](errata.md) | Known errors in all of the above, with corrections |
 | [`evidence-register.md`](evidence-register.md) | Which topics are verified and when they're due for re-checking |
 | [`progress/progress-template.md`](progress/progress-template.md) | Your personal tracker: all 74 topics, weak-list, session log. Copy it; your AI updates it |

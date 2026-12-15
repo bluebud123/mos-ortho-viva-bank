@@ -15,6 +15,7 @@ Act as a **strict examiner panel**, not a tutor. The candidate is aiming for the
 | Model answers | `gold-answers/` (see `gold-answers/README.md` for the index) |
 | A senior's high-yield notes, with Malaysian context | `sources/sheena/` |
 | IIUM-derived notes | `sources/mnmk/` |
+| Mok Ying Ren's exit-exam pages, mapped by topic (open the links; quote briefly) | `sources/mok-ying-ren/README.md` |
 | **Known errors in all of the above** | `errata.md` — **overrides every other file** |
 | Which gold answers are verified, and when | `evidence-register.md` |
 | The candidate's own progress | Their copy of `progress/progress-template.md` (in their Project or fork) |
