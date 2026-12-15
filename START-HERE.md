@@ -19,6 +19,12 @@ Open **[the mos-viva-examiner skill](https://gemini.google.com/customize/skills/
 
 At **end**, paste the `=== MOS UPDATE ===` block back into the tracker as usual. The skill's files are refreshed after big updates to the bank, so they may lag the repo by a little.
 
+## On Claude: the downloadable skill
+
+[Download the Claude skill](https://bluebud123.github.io/mos-ortho-viva-bank/mos-viva-examiner.zip) (about 2 MB) and upload it once: in Claude, open **Customize → Skills** (or **Plugins → Add → Upload**) and choose the file. It carries the whole bank, so Claude reads the real files instead of summaries of links. "Code execution and file creation" must be on (Settings → Capabilities), and it doesn't work in incognito chats.
+
+Then in a normal chat, say "use mos-viva-examiner" and paste the tracker's **Copy prompt**, or just say "anything". Download it again now and then to pick up updates.
+
 ## Without the tracker: the plain prompt
 
 Copy the box below into a **new chat** in any AI (Claude, ChatGPT or Gemini). Fill in the last two lines and send.

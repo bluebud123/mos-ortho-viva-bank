@@ -22,7 +22,9 @@ jobs:
         with:
           python-version: "3.12"
       - name: Build tracker
-        run: python scripts/build_tracker.py _site/index.html
+        run: |
+          python scripts/build_tracker.py _site/index.html
+          python scripts/build_skill_zip.py _site/mos-viva-examiner.zip
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
