@@ -1,14 +1,26 @@
 # My progress
 
-**How to use:** download this file and rename it `my-progress.md`. Attach it at the start of every AI session. When you type "end", the AI gives you the whole updated file back; save it over the old one. Keep it on your phone or Drive, not on GitHub, since it's yours.
+**How to use:** download this file and rename it `my-progress.md`. Attach it at the start of **every** AI session, including your first. When you type "end", the AI gives you the whole updated file back; save it over the old one. Keep it on your phone or Drive, not on GitHub, since it's yours.
 
-**Feed back to the bank:** every 1–2 weeks the AI offers to draft an anonymous **progress report** (topics, scores, weak points, no names) for you to post at https://github.com/bluebud123/mos-ortho-viva-bank/issues/new/choose. These reports show which gold answers need work.
+## Rules for the AI (read these every session)
 
-**Status:** ⬜ not started · 🟨 in progress · ✅ settled (every sub-question answered aloud at 4/5 or better) · 🔁 due for review
+You are reading this because the candidate attached it. These rules apply even if you could only read a summary of `AGENTS.md`.
 
-**Next topic:** highest-★ row that is not ✅.
+1. **Start:** before the first question, show the progress bar and overview:
+   - Bar: one ▓ per full 10% of topics ✅, the rest ░, then the count. Examples: `░░░░░░░░░░ 0/74 settled · 1 in progress`, `▓▓▓░░░░░░░ 23/74 settled · 6 in progress`.
+   - What is due for review today (Review due on or before today), the top three weak-list items, and today's suggested topic with the reason.
+2. **Next topic:** a weak-list item or row that is due for review comes first. Otherwise, the highest-★ row that is not ✅.
+3. **Review dates**, set from the best score in this session:
+   - 3/5 or below → re-test in **2 days**
+   - 4/5 → **1 week**
+   - ✅ settled → **1 month**
+4. **✅ settled** only when every sub-question on that topic has been answered aloud at 4/5 or better.
+5. **On "end"** (or when the candidate says they're leaving): give back **this whole file**, every row, as a downloadable file if you can make files, otherwise as one copyable block. One table row per line; never split a row. Never send only the changed rows.
+6. **Feedback:** only at the end, and only if this file shows at least one earlier session and "Last feedback sent" is blank or more than 7 days old. Then offer once to draft an anonymous **progress report** (topics, scores, weak points; no names, hospitals or patients) and any error reports, to post at https://github.com/bluebud123/mos-ortho-viva-bank/issues/new/choose. If the candidate posts them, set "Last feedback sent" to today.
 
-**Last feedback sent to the bank:** _(date)_ — your AI reminds you weekly and drafts it for you.
+**Status:** ⬜ not started · 🟨 in progress · ✅ settled · 🔁 due for review
+
+**Last feedback sent to the bank:** _(date)_
 
 | Topic | ★ | Status | Best score | Last drilled | Review due | Gaps |
 |---|---|---|---|---|---|---|

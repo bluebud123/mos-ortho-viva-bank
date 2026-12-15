@@ -30,16 +30,18 @@ Open other files only by their exact links, never by building a link yourself:
 ONLY if opening a link gives you an error: say so in one line, then tell me to open https://github.com/bluebud123/mos-ortho-viva-bank, tap Code → Download ZIP, unzip it, and attach AGENTS.md, errata.md, my-progress.md and today's topic file. Never pretend you have read a file you haven't.
 
 TODAY I WANT: [e.g. viva on spine / long case DDH / MEQ trauma / "anything"]
-MY PROGRESS FILE: [attach my-progress.md, or write "none yet"]
+MY PROGRESS FILE: [attach my-progress.md. First time? Download the progress template, rename it my-progress.md, and attach it]
 ```
 
 ## Your progress file
 
-Download [`progress/progress-template.md`](progress/progress-template.md) and rename it `my-progress.md`. Attach it every session. When you type **"end"**, the AI hands back the whole updated file; save it over the old one.
+Before your **first** session, download [`progress/progress-template.md`](progress/progress-template.md) and rename it `my-progress.md`. Attach it every session, starting with the first. The rules at the top of the file tell any AI how to draw your progress bar, set review dates and hand the whole file back. When you type **"end"**, the AI hands back the whole updated file; save it over the old one.
 
 Every week or two, the AI offers to draft an anonymous progress report for GitHub. This shows the maintainer which answers juniors struggle with.
 
 ## Tips
+
+- **Gemini** can open the links in the prompt but not topic files found through them. When it asks, attach the file it names. For a permanent setup, make a Gem and upload `AGENTS.md`, `errata.md` and the topic files you use most.
 
 - Always use a **new chat** for each session. Long chats drift from the rules.
 - The rules live in `AGENTS.md`, not in the prompt. When the rules improve, you get the update automatically without copying anything new.
