@@ -7,6 +7,8 @@ The AI first opens two files from this repo and tells you their headings. That p
 - AGENTS.md: **Instructions for AI tools using this repository**
 - errata.md: **Errata — known errors in the source material**
 
+Next it shows your progress bar, then asks one question.
+
 If it gives different headings, or none, start a new chat and paste the prompt again. If it says it can't open links, it will walk you through downloading the files and attaching them.
 
 ```
@@ -17,6 +19,9 @@ Open these two links and tell me the first heading of each, to prove you read th
 https://raw.githubusercontent.com/bluebud123/mos-ortho-viva-bank/main/AGENTS.md
 https://raw.githubusercontent.com/bluebud123/mos-ortho-viva-bank/main/errata.md
 Then follow AGENTS.md for the whole chat. errata.md overrides every other file.
+Before the first question, show my progress: a bar like ▓▓▓░░░░░░░ 12/74 settled, what's due for review, my top 3 weak spots, and today's suggested topic.
+Ask questions like a real examiner: give the stem only, never a list of what my answer should cover.
+Score against the exact numbers in the repo's gold answer. If your link tool only gives summaries, ask it targeted questions (e.g. "quote the antibiotic timings in the open fracture section") until you have the exact wording.
 Open other files only by their exact links, never by building a link yourself:
 - Topic ranking: https://raw.githubusercontent.com/bluebud123/mos-ortho-viva-bank/main/pastyear/high-yield/topics-ranked.md
 - Progress template: https://raw.githubusercontent.com/bluebud123/mos-ortho-viva-bank/main/progress/progress-template.md

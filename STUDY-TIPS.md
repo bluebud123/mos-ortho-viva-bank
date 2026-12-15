@@ -4,9 +4,9 @@ Distilled from a full exam run drilled with AI, about 300 scored answers. The le
 
 ## Set the AI up properly
 
-1. **Make it strict.** Paste `AGENTS.md` first. A kind AI that says "great answer!" is training you to fail. If it inflates scores, tell it: *"Score me like a strict examiner, from zero."*
+1. **Make it strict.** Start with the prompt in `START-HERE.md`, which makes the AI read `AGENTS.md` first. A kind AI that says "great answer!" is training you to fail. If it inflates scores, tell it: *"Score me like a strict examiner, from zero."*
 2. **One subspecialty per chat.** Long chats make the AI forget the start. New topic, new chat.
-3. **Keep your progress file and paste it in at the start.** The AI picks your next topic and weak-list re-tests from it.
+3. **Keep your `my-progress.md` and attach it at the start.** The AI picks your next topic and weak-list re-tests from it.
 4. **Ask for the gold answer in spoken form**, the way a candidate says it aloud, not as notes.
 
 ## Answer like it's the real viva

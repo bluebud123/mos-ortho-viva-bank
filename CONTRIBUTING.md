@@ -25,6 +25,8 @@ Every pull request runs `scripts/check_repo.py`:
 - **Blocks** the merge if it finds a likely IC number, RN, phone number, email or patient-name pattern.
 - **Warns** when a new number in `gold-answers/` or `errata.md` has no citation on the same line.
 
+`FILES.md` (every file with its full link, for AIs that only open exact links) is rebuilt automatically whenever a file is added or renamed. Don't edit it by hand.
+
 A monthly job opens an issue when a topic in `evidence-register.md` is due for re-verification. Anyone can pick it up.
 
 ## When an error is confirmed
