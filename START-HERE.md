@@ -17,7 +17,7 @@ Open **[the mos-viva-examiner skill](https://gemini.google.com/customize/skills/
 - type `/mos-viva-examiner anything` to start, or
 - paste the tracker's **Copy prompt** after `/mos-viva-examiner`, so it knows your progress.
 
-At **end**, paste the `=== MOS UPDATE ===` block back into the tracker as usual. The skill's files are refreshed after big updates to the bank, so they may lag the repo by a little.
+At **end**, paste the `=== MOS UPDATE ===` block back into the tracker as usual. To see your progress as a page inside Gemini, turn on **Canvas** (+ → Canvas) and type `tracker`. It is view only; the tracker page is still where progress is saved. The skill's files are refreshed after big updates to the bank, so they may lag the repo by a little.
 
 ## On Claude: the downloadable skill
 
