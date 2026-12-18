@@ -74,4 +74,4 @@ Content is [CC BY-NC-SA 4.0](LICENSE): share and adapt non-commercially, credit 
 
 ## Credits
 
-Built on the work of others. See [`CREDITS.md`](CREDITS.md).
+Built on the work of others. See [`CREDITS.md`](CREDITS.md), which also lists everyone who has contributed fixes and new questions.
