@@ -15,7 +15,7 @@ g = lambda pat: sorted(str(p.relative_to(R)) for p in R.glob(pat) if p.is_file()
 
 BUNDLES = [
     ("01-errata-topics-rules.md", "Errata (overrides everything), ranked topics, evidence register, study tips",
-     ["errata.md", "pastyear/high-yield/topics-ranked.md", "evidence-register.md", "STUDY-TIPS.md"]),
+     ["errata.md", "pastyear/high-yield/topics-ranked.md", "evidence-register.md", "STUDY-TIPS.md", "sources/mok-ying-ren/README.md"]),
     ("02-pastyear-by-examiner.md", "Past-year questions by examiner", g("pastyear/by-lecturer/*")),
     ("03-sheena-notes.md", "Sheena's high-yield notes (credit: Sheena)", g("sources/sheena/*.md")),
     ("04-gold-final-run-latest.md", "Latest gold answers (final run Oct 2026) - these win over older volumes",

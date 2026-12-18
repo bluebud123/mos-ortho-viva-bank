@@ -73,7 +73,7 @@ a{color:var(--acc)}
   <label class="f" for="fmt">Format</label>
   <select id="fmt"><option>viva</option><option>MEQ</option><option>long case</option><option>OSCE</option><option>BAQ</option></select>
   <div class="row" style="margin-top:12px"><button class="pri" id="copyPrompt">Copy prompt</button></div>
-  <p class="note">Then open Claude, ChatGPT or Gemini, start a <b>new chat</b>, and paste. On Gemini, add the free <a href="https://gemini.google.com/customize/skills/d/1vZVCth9fRAQTMkBF1-KN1BzE-Yb0OLwM">mos-viva-examiner skill</a> once, then type <code>/mos-viva-examiner</code> before pasting. On Claude, <a href="mos-viva-examiner.zip">download the Claude skill</a> once and upload it under Customize → Skills (use a normal chat, not incognito).</p>
+  <p class="note">Then open Claude, ChatGPT, Gemini or Perplexity, start a <b>new chat</b>, and paste. On Gemini, add the free <a href="https://gemini.google.com/customize/skills/d/1vZVCth9fRAQTMkBF1-KN1BzE-Yb0OLwM">mos-viva-examiner skill</a> once, then type <code>/mos-viva-examiner</code> before pasting. On Claude, <a href="mos-viva-examiner.zip">download the Claude skill</a> once and upload it under Customize → Skills (use a normal chat, not incognito).</p>
   <textarea id="promptOut" class="hide" readonly></textarea>
   <div id="promptMsg"></div>
 </div>
@@ -167,6 +167,7 @@ function renderOverview(){
   document.getElementById("overview").innerHTML =
     `<div class="big">${done}/74 settled</div><div class="meter"><i style="width:${(done/74*100).toFixed(1)}%"></i></div><div class="note">${Math.round(done/74*100)}% of topics settled · ${(q/TOTALQ*100).toFixed(0)}% of examiner questions</div>
      <div class="stats"><div class="stat"><b>${prog}</b>in progress</div><div class="stat"><b>${due.length}</b>due today</div><div class="stat"><b>${q}/${TOTALQ}</b>questions ticked</div></div>
+     ${TOPICS.some(x => S.topics[x.id] && (S.topics[x.id].depth||0) >= 4) ? `<p class="note" style="margin:8px 0 0">⭐ ${TOPICS.filter(x => S.topics[x.id] && (S.topics[x.id].depth||0) >= 4).length} topic(s) passed an examiner push</p>` : ""}
      <p style="margin:12px 0 0"><b>Today:</b> ${esc(sug.id)} ${esc(sug.name)} <span class="note">(${why})</span></p>
      ${due.length ? `<p class="note" style="margin:6px 0 0">Due: ${due.map(t => esc(t.id + " " + t.name)).join(" · ")}</p>` : ""}
      ${openWeak.length ? `<p class="note" style="margin:6px 0 0">${openWeak.length} weak-list item${openWeak.length>1?"s":""} to re-test</p>` : ""}`;
@@ -193,9 +194,9 @@ function renderList(){
   const topicHTML = t => {
     const r = S.topics[t.id] || {ticks:[]}, st = status(t), rv = review(t), n = ticked(t);
     const open = term && t.questions.some(q => q.toLowerCase().includes(term)) ? " open" : "";
-    return `<details class="topic" data-id="${t.id}"${open}><summary><span class="tid">${t.id}</span><span class="tname">${esc(t.name)}<small>${n}/${t.questions.length} questions${r.score!=null?` · last ${r.score}/5`:""}${rv?` · review ${nice(rv)}`:""}</small></span><span class="star">★${t.stars||"–"}${t.plus}</span><span class="pill ${PILL[st][0]}">${PILL[st][1]}</span></summary>
+    return `<details class="topic" data-id="${t.id}"${open}><summary><span class="tid">${t.id}</span><span class="tname">${esc(t.name)}<small>${n}/${t.questions.length} questions${r.score!=null?` · last ${r.score}/5`:""}${rv?` · review ${nice(rv)}`:""}</small></span>${(r.depth||0) >= 4 ? '<span title="Passed an examiner push question">⭐</span>' : ""}<span class="star">★${t.stars||"–"}${t.plus}</span><span class="pill ${PILL[st][0]}">${PILL[st][1]}</span></summary>
       <div class="qs">${t.questions.map((q,i) => `<label class="q"><input type="checkbox" data-t="${t.id}" data-i="${i}" ${r.ticks.includes(i)?"checked":""}><span>${esc(q)}</span></label>`).join("")}
-      <div class="meta">Tick a question once you've answered it aloud at 4/5 or better.${t.examiners?`<br>Asked by: ${esc(t.examiners)}`:""}</div></div></details>`;
+      <div class="meta">Tick a question once you've answered it aloud at 4/5 or better. Once every box is ticked, your next session on this topic adds examiner push questions${(DATA.myr||{})[t.id] ? " from Mok Ying Ren's pages" : " from MNMK"}.${t.examiners?`<br>Asked by: ${esc(t.examiners)}`:""}</div></div></details>`;
   };
   let html = "";
   if (sort === "stars") {
@@ -230,6 +231,14 @@ function renderFeedback(){
 }
 function renderAll(){ renderOverview(); renderFilters(); renderList(); renderWeak(); renderFeedback(); }
 
+function pushSection(t){
+  const links = (DATA.myr || {})[t.id] || [];
+  const src = links.length
+    ? "Open these exact Mok Ying Ren pages and set the push questions from them:\n" + links.join("\n") + "\nHis site is Singapore-oriented: score against the repo's gold answer first, use his pages for the extra depth, say so where Malaysian practice differs, and quote him only briefly."
+    : "There is no Mok Ying Ren page for this topic: set the push questions from MNMK (sources/mnmk in the bank) and the repo's gold answers.";
+  return `This topic is SETTLED: I've answered every examiner question at 4/5 or better. Act like an examiner who keeps pushing: first re-check one or two of the questions above quickly, then ask 1–2 EXAMINER PUSH questions that go deeper than the bank (announce them as "⬆️ Examiner push"). ${src}`;
+}
+
 function buildPrompt(){
   const t = BYID[document.getElementById("pick").value], fmt = document.getElementById("fmt").value;
   const done = TOPICS.filter(settled).length, prog = TOPICS.filter(x => status(x) === "prog").length;
@@ -246,7 +255,7 @@ Weak-list to re-test first:${weak.length ? "\n" + weak.slice(0,8).map(w => `- ${
 TODAY: ${fmt} on ${t.id} · ${t.name} (★${t.stars||"–"}${t.plus})
 Its past-year examiner questions, numbered:
 ${qs}
-Re-test any weak-list items for this topic first, then work through the questions not yet settled. You may ask beyond this list in the same style.
+${settled(t) ? pushSection(t) : "Re-test any weak-list items for this topic first, then work through the questions not yet settled. You may ask beyond this list in the same style."}
 
 WHEN I TYPE "end": after the weak-list and session mean, give me this block exactly, one item per line, so my tracker can read it. Use the question numbers above.
 === MOS UPDATE ===
@@ -255,7 +264,7 @@ TOPIC | ${t.id} | score <my best score this session>/5 | ticked <numbers of the 
 WEAK | ${t.id} | <exactly what was missing, one line per item>
 FIXED | <topic ID> | <weak-list item I re-tested at 4/5 or better, one line per item>
 SESSION | <number of questions> questions | mean <session mean>
-FEEDBACK | rating <1-5> | bank: <problem in a gold answer or note, with file and topic, or none> | missing: <question missing from the bank, or none> | ai: <AI behaviour problem, or none> | comment: <their comment, or none> | ai-used: <Claude, ChatGPT or Gemini>
+${settled(t) ? "DEPTH | " + t.id + " | score <best score on the examiner push questions>/5\n" : ""}FEEDBACK | rating <1-5> | bank: <problem in a gold answer or note, with file and topic, or none> | missing: <question missing from the bank, or none> | ai: <AI behaviour problem, or none> | comment: <their comment, or none> | ai-used: <Claude, ChatGPT or Gemini>
 === END ===
 Before the block, ask me: "Rate this session 1–5, and was anything wrong or missing?" Fill FEEDBACK from my answer plus anything you noticed yourself (a wrong, outdated or thin gold answer with its file, a missing examiner question, or your own mistakes). Write "none" where there is nothing.`;
 }
@@ -274,7 +283,7 @@ document.getElementById("copyPrompt").onclick = async () => {
 };
 
 function parseUpdate(text){
-  const out = {date:null, topics:[], weak:[], fixed:[], session:null, feedback:null};
+  const out = {date:null, topics:[], weak:[], fixed:[], session:null, feedback:null, depth:[]};
   text.split(/\r?\n/).forEach(raw => {
     const line = raw.replace(/^[\s>*\-`•]+/, "").replace(/[`*]+$/,"").trim();
     const parts = line.split("|").map(s => s.trim());
@@ -289,6 +298,10 @@ function parseUpdate(text){
     }
     else if (tag === "WEAK" && BYID[(parts[1]||"").toUpperCase()] && parts.slice(2).join(" | ").trim()) out.weak.push({topic: parts[1].toUpperCase(), text: parts.slice(2).join(" | ")});
     else if (tag === "FIXED" && BYID[(parts[1]||"").toUpperCase()]) out.fixed.push({topic: parts[1].toUpperCase(), text: parts.slice(2).join(" | ")});
+    else if (tag === "DEPTH" && BYID[(parts[1]||"").toUpperCase()]) {
+      const sc = (parts.slice(2).join(" ").match(/([0-5](?:\.5)?)\s*\/\s*5/) || parts.slice(2).join(" ").match(/score\s*:?\s*([0-5](?:\.5)?)/i));
+      if (sc) out.depth.push({id: parts[1].toUpperCase(), score: parseFloat(sc[1])});
+    }
     else if (tag === "FEEDBACK") {
       const f = {};
       parts.slice(1).forEach(x => { const m = x.match(/^(rating|bank|missing|ai-used|ai|comment)\s*:?\s*(.*)$/i); if (m) f[m[1].toLowerCase()] = m[2].trim(); });
@@ -320,6 +333,11 @@ document.getElementById("readPaste").onclick = () => {
     const open = S.weak.filter(w => w.topic === f.topic && !w.done);
     const hit = open.find(w => f.text && (w.text.toLowerCase().includes(f.text.toLowerCase().slice(0,25)) || f.text.toLowerCase().includes(w.text.toLowerCase().slice(0,25))));
     (hit ? [hit] : open.slice(0,1)).forEach(w => { w.done = true; fixedN++; });
+  });
+  u.depth.forEach(d => {
+    const r = T(d.id); r.depth = Math.max(r.depth || 0, d.score);
+    track(d.score >= 4 ? "push-passed" : "push-tried");
+    lines.push(`${d.id}: examiner push ${d.score}/5${d.score >= 4 ? " ⭐" : ""}`);
   });
   if (fixedN) lines.push(`${fixedN} weak-list item${fixedN>1?"s":""} re-tested and cleared`);
   if (u.session || u.topics.length) S.log.push({date, topics: u.topics.map(x => x.id), n: u.session ? u.session.n : null, mean: u.session ? u.session.mean : null});

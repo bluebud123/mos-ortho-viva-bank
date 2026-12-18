@@ -25,9 +25,13 @@ At **end**, paste the `=== MOS UPDATE ===` block back into the tracker as usual.
 
 Then in a normal chat, say "use mos-viva-examiner" and paste the tracker's **Copy prompt**, or just say "anything". Download it again now and then to pick up updates.
 
+## On ChatGPT or Perplexity
+
+No setup. Tap **Copy prompt** on the tracker and paste it into a new chat. Both open the bank's links themselves.
+
 ## Without the tracker: the plain prompt
 
-Copy the box below into a **new chat** in any AI (Claude, ChatGPT or Gemini). Fill in the last two lines and send.
+Copy the box below into a **new chat** in any AI (Claude, ChatGPT, Gemini or Perplexity). Fill in the last two lines and send.
 
 The AI first opens two files from this repo and tells you their headings. That proves it really read them. A correct start looks like this:
 
