@@ -4,7 +4,7 @@ Every change is reviewed by the maintainer before it goes in. Your AI can draft 
 
 **You'll be credited.** When your change is merged, your GitHub name goes in the Contributors table in [`CREDITS.md`](CREDITS.md). Say in your issue or pull request if you'd rather stay anonymous.
 
-**Regular contributors** can be added as collaborators, so they can edit directly. Every change, theirs included, still needs the maintainer's approval before it reaches `main`.
+**The easy way to suggest an edit:** open any file on GitHub and tap the ✏️ pencil. GitHub makes your own copy and sends your change to the maintainer as a pull request. Nothing goes live until the maintainer approves and merges it.
 
 ## Ways to help
 
