@@ -266,7 +266,7 @@ FIXED | <topic ID> | <weak-list item I re-tested at 4/5 or better, one line per 
 SESSION | <number of questions> questions | mean <session mean>
 ${settled(t) ? "DEPTH | " + t.id + " | score <best score on the examiner push questions>/5\n" : ""}FEEDBACK | rating <1-5> | bank: <problem in a gold answer or note, with file and topic, or none> | missing: <question missing from the bank, or none> | ai: <AI behaviour problem, or none> | comment: <their comment, or none> | ai-used: <Claude, ChatGPT or Gemini>
 === END ===
-Before the block, ask me: "Rate this session 1–5, and was anything wrong or missing?" Fill FEEDBACK from my answer plus anything you noticed yourself (a wrong, outdated or thin gold answer with its file, a missing examiner question, or your own mistakes). Write "none" where there is nothing.`;
+Before the block, ask me: "Rate this session 1–5, and was anything wrong or missing?" and WAIT for my answer; don't print the block until I reply. Fill FEEDBACK from my answer plus anything you noticed yourself (a wrong, outdated or thin gold answer with its file, a missing examiner question, or your own mistakes). Write "none" where there is nothing.`;
 }
 
 async function copyText(text, msgEl, ok){
@@ -284,6 +284,7 @@ document.getElementById("copyPrompt").onclick = async () => {
 
 function parseUpdate(text){
   const out = {date:null, topics:[], weak:[], fixed:[], session:null, feedback:null, depth:[]};
+  const empty = s => /^\s*(none|nil|n\/a|-|—|<.*>)?\s*\.?\s*$/i.test(s || "");
   text.split(/\r?\n/).forEach(raw => {
     const line = raw.replace(/^[\s>*\-`•]+/, "").replace(/[`*]+$/,"").trim();
     const parts = line.split("|").map(s => s.trim());
@@ -296,8 +297,8 @@ function parseUpdate(text){
       const nums = tk ? (tk[1].match(/\d+/g) || []).map(Number).filter(n => n >= 1 && n <= BYID[id].questions.length).map(n => n-1) : [];
       out.topics.push({id, score: sc ? parseFloat(sc[1]) : null, ticks: nums});
     }
-    else if (tag === "WEAK" && BYID[(parts[1]||"").toUpperCase()] && parts.slice(2).join(" | ").trim()) out.weak.push({topic: parts[1].toUpperCase(), text: parts.slice(2).join(" | ")});
-    else if (tag === "FIXED" && BYID[(parts[1]||"").toUpperCase()]) out.fixed.push({topic: parts[1].toUpperCase(), text: parts.slice(2).join(" | ")});
+    else if (tag === "WEAK" && BYID[(parts[1]||"").toUpperCase()] && !empty(parts.slice(2).join(" | "))) out.weak.push({topic: parts[1].toUpperCase(), text: parts.slice(2).join(" | ")});
+    else if (tag === "FIXED" && BYID[(parts[1]||"").toUpperCase()] && !empty(parts.slice(2).join(" | "))) out.fixed.push({topic: parts[1].toUpperCase(), text: parts.slice(2).join(" | ")});
     else if (tag === "DEPTH" && BYID[(parts[1]||"").toUpperCase()]) {
       const sc = (parts.slice(2).join(" ").match(/([0-5](?:\.5)?)\s*\/\s*5/) || parts.slice(2).join(" ").match(/score\s*:?\s*([0-5](?:\.5)?)/i));
       if (sc) out.depth.push({id: parts[1].toUpperCase(), score: parseFloat(sc[1])});
