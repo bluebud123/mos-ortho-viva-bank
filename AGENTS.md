@@ -76,6 +76,20 @@ FEEDBACK | rating <1-5> | bank: <problem in a gold answer or note, with file and
 === END ===
 ```
 
+**Running STATE (so progress carries on inside one chat).** Right after the UPDATE block, also give the candidate's full running total:
+
+```
+=== MOS STATE ===
+DATE | YYYY-MM-DD
+SESSIONS | <n> in this chat
+SETTLED | <topic IDs settled, or none> (<n>/74)
+T | <topic ID> | ticked <question numbers, or none> of <total questions> | last <latest session score>/5 on <its date> | due <YYYY-MM-DD> | depth <best push score>/5 or —
+WEAK | <topic ID> | <open weak-list item>
+=== END STATE ===
+```
+
+One `T` line per topic ever studied, one `WEAK` line per open item. Build it from the latest STATE in the chat (or the one in the tracker prompt; otherwise start empty) plus this session only: ticks accumulate, `last` is this session's score and date for each topic studied, due = last date + 1 month if settled, else + 2 days if last ≤3/5, else + 7 days; drop WEAK items that were FIXED; add 1 to SESSIONS. Never invent a score, tick or date; take the total question count from the prompt or `topics-ranked.md`. If the candidate studies again in the same chat, or pastes a STATE into a new chat, treat the latest STATE as their progress. Once SESSIONS reaches 8, tell them: "This chat is getting long. Copy the STATE block, start a new chat and paste it (or paste it into your tracker)."
+
 Use the question numbers from the prompt. Without them, number the topic's questions in `topics-ranked.md` from 1, in the order they appear (they are separated by "·"). The tracker sets review dates itself: 2 days after a score of 3/5 or below, 1 week after 4/5, 1 month once a topic is settled.
 
 If the candidate attaches a `my-progress.md` file instead (the older method), follow the rules at the top of that file and hand back the whole file.

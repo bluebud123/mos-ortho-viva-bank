@@ -80,7 +80,8 @@ a{color:var(--acc)}
 
 <div class="card">
   <h2>2 · After the session</h2>
-  <p class="note">Type <b>end</b> in the AI chat. Copy the block that starts with <code>=== MOS UPDATE ===</code> and paste it here.</p>
+  <p class="note">Type <b>end</b> in the AI chat. Copy the block that starts with <code>=== MOS UPDATE ===</code> and paste it here. You can also paste a <code>=== MOS STATE ===</code> block: it replaces your saved progress with that full running total (handy as a weekly backup, or to move between devices).</p>
+  <p class="note">Studying in one chat? You don't need to paste after every session: the AI keeps a running STATE in the chat. Paste the latest STATE here about once a week as a backup.</p>
   <textarea id="paste" placeholder="=== MOS UPDATE === …"></textarea>
   <div class="row" style="margin-top:10px"><button class="pri" id="readPaste">Update tracker</button></div>
   <div id="pasteMsg"></div>
@@ -239,6 +240,20 @@ function pushSection(t){
   return `This topic is SETTLED: I've answered every examiner question at 4/5 or better. Act like an examiner who keeps pushing: first re-check one or two of the questions above quickly, then ask 1–2 EXAMINER PUSH questions that go deeper than the bank (announce them as "⬆️ Examiner push"). ${src}`;
 }
 
+function stateBlock(sessions){
+  const rows = TOPICS.filter(t => { const r = S.topics[t.id]; return r && (r.ticks.length || r.score != null || r.last); });
+  const set = TOPICS.filter(settled).map(t => t.id);
+  const L = ["=== MOS STATE ===", "DATE | " + today(), "SESSIONS | " + (sessions || 0) + " in this chat",
+    "SETTLED | " + (set.length ? set.join(", ") : "none") + " (" + set.length + "/74)"];
+  rows.forEach(t => { const r = S.topics[t.id];
+    const tk = r.ticks.filter(i => i < t.questions.length).sort((a,b)=>a-b).map(i => i+1);
+    const due = review(t);
+    L.push(`T | ${t.id} | ticked ${tk.length ? tk.join(",") : "none"} of ${t.questions.length} | last ${r.score != null ? r.score + "/5" : "—"} on ${r.last || "—"} | due ${due || "—"} | depth ${r.depth ? r.depth + "/5" : "—"}`); });
+  S.weak.filter(w => !w.done).forEach(w => L.push(`WEAK | ${w.topic} | ${w.text}`));
+  L.push("=== END STATE ===");
+  return L.join("\n");
+}
+
 function buildPrompt(){
   const t = BYID[document.getElementById("pick").value], fmt = document.getElementById("fmt").value;
   const done = TOPICS.filter(settled).length, prog = TOPICS.filter(x => status(x) === "prog").length;
@@ -248,7 +263,9 @@ function buildPrompt(){
   const qs = t.questions.map((q,i) => `${i+1}. ${q}${r.ticks.includes(i) ? " [already settled]" : ""}`).join("\n");
   return `${DATA.prompt}
 
-MY PROGRESS (from my tracker; show it as the progress overview before the first question):
+MY PROGRESS (from my tracker; show it as the progress overview before the first question). My full progress as a STATE block:
+${stateBlock(0)}
+Summary:
 ${bar(done)} ${done}/74 settled · ${prog} in progress · due today: ${due}
 Weak-list to re-test first:${weak.length ? "\n" + weak.slice(0,8).map(w => `- ${w.topic} (${w.date}): ${w.text}`).join("\n") : " none"}
 
@@ -266,7 +283,8 @@ FIXED | <topic ID> | <weak-list item I re-tested at 4/5 or better, one line per 
 SESSION | <number of questions> questions | mean <session mean>
 ${settled(t) ? "DEPTH | " + t.id + " | score <best score on the examiner push questions>/5\n" : ""}FEEDBACK | rating <1-5> | bank: <problem in a gold answer or note, with file and topic, or none> | missing: <question missing from the bank, or none> | ai: <AI behaviour problem, or none> | comment: <their comment, or none> | ai-used: <Claude, ChatGPT or Gemini>
 === END ===
-Before the block, ask me: "Rate this session 1–5, and was anything wrong or missing?" and WAIT for my answer; don't print the block until I reply. Fill FEEDBACK from my answer plus anything you noticed yourself (a wrong, outdated or thin gold answer with its file, a missing examiner question, or your own mistakes). Write "none" where there is nothing.`;
+Before the block, ask me: "Rate this session 1–5, and was anything wrong or missing?" and WAIT for my answer; don't print the block until I reply. Fill FEEDBACK from my answer plus anything you noticed yourself (a wrong, outdated or thin gold answer with its file, a missing examiner question, or your own mistakes). Write "none" where there is nothing.
+After the UPDATE block, also give my new running total as a STATE block in the same format as the one above: start from the latest STATE in this chat, add this session (ticks accumulate; "last" is this session's score and date for each topic studied; due = last date + 1 month if settled, else + 2 days if last ≤3/5, else + 7 days; remove WEAK items that were FIXED), and add 1 to SESSIONS. Never invent a score, tick or date. If I keep studying in this chat, use the latest STATE as my progress. Once SESSIONS reaches 8, tell me: "This chat is getting long. Copy the STATE block, start a new chat and paste it (or paste it into your tracker)."`;
 }
 
 async function copyText(text, msgEl, ok){
@@ -281,6 +299,34 @@ document.getElementById("copyPrompt").onclick = async () => {
   track("copy-prompt");
   box.classList.toggle("hide", ok);
 };
+
+function parseState(text){
+  const i = text.search(/=+\s*MOS STATE\s*=+/i); if (i < 0) return null;
+  const body = text.slice(i).split(/=+\s*END STATE\s*=+/i)[0];
+  const st = {date:null, topics:[], weak:[]};
+  body.split(/\r?\n/).forEach(raw => {
+    const line = raw.replace(/^[\s>*\-`•]+/, "").replace(/[`*]+$/,"").trim();
+    const parts = line.split("|").map(x => x.trim()), tag = (parts[0]||"").toUpperCase();
+    if (tag === "DATE" && /\d{4}-\d{2}-\d{2}/.test(parts[1]||"")) st.date = parts[1].match(/\d{4}-\d{2}-\d{2}/)[0];
+    else if (tag === "T" && BYID[(parts[1]||"").toUpperCase()]) {
+      const id = parts[1].toUpperCase(), rest = parts.slice(2).join(" | ");
+      const tk = rest.match(/ticked\s*:?\s*(.*?)\s+of\s+\d+/i);
+      const ticks = tk ? (tk[1].match(/\d+/g) || []).map(Number).filter(n => n >= 1 && n <= BYID[id].questions.length).map(n => n-1) : [];
+      const ls = rest.match(/last\s*:?\s*([0-5](?:\.5)?)\s*\/\s*5/i), ld = rest.match(/last[^|]*?(\d{4}-\d{2}-\d{2})/i);
+      const dp = rest.match(/depth\s*:?\s*([0-5](?:\.5)?)\s*\/\s*5/i);
+      st.topics.push({id, ticks: [...new Set(ticks)], score: ls ? parseFloat(ls[1]) : null, last: ld ? ld[1] : null, depth: dp ? parseFloat(dp[1]) : 0});
+    }
+    else if (tag === "WEAK" && BYID[(parts[1]||"").toUpperCase()] && !/^\s*(none|<.*>)?\s*$/i.test(parts.slice(2).join(" | "))) st.weak.push({topic: parts[1].toUpperCase(), text: parts.slice(2).join(" | ")});
+  });
+  return st;
+}
+
+function applyState(st){
+  S.topics = {};
+  st.topics.forEach(x => { S.topics[x.id] = {ticks: x.ticks, score: x.score, last: x.last, depth: x.depth || undefined}; });
+  const doneOld = S.weak.filter(w => w.done);
+  S.weak = doneOld.concat(st.weak.map(w => ({date: st.date || today(), topic: w.topic, text: w.text, done: false})));
+}
 
 function parseUpdate(text){
   const out = {date:null, topics:[], weak:[], fixed:[], session:null, feedback:null, depth:[]};
@@ -317,7 +363,20 @@ function parseUpdate(text){
 
 document.getElementById("readPaste").onclick = () => {
   const box = document.getElementById("paste"), msg = document.getElementById("pasteMsg");
-  const u = parseUpdate(box.value);
+  const st = parseState(box.value);
+  const u = parseUpdate(box.value.split(/=+\s*MOS STATE\s*=+/i)[0]);
+  if (st && st.topics.length) {
+    const hasUpd = u.topics.length || u.weak.length || u.fixed.length;
+    if (!confirm(`Replace your saved progress with this STATE block (${st.topics.length} topic${st.topics.length===1?"":"s"}, ${st.weak.length} open weak item${st.weak.length===1?"":"s"})?`)) { msg.innerHTML = `<div class="msg">Nothing changed.</div>`; return; }
+    if (hasUpd && u.session) S.log.push({date: u.date || today(), topics: u.topics.map(x => x.id), n: u.session.n, mean: u.session.mean});
+    applyState(st); save(); box.value = ""; renderAll(); track("import-state");
+    if (u.feedback && u.feedback.rating) track("rating-" + u.feedback.rating);
+    const set = TOPICS.filter(settled).length;
+    const url = feedbackUrl(u.topics[0] ? u.topics[0].id : "", u.feedback || {});
+    msg.innerHTML = `<div class="msg">Progress restored from STATE: ${set}/74 settled, ${st.topics.length} topics studied, ${st.weak.length} open weak items.</div>` +
+      (u.feedback ? `<div class="row" style="margin-top:10px"><a href="${url}" target="_blank" rel="noopener"><button class="pri" type="button">Send feedback (anonymous)</button></a></div>` : "");
+    return;
+  }
   if (!u.topics.length && !u.weak.length && !u.fixed.length) {
     msg.innerHTML = `<div class="msg err">I couldn't find a MOS UPDATE block. In the AI chat, type: "Give me the MOS UPDATE block exactly in the format I asked for." Then paste it here.</div>`; return;
   }

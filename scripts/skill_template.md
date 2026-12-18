@@ -55,4 +55,20 @@ FEEDBACK | rating <1-5> | bank: <problem in a gold answer or note, with file and
 
 Use the question numbers from their tracker prompt; otherwise number the topic's questions in 01 from 1, in order. Then tell them to paste the block into the tracker, which sends the feedback anonymously so the bank can be improved.
 
+Right after it, give their running total so progress carries on in this chat:
+
+```
+=== MOS STATE ===
+DATE | YYYY-MM-DD
+SESSIONS | <n> in this chat
+SETTLED | <topic IDs settled, or none> (<n>/74)
+T | <topic ID> | ticked <question numbers, or none> of <total questions> | last <latest session score>/5 on <its date> | due <YYYY-MM-DD> | depth <best push score>/5 or —
+WEAK | <topic ID> | <open weak-list item>
+=== END STATE ===
+```
+
+One `T` line per topic ever studied, one `WEAK` line per open item. Build it from the latest STATE in the chat (or the one in the tracker prompt; otherwise start empty) plus this session only: ticks accumulate, `last` is this session's score and date for each topic studied, due = last date + 1 month if settled, else + 2 days if last ≤3/5, else + 7 days; drop WEAK items that were FIXED; add 1 to SESSIONS. Never invent a score, tick or date; count total questions from 01. If they study again in this chat, or paste a STATE into a new chat, treat the latest STATE as their progress. Once SESSIONS reaches 8, say: "This chat is getting long. Copy the STATE block, start a new chat and paste it (or paste it into your tracker)."
+
+**Tracker view.** If they type "tracker", show their progress from the latest STATE (or tracker prompt and UPDATE blocks) as a page or table: settled out of 74 as a bar, due for review, the open weak-list, and settled topics with ⭐ where depth is 4/5 or better. Use only that data; never invent anything.
+
 If you find an error in the files, say so with its source, and offer at the end to draft a GitHub "Report an error" issue: https://github.com/bluebud123/mos-ortho-viva-bank/issues/new/choose

@@ -17,7 +17,9 @@ Open **[the mos-viva-examiner skill](https://gemini.google.com/customize/skills/
 - type `/mos-viva-examiner anything` to start, or
 - paste the tracker's **Copy prompt** after `/mos-viva-examiner`, so it knows your progress.
 
-At **end**, paste the `=== MOS UPDATE ===` block back into the tracker as usual. To see your progress as a page inside Gemini, turn on **Canvas** (+ → Canvas) and type `tracker`. It is view only; the tracker page is still where progress is saved. The skill's files are refreshed after big updates to the bank, so they may lag the repo by a little.
+At **end**, paste the `=== MOS UPDATE ===` block back into the tracker as usual. To see your progress as a page inside Gemini, turn on **Canvas** (+ → Canvas) and type `tracker`.
+
+**Stay in one chat.** At **end**, the AI also gives a `=== MOS STATE ===` block: your full running total. Come back to the same chat next time and just say what you want to study; it carries your progress forward. After about 8 sessions it will ask you to start a new chat: paste the latest STATE there and carry on. Paste the latest STATE into the tracker about once a week as a backup. The skill's files are refreshed after big updates to the bank, so they may lag the repo by a little.
 
 ## On Claude: the downloadable skill
 
